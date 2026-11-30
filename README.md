@@ -35,9 +35,13 @@ An observation can remove a state space, by refuting the model that defines it. 
 
 ## Why this exists
 
-This repository is part of the Great Epistemic Network project, which has three aims:
+Science starts from observations, and observations are made of observables. They hint at the state of the system, which may be a point, a vector, a distribution or something else, without fixing what kind of thing a state is. Hypotheses that survive the loop of observing, proposing and testing against new observations become models: a model says what the states are, what each state implies for the observables, and how states change in time.
 
-1. **Generate research ideas automatically.** Once a field is written as typed nodes and edges, its gaps can be listed by a program: observables with no full account, accounts marked partial or failed, state spaces that no later model builds on. For the settled physics of this release that list checks the note rather than setting an agenda; the same method is applied to open questions in the releases on [quantum foundations](https://tahmeedhossain.github.io/GEN_GPT_Level/) and [quantum resource theories](https://tahmeedhossain.github.io/GEN_QRT_Level/).
+A concept graph writes a field in these three layers and gives every edge one stated relation between two nodes. A long history of modelling then becomes a list of small claims that can each be checked on its own: here against the source cited for it and, for eight numerical statements of v2.0, by arithmetic that the page repeats when it loads. This repository applies the method to one theory as it changes with new discoveries.
+
+It is part of the Great Epistemic Network project, which has three aims:
+
+1. **Generate research ideas automatically.** Once a field is written as a concept graph, its gaps can be listed by a program: observables with no full account, accounts marked partial or failed, state spaces that no later model builds on. For the settled physics of this release that list checks the note rather than setting an agenda; the same method is applied to open questions in the releases on [quantum foundations](https://tahmeedhossain.github.io/GEN_GPT_Level/) and [quantum resource theories](https://tahmeedhossain.github.io/GEN_QRT_Level/).
 2. **Make reviewing a field easy.** Every node and edge has a stable identifier, a date, a written description and the paragraph that introduces it, so a reviewer can point to the exact claim they question. Versions are kept, so every change can be traced.
 3. **See a field through its review.** The graph is the review: reading the history and watching the graph grow are one activity, as in the companion releases on [electromagnetism](https://tahmeedhossain.github.io/GEN_epistemic_evolution/) and [particle physics](https://tahmeedhossain.github.io/GEN_HEP/).
 
