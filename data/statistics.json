@@ -1,0 +1,1267 @@
+{
+ "site": "https://tahmeedhossain.github.io/GEN_Atomic_Model/",
+ "versions": {
+  "v1.0": {
+   "sections": 12,
+   "paragraphs": 54,
+   "words": 4772,
+   "nodes": {
+    "total": 59,
+    "observables": 29,
+    "models": 15,
+    "state_spaces": 15,
+    "containing_h": 14
+   },
+   "edges": {
+    "total": 102,
+    "motivates": 27,
+    "accounts_for": 46,
+    "defines": 15,
+    "builds_on": 14,
+    "observable_state": 0
+   },
+   "accounts": {
+    "full": 30,
+    "partial": 6,
+    "failed": 10,
+    "stated_before_observed": 8
+   },
+   "operations": {
+    "NEW": 3,
+    "EXTEND": 3,
+    "RESTRICT": 3,
+    "MERGE": 1,
+    "REPLACE": 1,
+    "REFINE": 1,
+    "SPLIT": 2,
+    "RELABEL": 1
+   },
+   "state_spaces": {
+    "discrete": 10,
+    "continuous": 5
+   },
+   "open_at_end": [
+    {
+     "id": "o_periodic",
+     "label": "Periodic law of the elements"
+    },
+    {
+     "id": "o_anom",
+     "label": "Anomalous Zeeman patterns"
+    },
+    {
+     "id": "o_sg",
+     "label": "Stern–Gerlach: two beams"
+    },
+    {
+     "id": "o_helium",
+     "label": "Helium energy and terms"
+    }
+   ],
+   "references": {
+    "total": 86,
+    "checked": 31,
+    "from_memory": 55
+   },
+   "checks": {
+    "every_edge_has_one_end_in_the_model_layer": {
+     "holds": true,
+     "count": 102,
+     "of": 102
+    },
+    "every_state_space_has_one_incoming_edge_and_it_is_a_defining_edge": {
+     "holds": true,
+     "count": 15,
+     "of": 15
+    },
+    "edges_joining_an_observable_and_a_state_space": {
+     "holds": true,
+     "count": 0
+    },
+    "every_model_is_motivated_by_an_observable": {
+     "holds": true,
+     "count": 15,
+     "of": 15
+    }
+   },
+   "years_to_first_full_account": [
+    {
+     "id": "o_boyle",
+     "label": "Boyle's law, pV constant",
+     "observed": 1662,
+     "first_full_account": 1687,
+     "by": "m_static",
+     "by_label": "Static particle model",
+     "years": 25,
+     "stated_before_observed": false
+    },
+    {
+     "id": "o_mass",
+     "label": "Mass conserved in reactions",
+     "observed": 1789,
+     "first_full_account": 1808,
+     "by": "m_dalton",
+     "by_label": "Atoms with fixed weights",
+     "years": 19,
+     "stated_before_observed": false
+    },
+    {
+     "id": "o_defprop",
+     "label": "Definite proportions",
+     "observed": 1794,
+     "first_full_account": 1808,
+     "by": "m_dalton",
+     "by_label": "Atoms with fixed weights",
+     "years": 14,
+     "stated_before_observed": false
+    },
+    {
+     "id": "o_partial",
+     "label": "Partial pressures add",
+     "observed": 1801,
+     "first_full_account": 1801,
+     "by": "m_dalton",
+     "by_label": "Atoms with fixed weights",
+     "years": 0,
+     "stated_before_observed": false
+    },
+    {
+     "id": "o_multprop",
+     "label": "Multiple proportions",
+     "observed": 1808,
+     "first_full_account": 1808,
+     "by": "m_dalton",
+     "by_label": "Atoms with fixed weights",
+     "years": 0,
+     "stated_before_observed": true
+    },
+    {
+     "id": "o_volumes",
+     "label": "Combining volumes of gases",
+     "observed": 1808,
+     "first_full_account": 1811,
+     "by": "m_avog",
+     "by_label": "Molecules made of atoms",
+     "years": 3,
+     "stated_before_observed": false
+    },
+    {
+     "id": "o_weights",
+     "label": "One table of atomic weights",
+     "observed": 1858,
+     "first_full_account": 1858,
+     "by": "m_avog",
+     "by_label": "Molecules made of atoms",
+     "years": 0,
+     "stated_before_observed": false
+    },
+    {
+     "id": "o_electrolysis",
+     "label": "Faraday's electrolysis laws",
+     "observed": 1834,
+     "first_full_account": 1897,
+     "by": "m_electron",
+     "by_label": "Electrons in every atom",
+     "years": 63,
+     "stated_before_observed": false
+    },
+    {
+     "id": "o_lines",
+     "label": "Sharp lines for each element",
+     "observed": 1860,
+     "first_full_account": 1913,
+     "by": "m_bohr",
+     "by_label": "Stationary states",
+     "years": 53,
+     "stated_before_observed": false
+    },
+    {
+     "id": "o_size",
+     "label": "Atoms keep a size near 1 Å",
+     "observed": 1865,
+     "first_full_account": 1913,
+     "by": "m_bohr",
+     "by_label": "Stationary states",
+     "years": 48,
+     "stated_before_observed": false
+    },
+    {
+     "id": "o_periodic",
+     "label": "Periodic law of the elements",
+     "observed": 1869,
+     "first_full_account": null,
+     "by": null,
+     "by_label": null,
+     "years": null,
+     "stated_before_observed": false
+    },
+    {
+     "id": "o_balmer",
+     "label": "Balmer formula for hydrogen",
+     "observed": 1885,
+     "first_full_account": 1913,
+     "by": "m_bohr",
+     "by_label": "Stationary states",
+     "years": 28,
+     "stated_before_observed": false
+    },
+    {
+     "id": "o_fine",
+     "label": "Hydrogen lines are doublets",
+     "observed": 1887,
+     "first_full_account": 1916,
+     "by": "m_rel",
+     "by_label": "Relativistic orbits",
+     "years": 29,
+     "stated_before_observed": true
+    },
+    {
+     "id": "o_rydberg",
+     "label": "Rydberg constant and terms",
+     "observed": 1890,
+     "first_full_account": 1913,
+     "by": "m_bohr",
+     "by_label": "Stationary states",
+     "years": 23,
+     "stated_before_observed": false
+    },
+    {
+     "id": "o_alkali",
+     "label": "Alkali series s, p, d, f",
+     "observed": 1890,
+     "first_full_account": 1918,
+     "by": "m_sel",
+     "by_label": "Selection rules",
+     "years": 28,
+     "stated_before_observed": false
+    },
+    {
+     "id": "o_pickering",
+     "label": "Pickering lines (ζ Puppis)",
+     "observed": 1896,
+     "first_full_account": 1913,
+     "by": "m_bohr",
+     "by_label": "Stationary states",
+     "years": 17,
+     "stated_before_observed": true
+    },
+    {
+     "id": "o_zeeman",
+     "label": "Zeeman triplet in a B field",
+     "observed": 1896,
+     "first_full_account": 1896,
+     "by": "m_lorentz",
+     "by_label": "Elastically bound charge",
+     "years": 0,
+     "stated_before_observed": true
+    },
+    {
+     "id": "o_anom",
+     "label": "Anomalous Zeeman patterns",
+     "observed": 1897,
+     "first_full_account": null,
+     "by": null,
+     "by_label": null,
+     "years": null,
+     "stated_before_observed": false
+    },
+    {
+     "id": "o_em",
+     "label": "Cathode rays: one e/m",
+     "observed": 1897,
+     "first_full_account": 1896,
+     "by": "m_lorentz",
+     "by_label": "Elastically bound charge",
+     "years": -1,
+     "stated_before_observed": true
+    },
+    {
+     "id": "o_e",
+     "label": "Electron charge e measured",
+     "observed": 1899,
+     "first_full_account": 1899,
+     "by": "m_electron",
+     "by_label": "Electrons in every atom",
+     "years": 0,
+     "stated_before_observed": false
+    },
+    {
+     "id": "o_bb",
+     "label": "Black-body spectrum",
+     "observed": 1900,
+     "first_full_account": 1900,
+     "by": "m_planck",
+     "by_label": "Energy in quanta hν",
+     "years": 0,
+     "stated_before_observed": false
+    },
+    {
+     "id": "o_alpha",
+     "label": "α particles turned back",
+     "observed": 1909,
+     "first_full_account": 1911,
+     "by": "m_ruth",
+     "by_label": "Nuclear atom",
+     "years": 2,
+     "stated_before_observed": false
+    },
+    {
+     "id": "o_angle",
+     "label": "Scattering ∝ 1/sin^4(θ/2)",
+     "observed": 1913,
+     "first_full_account": 1911,
+     "by": "m_ruth",
+     "by_label": "Nuclear atom",
+     "years": -2,
+     "stated_before_observed": true
+    },
+    {
+     "id": "o_series",
+     "label": "Lyman to Pfund series",
+     "observed": 1906,
+     "first_full_account": 1913,
+     "by": "m_bohr",
+     "by_label": "Stationary states",
+     "years": 7,
+     "stated_before_observed": true
+    },
+    {
+     "id": "o_moseley",
+     "label": "Moseley's X-ray law",
+     "observed": 1913,
+     "first_full_account": 1913,
+     "by": "m_bohr",
+     "by_label": "Stationary states",
+     "years": 0,
+     "stated_before_observed": false
+    },
+    {
+     "id": "o_fh",
+     "label": "Franck–Hertz 4.9 eV steps",
+     "observed": 1914,
+     "first_full_account": 1915,
+     "by": "m_bohr",
+     "by_label": "Stationary states",
+     "years": 1,
+     "stated_before_observed": false
+    },
+    {
+     "id": "o_stark",
+     "label": "Stark effect in an E field",
+     "observed": 1913,
+     "first_full_account": 1916,
+     "by": "m_elec",
+     "by_label": "Atom in an electric field",
+     "years": 3,
+     "stated_before_observed": false
+    },
+    {
+     "id": "o_sg",
+     "label": "Stern–Gerlach: two beams",
+     "observed": 1922,
+     "first_full_account": null,
+     "by": null,
+     "by_label": null,
+     "years": null,
+     "stated_before_observed": false
+    },
+    {
+     "id": "o_helium",
+     "label": "Helium energy and terms",
+     "observed": 1923,
+     "first_full_account": null,
+     "by": null,
+     "by_label": null,
+     "years": null,
+     "stated_before_observed": false
+    }
+   ]
+  },
+  "v2.0": {
+   "sections": 16,
+   "paragraphs": 78,
+   "words": 7660,
+   "nodes": {
+    "total": 77,
+    "observables": 35,
+    "models": 21,
+    "state_spaces": 21,
+    "containing_h": 26
+   },
+   "edges": {
+    "total": 148,
+    "motivates": 39,
+    "accounts_for": 67,
+    "defines": 21,
+    "builds_on": 21,
+    "observable_state": 0
+   },
+   "accounts": {
+    "full": 43,
+    "partial": 10,
+    "failed": 14,
+    "stated_before_observed": 8
+   },
+   "operations": {
+    "NEW": 3,
+    "EXTEND": 3,
+    "RESTRICT": 4,
+    "MERGE": 1,
+    "REPLACE": 2,
+    "REFINE": 1,
+    "SPLIT": 2,
+    "RELABEL": 2,
+    "COMPOSE": 3
+   },
+   "state_spaces": {
+    "discrete": 14,
+    "continuous": 7
+   },
+   "open_at_end": [
+    {
+     "id": "o_helium",
+     "label": "Helium energy and terms"
+    }
+   ],
+   "references": {
+    "total": 128,
+    "checked": 72,
+    "from_memory": 56
+   },
+   "checks": {
+    "every_edge_has_one_end_in_the_model_layer": {
+     "holds": true,
+     "count": 148,
+     "of": 148
+    },
+    "every_state_space_has_one_incoming_edge_and_it_is_a_defining_edge": {
+     "holds": true,
+     "count": 21,
+     "of": 21
+    },
+    "edges_joining_an_observable_and_a_state_space": {
+     "holds": true,
+     "count": 0
+    },
+    "every_model_is_motivated_by_an_observable": {
+     "holds": true,
+     "count": 21,
+     "of": 21
+    }
+   },
+   "years_to_first_full_account": [
+    {
+     "id": "o_boyle",
+     "label": "Boyle's law, pV constant",
+     "observed": 1662,
+     "first_full_account": 1687,
+     "by": "m_static",
+     "by_label": "Static particle model",
+     "years": 25,
+     "stated_before_observed": false
+    },
+    {
+     "id": "o_mass",
+     "label": "Mass conserved in reactions",
+     "observed": 1789,
+     "first_full_account": 1808,
+     "by": "m_dalton",
+     "by_label": "Atoms with fixed weights",
+     "years": 19,
+     "stated_before_observed": false
+    },
+    {
+     "id": "o_defprop",
+     "label": "Definite proportions",
+     "observed": 1794,
+     "first_full_account": 1808,
+     "by": "m_dalton",
+     "by_label": "Atoms with fixed weights",
+     "years": 14,
+     "stated_before_observed": false
+    },
+    {
+     "id": "o_partial",
+     "label": "Partial pressures add",
+     "observed": 1801,
+     "first_full_account": 1801,
+     "by": "m_dalton",
+     "by_label": "Atoms with fixed weights",
+     "years": 0,
+     "stated_before_observed": false
+    },
+    {
+     "id": "o_multprop",
+     "label": "Multiple proportions",
+     "observed": 1808,
+     "first_full_account": 1808,
+     "by": "m_dalton",
+     "by_label": "Atoms with fixed weights",
+     "years": 0,
+     "stated_before_observed": true
+    },
+    {
+     "id": "o_volumes",
+     "label": "Combining volumes of gases",
+     "observed": 1808,
+     "first_full_account": 1811,
+     "by": "m_avog",
+     "by_label": "Molecules made of atoms",
+     "years": 3,
+     "stated_before_observed": false
+    },
+    {
+     "id": "o_weights",
+     "label": "One table of atomic weights",
+     "observed": 1858,
+     "first_full_account": 1858,
+     "by": "m_avog",
+     "by_label": "Molecules made of atoms",
+     "years": 0,
+     "stated_before_observed": false
+    },
+    {
+     "id": "o_electrolysis",
+     "label": "Faraday's electrolysis laws",
+     "observed": 1834,
+     "first_full_account": 1897,
+     "by": "m_electron",
+     "by_label": "Electrons in every atom",
+     "years": 63,
+     "stated_before_observed": false
+    },
+    {
+     "id": "o_lines",
+     "label": "Sharp lines for each element",
+     "observed": 1860,
+     "first_full_account": 1913,
+     "by": "m_bohr",
+     "by_label": "Stationary states",
+     "years": 53,
+     "stated_before_observed": false
+    },
+    {
+     "id": "o_size",
+     "label": "Atoms keep a size near 1 Å",
+     "observed": 1865,
+     "first_full_account": 1913,
+     "by": "m_bohr",
+     "by_label": "Stationary states",
+     "years": 48,
+     "stated_before_observed": false
+    },
+    {
+     "id": "o_periodic",
+     "label": "Periodic law of the elements",
+     "observed": 1869,
+     "first_full_account": 1925,
+     "by": "m_excl",
+     "by_label": "Exclusion principle",
+     "years": 56,
+     "stated_before_observed": false
+    },
+    {
+     "id": "o_balmer",
+     "label": "Balmer formula for hydrogen",
+     "observed": 1885,
+     "first_full_account": 1913,
+     "by": "m_bohr",
+     "by_label": "Stationary states",
+     "years": 28,
+     "stated_before_observed": false
+    },
+    {
+     "id": "o_fine",
+     "label": "Hydrogen lines are doublets",
+     "observed": 1887,
+     "first_full_account": 1916,
+     "by": "m_rel",
+     "by_label": "Relativistic orbits",
+     "years": 29,
+     "stated_before_observed": true
+    },
+    {
+     "id": "o_rydberg",
+     "label": "Rydberg constant and terms",
+     "observed": 1890,
+     "first_full_account": 1913,
+     "by": "m_bohr",
+     "by_label": "Stationary states",
+     "years": 23,
+     "stated_before_observed": false
+    },
+    {
+     "id": "o_alkali",
+     "label": "Alkali series s, p, d, f",
+     "observed": 1890,
+     "first_full_account": 1918,
+     "by": "m_sel",
+     "by_label": "Selection rules",
+     "years": 28,
+     "stated_before_observed": false
+    },
+    {
+     "id": "o_pickering",
+     "label": "Pickering lines (ζ Puppis)",
+     "observed": 1896,
+     "first_full_account": 1913,
+     "by": "m_bohr",
+     "by_label": "Stationary states",
+     "years": 17,
+     "stated_before_observed": true
+    },
+    {
+     "id": "o_zeeman",
+     "label": "Zeeman triplet in a B field",
+     "observed": 1896,
+     "first_full_account": 1896,
+     "by": "m_lorentz",
+     "by_label": "Elastically bound charge",
+     "years": 0,
+     "stated_before_observed": true
+    },
+    {
+     "id": "o_anom",
+     "label": "Anomalous Zeeman patterns",
+     "observed": 1897,
+     "first_full_account": 1926,
+     "by": "m_qms",
+     "by_label": "Quantum mechanics + spin",
+     "years": 29,
+     "stated_before_observed": false
+    },
+    {
+     "id": "o_em",
+     "label": "Cathode rays: one e/m",
+     "observed": 1897,
+     "first_full_account": 1896,
+     "by": "m_lorentz",
+     "by_label": "Elastically bound charge",
+     "years": -1,
+     "stated_before_observed": true
+    },
+    {
+     "id": "o_e",
+     "label": "Electron charge e measured",
+     "observed": 1899,
+     "first_full_account": 1899,
+     "by": "m_electron",
+     "by_label": "Electrons in every atom",
+     "years": 0,
+     "stated_before_observed": false
+    },
+    {
+     "id": "o_bb",
+     "label": "Black-body spectrum",
+     "observed": 1900,
+     "first_full_account": 1900,
+     "by": "m_planck",
+     "by_label": "Energy in quanta hν",
+     "years": 0,
+     "stated_before_observed": false
+    },
+    {
+     "id": "o_alpha",
+     "label": "α particles turned back",
+     "observed": 1909,
+     "first_full_account": 1911,
+     "by": "m_ruth",
+     "by_label": "Nuclear atom",
+     "years": 2,
+     "stated_before_observed": false
+    },
+    {
+     "id": "o_angle",
+     "label": "Scattering ∝ 1/sin^4(θ/2)",
+     "observed": 1913,
+     "first_full_account": 1911,
+     "by": "m_ruth",
+     "by_label": "Nuclear atom",
+     "years": -2,
+     "stated_before_observed": true
+    },
+    {
+     "id": "o_series",
+     "label": "Lyman to Pfund series",
+     "observed": 1906,
+     "first_full_account": 1913,
+     "by": "m_bohr",
+     "by_label": "Stationary states",
+     "years": 7,
+     "stated_before_observed": true
+    },
+    {
+     "id": "o_moseley",
+     "label": "Moseley's X-ray law",
+     "observed": 1913,
+     "first_full_account": 1913,
+     "by": "m_bohr",
+     "by_label": "Stationary states",
+     "years": 0,
+     "stated_before_observed": false
+    },
+    {
+     "id": "o_fh",
+     "label": "Franck–Hertz 4.9 eV steps",
+     "observed": 1914,
+     "first_full_account": 1915,
+     "by": "m_bohr",
+     "by_label": "Stationary states",
+     "years": 1,
+     "stated_before_observed": false
+    },
+    {
+     "id": "o_stark",
+     "label": "Stark effect in an E field",
+     "observed": 1913,
+     "first_full_account": 1916,
+     "by": "m_elec",
+     "by_label": "Atom in an electric field",
+     "years": 3,
+     "stated_before_observed": false
+    },
+    {
+     "id": "o_sg",
+     "label": "Stern–Gerlach: two beams",
+     "observed": 1922,
+     "first_full_account": 1927,
+     "by": "m_qms",
+     "by_label": "Quantum mechanics + spin",
+     "years": 5,
+     "stated_before_observed": false
+    },
+    {
+     "id": "o_helium",
+     "label": "Helium energy and terms",
+     "observed": 1923,
+     "first_full_account": null,
+     "by": null,
+     "by_label": null,
+     "years": null,
+     "stated_before_observed": false
+    },
+    {
+     "id": "o_doublet",
+     "label": "Alkali lines are pairs",
+     "observed": 1890,
+     "first_full_account": 1926,
+     "by": "m_spin",
+     "by_label": "Spinning electron",
+     "years": 36,
+     "stated_before_observed": false
+    },
+    {
+     "id": "o_runge",
+     "label": "Rules of the Zeeman types",
+     "observed": 1899,
+     "first_full_account": 1924,
+     "by": "m_two",
+     "by_label": "Two-valued electron",
+     "years": 25,
+     "stated_before_observed": false
+    },
+    {
+     "id": "o_pb",
+     "label": "Paschen–Back effect",
+     "observed": 1912,
+     "first_full_account": 1923,
+     "by": "m_core",
+     "by_label": "Magnetic core model",
+     "years": 11,
+     "stated_before_observed": false
+    },
+    {
+     "id": "o_gyro",
+     "label": "Magnetised iron: factor 2",
+     "observed": 1915,
+     "first_full_account": 1925,
+     "by": "m_spin",
+     "by_label": "Spinning electron",
+     "years": 10,
+     "stated_before_observed": false
+    },
+    {
+     "id": "o_g",
+     "label": "Landé's g-formula",
+     "observed": 1923,
+     "first_full_account": 1926,
+     "by": "m_qms",
+     "by_label": "Quantum mechanics + spin",
+     "years": 3,
+     "stated_before_observed": false
+    },
+    {
+     "id": "o_pt",
+     "label": "Hydrogen beam: two branches",
+     "observed": 1927,
+     "first_full_account": 1927,
+     "by": "m_qms",
+     "by_label": "Quantum mechanics + spin",
+     "years": 0,
+     "stated_before_observed": false
+    }
+   ]
+  }
+ },
+ "diff_v1.0_to_v2.0": {
+  "nodes_added": [
+   {
+    "id": "o_doublet",
+    "layer": "O",
+    "label": "Alkali lines are pairs",
+    "year": 1890,
+    "section": 4
+   },
+   {
+    "id": "o_runge",
+    "layer": "O",
+    "label": "Rules of the Zeeman types",
+    "year": 1899,
+    "section": 5
+   },
+   {
+    "id": "o_pb",
+    "layer": "O",
+    "label": "Paschen–Back effect",
+    "year": 1912,
+    "section": 11
+   },
+   {
+    "id": "o_gyro",
+    "layer": "O",
+    "label": "Magnetised iron: factor 2",
+    "year": 1915,
+    "section": 11
+   },
+   {
+    "id": "o_g",
+    "layer": "O",
+    "label": "Landé's g-formula",
+    "year": 1923,
+    "section": 13
+   },
+   {
+    "id": "o_pt",
+    "layer": "O",
+    "label": "Hydrogen beam: two branches",
+    "year": 1927,
+    "section": 16
+   },
+   {
+    "id": "m_core",
+    "layer": "M",
+    "label": "Magnetic core model",
+    "year": 1923,
+    "section": 13
+   },
+   {
+    "id": "m_two",
+    "layer": "M",
+    "label": "Two-valued electron",
+    "year": 1924,
+    "section": 14
+   },
+   {
+    "id": "m_excl",
+    "layer": "M",
+    "label": "Exclusion principle",
+    "year": 1925,
+    "section": 14
+   },
+   {
+    "id": "m_spin",
+    "layer": "M",
+    "label": "Spinning electron",
+    "year": 1925,
+    "section": 15
+   },
+   {
+    "id": "m_qm",
+    "layer": "M",
+    "label": "Quantum mechanics",
+    "year": 1925,
+    "section": 16
+   },
+   {
+    "id": "m_qms",
+    "layer": "M",
+    "label": "Quantum mechanics + spin",
+    "year": 1926,
+    "section": 16
+   },
+   {
+    "id": "s_core",
+    "layer": "S",
+    "label": "Core and electron",
+    "year": 1923,
+    "section": 13
+   },
+   {
+    "id": "s_four",
+    "layer": "S",
+    "label": "Electron: four numbers",
+    "year": 1924,
+    "section": 14
+   },
+   {
+    "id": "s_config",
+    "layer": "S",
+    "label": "One electron per state",
+    "year": 1925,
+    "section": 14
+   },
+   {
+    "id": "s_spin",
+    "layer": "S",
+    "label": "Orbit and spin",
+    "year": 1925,
+    "section": 15
+   },
+   {
+    "id": "s_hil",
+    "layer": "S",
+    "label": "State vectors ψ",
+    "year": 1926,
+    "section": 16
+   },
+   {
+    "id": "s_qm",
+    "layer": "S",
+    "label": "State vectors with spin",
+    "year": 1926,
+    "section": 16
+   }
+  ],
+  "nodes_removed": [],
+  "nodes_changed": [
+   "o_anom"
+  ],
+  "edges_added": [
+   {
+    "id": "o_anom>m_core",
+    "kind": "motivate",
+    "section": 13
+   },
+   {
+    "id": "o_doublet>m_core",
+    "kind": "motivate",
+    "section": 13
+   },
+   {
+    "id": "o_gyro>m_core",
+    "kind": "motivate",
+    "section": 13
+   },
+   {
+    "id": "o_runge>m_two",
+    "kind": "motivate",
+    "section": 14
+   },
+   {
+    "id": "o_g>m_two",
+    "kind": "motivate",
+    "section": 14
+   },
+   {
+    "id": "o_periodic>m_excl",
+    "kind": "motivate",
+    "section": 14
+   },
+   {
+    "id": "o_doublet>m_spin",
+    "kind": "motivate",
+    "section": 15
+   },
+   {
+    "id": "o_g>m_spin",
+    "kind": "motivate",
+    "section": 15
+   },
+   {
+    "id": "o_lines>m_qm",
+    "kind": "motivate",
+    "section": 16
+   },
+   {
+    "id": "o_helium>m_qm",
+    "kind": "motivate",
+    "section": 16
+   },
+   {
+    "id": "o_anom>m_qms",
+    "kind": "motivate",
+    "section": 16
+   },
+   {
+    "id": "o_g>m_qms",
+    "kind": "motivate",
+    "section": 16
+   },
+   {
+    "id": "s_m>m_core",
+    "kind": "build",
+    "section": 13
+   },
+   {
+    "id": "s_core>m_two",
+    "kind": "build",
+    "section": 14
+   },
+   {
+    "id": "s_four>m_excl",
+    "kind": "build",
+    "section": 14
+   },
+   {
+    "id": "s_four>m_spin",
+    "kind": "build",
+    "section": 15
+   },
+   {
+    "id": "s_trans>m_qm",
+    "kind": "build",
+    "section": 16
+   },
+   {
+    "id": "s_hil>m_qms",
+    "kind": "build",
+    "section": 16
+   },
+   {
+    "id": "s_spin>m_qms",
+    "kind": "build",
+    "section": 16
+   },
+   {
+    "id": "m_core>s_core",
+    "kind": "define",
+    "operation": "COMPOSE",
+    "section": 13
+   },
+   {
+    "id": "m_two>s_four",
+    "kind": "define",
+    "operation": "RELABEL",
+    "section": 14
+   },
+   {
+    "id": "m_excl>s_config",
+    "kind": "define",
+    "operation": "RESTRICT",
+    "section": 14
+   },
+   {
+    "id": "m_qm>s_hil",
+    "kind": "define",
+    "operation": "REPLACE",
+    "section": 16
+   },
+   {
+    "id": "m_spin>s_spin",
+    "kind": "define",
+    "operation": "COMPOSE",
+    "section": 15
+   },
+   {
+    "id": "m_qms>s_qm",
+    "kind": "define",
+    "operation": "COMPOSE",
+    "section": 16
+   },
+   {
+    "id": "m_mag>o_gyro",
+    "kind": "account",
+    "status": "fail",
+    "section": 11
+   },
+   {
+    "id": "m_core>o_pb",
+    "kind": "account",
+    "status": "ok",
+    "section": 13
+   },
+   {
+    "id": "m_core>o_g",
+    "kind": "account",
+    "status": "partial",
+    "section": 13
+   },
+   {
+    "id": "m_core>o_anom",
+    "kind": "account",
+    "status": "partial",
+    "section": 13
+   },
+   {
+    "id": "m_core>o_doublet",
+    "kind": "account",
+    "status": "partial",
+    "section": 13
+   },
+   {
+    "id": "m_core>o_runge",
+    "kind": "account",
+    "status": "fail",
+    "section": 14
+   },
+   {
+    "id": "m_two>o_runge",
+    "kind": "account",
+    "status": "ok",
+    "section": 14
+   },
+   {
+    "id": "m_excl>o_periodic",
+    "kind": "account",
+    "status": "ok",
+    "section": 14
+   },
+   {
+    "id": "m_spin>o_gyro",
+    "kind": "account",
+    "status": "ok",
+    "section": 15
+   },
+   {
+    "id": "m_spin>o_doublet",
+    "kind": "account",
+    "status": "ok",
+    "section": 15
+   },
+   {
+    "id": "m_spin>o_g",
+    "kind": "account",
+    "status": "partial",
+    "section": 15
+   },
+   {
+    "id": "m_qm>o_balmer",
+    "kind": "account",
+    "status": "ok",
+    "section": 16
+   },
+   {
+    "id": "m_qm>o_anom",
+    "kind": "account",
+    "status": "fail",
+    "section": 16
+   },
+   {
+    "id": "m_qm>o_pt",
+    "kind": "account",
+    "status": "fail",
+    "section": 16
+   },
+   {
+    "id": "m_qms>o_g",
+    "kind": "account",
+    "status": "ok",
+    "section": 16
+   },
+   {
+    "id": "m_qms>o_anom",
+    "kind": "account",
+    "status": "ok",
+    "section": 16
+   },
+   {
+    "id": "m_qms>o_pb",
+    "kind": "account",
+    "status": "ok",
+    "section": 16
+   },
+   {
+    "id": "m_qms>o_zeeman",
+    "kind": "account",
+    "status": "ok",
+    "section": 16
+   },
+   {
+    "id": "m_qms>o_fine",
+    "kind": "account",
+    "status": "ok",
+    "section": 16
+   },
+   {
+    "id": "m_qms>o_sg",
+    "kind": "account",
+    "status": "ok",
+    "section": 16
+   },
+   {
+    "id": "m_qms>o_pt",
+    "kind": "account",
+    "status": "ok",
+    "section": 16
+   }
+  ],
+  "edges_removed": [],
+  "edges_changed": [],
+  "sections_added": [
+   {
+    "index": 12,
+    "years": "1921–1923",
+    "title": "The open ends of 1923",
+    "paragraphs": 3
+   },
+   {
+    "index": 13,
+    "years": "1920–1923",
+    "title": "A formula with half-integers",
+    "paragraphs": 5
+   },
+   {
+    "index": 14,
+    "years": "1924–1925",
+    "title": "The half-unit moves to the electron",
+    "paragraphs": 5
+   },
+   {
+    "index": 15,
+    "years": "1925–1926",
+    "title": "The fourth number as a spin",
+    "paragraphs": 4
+   },
+   {
+    "index": 16,
+    "years": "1925–1927",
+    "title": "State vectors and a spin factor",
+    "paragraphs": 8
+   }
+  ],
+  "sections_removed": [
+   {
+    "index": 12,
+    "title": "What stayed open"
+   }
+  ],
+  "paragraphs_unchanged": 48,
+  "paragraphs_of_the_earlier_version_changed_or_dropped": 6,
+  "paragraphs_new_or_rewritten": 30,
+  "observables_closed": [
+   {
+    "id": "o_periodic",
+    "label": "Periodic law of the elements"
+   },
+   {
+    "id": "o_anom",
+    "label": "Anomalous Zeeman patterns"
+   },
+   {
+    "id": "o_sg",
+    "label": "Stern–Gerlach: two beams"
+   }
+  ],
+  "observables_still_open": [
+   {
+    "id": "o_helium",
+    "label": "Helium energy and terms"
+   }
+  ],
+  "references_added": 42,
+  "references_newly_checked": [
+   "uhlenbeck1925",
+   "lande1923"
+  ]
+ }
+}

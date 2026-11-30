@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+message: "If you use this graph, its data or the reader, please cite it as below."
+title: "The atomic model as a growing graph: observables, models and state spaces from Boyle's law to the electron with spin"
+authors:
+  - family-names: "Hossain"
+    given-names: "Tahmeed"
+    affiliation: "Department of Theoretical Physics, University of Dhaka"
+version: "2.0"
+date-released: "2026-11-30"
+url: "https://tahmeedhossain.github.io/GEN_Atomic_Model/"
+repository-code: "https://github.com/tahmeedhossain/GEN_Atomic_Model"
+license: MIT
+keywords:
+  - atomic model
+  - history of physics
+  - old quantum theory
+  - anomalous Zeeman effect
+  - electron spin
+  - knowledge graph
+  - visualization

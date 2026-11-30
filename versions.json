@@ -1,0 +1,33 @@
+{
+ "latest": "v2.0",
+ "site": "https://tahmeedhossain.github.io/GEN_Atomic_Model/",
+ "versions": [
+  {
+   "id": "v2.0",
+   "name": "To the electron with spin",
+   "path": "v2.0/",
+   "latest": true,
+   "range": "1662 to 1927",
+   "data": "data/v2.0_atomic_model_graph.json",
+   "released": "2026-11-30",
+   "sections": 16,
+   "paragraphs": 78,
+   "nodes": 77,
+   "edges": 148,
+   "open_at_end": 1
+  },
+  {
+   "id": "v1.0",
+   "name": "Boyle to Bohr and Sommerfeld",
+   "path": "v1.0/",
+   "range": "1662 to 1925",
+   "data": "data/v1.0_atomic_model_graph.json",
+   "released": "2026-11-29",
+   "sections": 12,
+   "paragraphs": 54,
+   "nodes": 59,
+   "edges": 102,
+   "open_at_end": 4
+  }
+ ]
+}

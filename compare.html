@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en" data-gen-version="">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Compare versions: the atomic model as a growing graph</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Newsreader:opsz,wght@6..72,600&family=Instrument+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#ECEFF2; --panel:#FFFFFF; --ink:#1B232E; --muted:#5A6573; --line:#CBD2DA;
+  --obs:#A86C12; --model:#6D45B8; --state:#0A8A7A; --accent:#1F6CD0;
+  --serif:"Newsreader", Georgia, serif; --sans:"Instrument Sans", system-ui, -apple-system, "Segoe UI", sans-serif;
+  color-scheme:light;
+}
+@media (prefers-color-scheme: dark){
+  :root:not([data-theme="light"]){ --bg:#121A23; --panel:#1C2632; --ink:#E4E9EE; --muted:#93A0AE; --line:#2D3947;
+    --obs:#CA8E36; --model:#A088E6; --state:#28B19D; --accent:#5EA3F5; color-scheme:dark; }
+}
+*,*::before,*::after{box-sizing:border-box}
+html,body{height:100%}
+body{margin:0; background:var(--bg); color:var(--ink); font-family:var(--sans); font-size:15px; display:flex; flex-direction:column}
+a{color:var(--accent)}
+a:focus-visible, button:focus-visible, select:focus-visible{outline:2px solid var(--accent); outline-offset:2px}
+.bar{display:flex; flex-wrap:wrap; align-items:center; gap:8px 18px; padding:9px 16px; border-bottom:1px solid var(--line)}
+.bar h1{font-family:var(--serif); font-weight:600; font-size:1.15rem; margin:0 auto 0 0}
+.bar h1 a{color:var(--ink); text-decoration:none}
+.pick{display:flex; align-items:center; gap:8px; flex-wrap:wrap}
+.pick label{display:flex; gap:6px; align-items:center; font-size:.85rem; color:var(--muted)}
+select{font:inherit; font-size:.86rem; color:var(--ink); background:var(--panel); border:1px solid var(--line); border-radius:7px; padding:5px 8px}
+button{font:inherit; font-size:.82rem; color:var(--ink); background:var(--panel); border:1px solid var(--line); border-radius:7px; padding:5px 10px; cursor:pointer}
+button:hover, select:hover{border-color:var(--muted)}
+.panes{flex:1; min-height:0; display:grid; grid-template-columns:1fr 1fr; gap:1px; background:var(--line)}
+.pane{display:flex; flex-direction:column; min-width:0; min-height:0; background:var(--bg)}
+.phead{display:flex; gap:10px; align-items:baseline; padding:6px 12px; font-size:.82rem; border-bottom:1px solid var(--line); background:var(--panel)}
+.phead b{font-size:.9rem; white-space:nowrap}
+.phead span{color:var(--muted); flex:1; min-width:0; overflow:hidden; text-overflow:ellipsis; white-space:nowrap}
+.phead a{white-space:nowrap}
+iframe{flex:1; width:100%; border:0; background:var(--bg)}
+.note{font-size:.8rem; color:var(--muted); padding:6px 16px; border-top:1px solid var(--line); margin:0}
+@media (max-width: 900px){
+  body{height:auto; display:block}
+  .panes{display:block}
+  .pane{height:86vh; border-bottom:1px solid var(--line)}
+}
+</style>
+</head>
+<body>
+<header class="bar">
+  <h1><a href="./">Compare versions</a></h1>
+  <div class="pick">
+    <label for="a">Left</label><select id="a" aria-label="Left version"></select>
+    <button type="button" id="swap" aria-label="Swap left and right versions">Swap</button>
+    <label for="b">Right</label><select id="b" aria-label="Right version"></select>
+  </div>
+  <span id="gen-version"></span>
+  <a href="./#versions">What changed</a>
+</header>
+<div class="panes">
+  <section class="pane" aria-label="Left version"><div class="phead"><b id="ta"></b><span id="sa"></span><a id="oa" href="#">Open on its own</a></div><iframe id="fa" title="Left version"></iframe></section>
+  <section class="pane" aria-label="Right version"><div class="phead"><b id="tb"></b><span id="sb"></span><a id="ob" href="#">Open on its own</a></div><iframe id="fb" title="Right version"></iframe></section>
+</div>
+<p class="note">Each side is a full, independent copy of that version: scroll each one on its own. Sections 1 to 11 tell the same history in both. v2.0 adds observables to sections 4, 5 and 11, rewrites section 12 and adds sections 13 to 16.</p>
+<script src="assets/versions.js"></script>
+<script>
+(function(){
+  const V = window.GEN_VERSIONS, ids = V.map(v => v.id);
+  const q = new URLSearchParams(location.search);
+  let a = ids.includes(q.get("a")) ? q.get("a") : "v1.0";
+  let b = ids.includes(q.get("b")) ? q.get("b") : "v2.0";
+  const sa = document.getElementById("a"), sb = document.getElementById("b");
+  [sa, sb].forEach(s => s.innerHTML = V.slice().reverse().map(v => `<option value="${v.id}">${v.id}, ${v.name}</option>`).join(""));
+  function show(){
+    sa.value = a; sb.value = b;
+    [["a", a], ["b", b]].forEach(([k, id]) => {
+      const v = V.find(x => x.id === id);
+      document.getElementById("t" + k).textContent = v.id + ", " + v.name;
+      document.getElementById("s" + k).textContent = v.summary;
+      document.getElementById("o" + k).href = v.path;
+      const f = document.getElementById("f" + k), src = v.path + "index.html?embed=1";
+      if (f.getAttribute("src") !== src) f.setAttribute("src", src);
+    });
+    history.replaceState(null, "", "?a=" + a + "&b=" + b);
+  }
+  sa.onchange = () => { a = sa.value; show(); };
+  sb.onchange = () => { b = sb.value; show(); };
+  document.getElementById("swap").onclick = () => { [a, b] = [b, a]; show(); };
+  show();
+})();
+</script>
+</body>
+</html>

@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en" data-gen-version="v2.0">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Atomic model as a growing graph (v2.0)</title>
+<meta name="description" content="The model of the atom from Boyle's law to the quantum mechanics of an electron with spin, as a graph of observables, models and state spaces that grows as the text is read. Version 2.0.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,600;1,6..72,400&family=Instrument+Sans:wght@400;500;600&family=STIX+Two+Text&display=swap" rel="stylesheet">
+<style>
+/*__CSS__*/
+</style>
+</head>
+<body>
+<div class="app">
+<header>
+  <h1>Atomic model as a growing graph</h1>
+  <nav class="rail" id="rail" aria-label="Sections"></nav>
+  <span id="gen-version"></span>
+</header>
+<main>
+  <article id="reader" aria-label="Historical note"></article>
+  <section class="canvas" aria-label="Graph of observables, models and state spaces">
+    <div class="cbar">
+      <div class="caption"><div class="c1" id="cap1">The complete graph</div><div class="c2" id="cap2"></div></div>
+      <div class="tools">
+        <button class="btn" id="prev" aria-label="Previous paragraph" title="Previous paragraph">‹</button>
+        <button class="btn" id="next" aria-label="Next paragraph" title="Next paragraph">›</button>
+        <label title="Move the view to what the current paragraph adds"><input type="checkbox" id="autofit" checked> Follow</label>
+        <button class="btn" id="wholeBtn" aria-pressed="false" title="Show every node and edge">Whole graph</button>
+        <button class="btn" id="keyBtn" aria-pressed="false">Key</button>
+      </div>
+    </div>
+    <div class="stage" id="stage">
+      <svg id="graph" role="img" aria-label="Three columns of nodes: observables, models and state spaces. Every edge has one end in the model column."></svg>
+      <div class="legend" id="legend"></div>
+      <div id="card" role="dialog" aria-label="Details"><div class="chead"><button class="x" id="cardX" aria-label="Close">×</button></div><div class="cbody" id="cardBody"></div></div>
+    </div>
+    <div class="sbar" id="sbar" aria-live="off"></div>
+  </section>
+</main>
+</div>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/d3/7.8.5/d3.min.js"></script>
+<script>
+/*__DATA__*/
+</script>
+<script>
+/*__ENGINE__*/
+</script>
+<script src="../assets/versions.js"></script>
+</body>
+</html>

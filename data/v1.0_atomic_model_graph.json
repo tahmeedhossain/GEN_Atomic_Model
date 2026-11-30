@@ -1,0 +1,3948 @@
+{
+ "schema": "gen-epistemic-network/atomic-1",
+ "version": "1.0",
+ "title": "Atomic model as a growing graph, 1662 to 1925",
+ "page": "https://tahmeedhossain.github.io/GEN_Atomic_Model/v1.0/",
+ "previous": null,
+ "nodes": [
+  {
+   "id": "o_boyle",
+   "layer": "O",
+   "label": "Boyle's law, pV constant",
+   "year": 1662,
+   "when": "1662, Boyle",
+   "quantum": false,
+   "description": "At constant temperature the pressure of a fixed quantity of air is inversely proportional to its volume. Boyle published the measurements in 1662; Mariotte stated the law independently in the 1670s.",
+   "formulas": [
+    "p V = constant (T fixed)"
+   ],
+   "refs": [
+    "boyle1662"
+   ],
+   "paragraph": 0,
+   "section": 1
+  },
+  {
+   "id": "o_mass",
+   "layer": "O",
+   "label": "Mass conserved in reactions",
+   "year": 1789,
+   "when": "1789, Lavoisier",
+   "quantum": false,
+   "description": "The total weight of the substances is the same before and after a chemical change. Lavoisier made this a working principle of quantitative chemistry.",
+   "refs": [
+    "lavoisier1789"
+   ],
+   "paragraph": 4,
+   "section": 2
+  },
+  {
+   "id": "o_defprop",
+   "layer": "O",
+   "label": "Definite proportions",
+   "year": 1794,
+   "when": "1794–1799, Proust",
+   "quantum": false,
+   "description": "A given compound contains its elements in fixed proportions by weight, whatever its source or mode of preparation. Proust stated this in 1794 and defended it against Berthollet during the following decade.",
+   "refs": [
+    "proust1794"
+   ],
+   "paragraph": 4,
+   "section": 2
+  },
+  {
+   "id": "o_partial",
+   "layer": "O",
+   "label": "Partial pressures add",
+   "year": 1801,
+   "when": "1801, Dalton (printed 1802)",
+   "quantum": false,
+   "description": "In a mixture of gases each gas exerts the pressure it would exert if it occupied the vessel alone, and the total pressure is the sum.",
+   "refs": [
+    "dalton1802"
+   ],
+   "paragraph": 5,
+   "section": 2
+  },
+  {
+   "id": "o_multprop",
+   "layer": "O",
+   "label": "Multiple proportions",
+   "year": 1808,
+   "when": "1803–1808, Dalton; Thomson and Wollaston",
+   "quantum": false,
+   "description": "When two elements form more than one compound, the weights of one that combine with a fixed weight of the other are in ratios of small whole numbers. Dalton obtained the rule from his atoms and found instances in his own analyses in 1803–04. Thomson and Wollaston confirmed it on salts in 1808. Roscoe and Harden showed from Dalton's notebooks that the rule followed from the theory and did not lead to it.",
+   "refs": [
+    "thomson1807",
+    "wollaston1808",
+    "roscoe1896"
+   ],
+   "paragraph": 7,
+   "section": 2
+  },
+  {
+   "id": "o_volumes",
+   "layer": "O",
+   "label": "Combining volumes of gases",
+   "year": 1808,
+   "when": "announced 31 December 1808, Gay-Lussac (printed 1809)",
+   "quantum": false,
+   "description": "Gases combine in simple ratios by volume, and the volume of a gaseous product is in a simple ratio to the volumes of its components: 2 volumes of hydrogen and 1 of oxygen give 2 of steam.",
+   "formulas": [
+    "2 vol hydrogen + 1 vol oxygen → 2 vol steam"
+   ],
+   "refs": [
+    "gaylussac1809"
+   ],
+   "paragraph": 8,
+   "section": 3
+  },
+  {
+   "id": "o_weights",
+   "layer": "O",
+   "label": "One table of atomic weights",
+   "year": 1858,
+   "when": "1858, Cannizzaro; adopted after 1860",
+   "quantum": false,
+   "description": "Vapour densities and analyses of many compounds, treated with Avogadro's hypothesis, give a single consistent set of atomic and molecular weights.",
+   "refs": [
+    "cannizzaro1858"
+   ],
+   "paragraph": 10,
+   "section": 3
+  },
+  {
+   "id": "o_electrolysis",
+   "layer": "O",
+   "label": "Faraday's electrolysis laws",
+   "year": 1834,
+   "when": "1833–1834, Faraday",
+   "quantum": false,
+   "description": "The mass of a substance released at an electrode is proportional to the charge passed, and the same charge releases chemically equivalent masses of different substances. With atoms, this means a fixed charge for each ion of a given valence.",
+   "refs": [
+    "faraday1834",
+    "helmholtz1881"
+   ],
+   "paragraph": 11,
+   "section": 4
+  },
+  {
+   "id": "o_lines",
+   "layer": "O",
+   "label": "Sharp lines for each element",
+   "year": 1860,
+   "when": "1814, Fraunhofer; 1859–1860, Kirchhoff and Bunsen",
+   "quantum": false,
+   "description": "Fraunhofer mapped several hundred dark lines in the solar spectrum. Kirchhoff and Bunsen showed that each element emits and absorbs its own set of sharp lines at fixed wavelengths, in the laboratory and in the Sun.",
+   "refs": [
+    "fraunhofer1817",
+    "kirchhoff1860"
+   ],
+   "paragraph": 12,
+   "section": 4
+  },
+  {
+   "id": "o_size",
+   "layer": "O",
+   "label": "Atoms keep a size near 1 Å",
+   "year": 1865,
+   "when": "1865, Loschmidt",
+   "quantum": false,
+   "description": "Atoms and molecules have a definite size, the same for every atom of an element and unchanged by collisions. Loschmidt obtained the first estimate, about 1 nm for a molecule of air, from the kinetic theory of gases and the density of liquids; later values for single atoms are near 10^−10 m. The number is obtained through the kinetic theory, so it is a measurement that depends on a model.",
+   "refs": [
+    "loschmidt1865",
+    "clausius1857"
+   ],
+   "paragraph": 13,
+   "section": 4
+  },
+  {
+   "id": "o_periodic",
+   "layer": "O",
+   "label": "Periodic law of the elements",
+   "year": 1869,
+   "when": "1869, Mendeleev; 1870, Lothar Meyer",
+   "quantum": false,
+   "description": "When the elements are ordered by atomic weight their chemical properties recur at regular intervals.",
+   "refs": [
+    "mendeleev1869"
+   ],
+   "paragraph": 13,
+   "section": 4
+  },
+  {
+   "id": "o_balmer",
+   "layer": "O",
+   "label": "Balmer formula for hydrogen",
+   "year": 1885,
+   "when": "1885, Balmer",
+   "quantum": false,
+   "description": "The four visible lines of hydrogen fit one formula with a single constant. The formula also gave the ultraviolet lines of the same series, which had already been measured in the spectra of stars.",
+   "formulas": [
+    "λ = B n^2/(n^2 − 4),  B = 364.56 nm,  n = 3, 4, 5, 6"
+   ],
+   "refs": [
+    "balmer1885"
+   ],
+   "paragraph": 14,
+   "section": 4
+  },
+  {
+   "id": "o_fine",
+   "layer": "O",
+   "label": "Hydrogen lines are doublets",
+   "year": 1887,
+   "when": "1887, Michelson and Morley; 1916, Paschen (He^+)",
+   "quantum": false,
+   "description": "With an interferometer the red hydrogen line is found to be a close pair of lines. In 1916 Paschen resolved the corresponding structure, sixteen times wider, of the He^+ line at 468.6 nm.",
+   "refs": [
+    "michelson1887",
+    "paschen1916"
+   ],
+   "paragraph": 14,
+   "section": 4
+  },
+  {
+   "id": "o_rydberg",
+   "layer": "O",
+   "label": "Rydberg constant and terms",
+   "year": 1890,
+   "when": "1888–1890, Rydberg; 1908, Ritz",
+   "quantum": false,
+   "description": "The wavenumber of every line of a series is the difference of two terms, and the constant R in the terms is the same for all elements. Ritz stated the general fact as the combination principle.",
+   "formulas": [
+    "1/λ = R [ 1/(m_1 + μ_1)^2 − 1/(m_2 + μ_2)^2 ]"
+   ],
+   "refs": [
+    "rydberg1890",
+    "ritz1908"
+   ],
+   "paragraph": 15,
+   "section": 4
+  },
+  {
+   "id": "o_alkali",
+   "layer": "O",
+   "label": "Alkali series s, p, d, f",
+   "year": 1890,
+   "when": "1890, Rydberg; fundamental series 1907, Bergmann",
+   "quantum": false,
+   "description": "The lines of the alkali metals fall into sharp, principal and diffuse series, later joined by the fundamental series. The series combine in a fixed pattern: sharp and diffuse terms combine with principal terms.",
+   "refs": [
+    "rydberg1890",
+    "bergmann1907"
+   ],
+   "paragraph": 15,
+   "section": 4
+  },
+  {
+   "id": "o_pickering",
+   "layer": "O",
+   "label": "Pickering lines (ζ Puppis)",
+   "year": 1896,
+   "when": "1896–1897, Pickering; 1912, Fowler",
+   "quantum": false,
+   "description": "A series of lines in the spectrum of the star ζ Puppis that alternates with the Balmer lines and fits Balmer's formula only with half-integers. Fowler produced lines of this kind in a discharge through hydrogen and helium in 1912. Both ascribed them to hydrogen.",
+   "refs": [
+    "pickering1896",
+    "bohr1913n"
+   ],
+   "paragraph": 15,
+   "section": 4
+  },
+  {
+   "id": "o_zeeman",
+   "layer": "O",
+   "label": "Zeeman triplet in a B field",
+   "year": 1896,
+   "when": "1896–1897, Zeeman",
+   "quantum": false,
+   "description": "A spectral line emitted in a magnetic field broadens (sodium, 1896) and at higher resolution splits into three components (blue line of cadmium, 1897): one undisplaced and two displaced by ±eB/4πm_e, with the polarisations that Lorentz had predicted. This is called the normal Zeeman effect.",
+   "formulas": [
+    "ν = ν_0,  ν_0 ± eB/4πm_e"
+   ],
+   "refs": [
+    "zeeman1897",
+    "zeeman1897b",
+    "kox1997",
+    "nobelzeeman"
+   ],
+   "paragraph": 17,
+   "section": 5
+  },
+  {
+   "id": "o_anom",
+   "layer": "O",
+   "label": "Anomalous Zeeman patterns",
+   "year": 1897,
+   "when": "December 1897, Preston; 1898, Cornu",
+   "quantum": false,
+   "description": "Most lines split into more than three components in a magnetic field: four for sodium D_1 and six for D_2. The patterns were fitted by Landé's empirical factors in 1921–23 and explained only with electron spin in 1925.",
+   "refs": [
+    "preston1898",
+    "lande1923",
+    "schmidt2023"
+   ],
+   "paragraph": 19,
+   "section": 5
+  },
+  {
+   "id": "o_em",
+   "layer": "O",
+   "label": "Cathode rays: one e/m",
+   "year": 1897,
+   "when": "1897, Wiechert, Kaufmann, J. J. Thomson",
+   "quantum": false,
+   "description": "Cathode rays are deflected by electric and magnetic fields as negatively charged particles with a single ratio of charge to mass, of order 10^11 C/kg (modern value 1.76 × 10^11 C/kg). The ratio does not depend on the gas or on the metal of the cathode and is about a thousand times the ratio for the hydrogen ion in electrolysis.",
+   "refs": [
+    "thomson1897",
+    "thomson1899"
+   ],
+   "paragraph": 20,
+   "section": 5
+  },
+  {
+   "id": "o_e",
+   "layer": "O",
+   "label": "Electron charge e measured",
+   "year": 1899,
+   "when": "1899, J. J. Thomson; 1909–1913, Millikan",
+   "quantum": false,
+   "description": "The charge of the corpuscle, measured separately from its mass, is of the same size as the charge of the hydrogen ion in electrolysis. The mass is therefore about a thousandth of the mass of a hydrogen atom. Millikan's oil-drop experiments gave e to about one per cent.",
+   "refs": [
+    "thomson1899",
+    "millikan1913"
+   ],
+   "paragraph": 20,
+   "section": 5
+  },
+  {
+   "id": "o_bb",
+   "layer": "O",
+   "label": "Black-body spectrum",
+   "year": 1900,
+   "when": "1899–1900, Lummer and Pringsheim; Rubens and Kurlbaum",
+   "quantum": false,
+   "description": "The spectral energy density of radiation in equilibrium at temperature T, measured from the near to the far infrared. Wien's formula fails at long wavelengths.",
+   "refs": [
+    "rubens1900"
+   ],
+   "paragraph": 22,
+   "section": 6
+  },
+  {
+   "id": "o_alpha",
+   "layer": "O",
+   "label": "α particles turned back",
+   "year": 1909,
+   "when": "1909, Geiger and Marsden",
+   "quantum": false,
+   "description": "A small fraction of the α particles that strike a metal foil, about 1 in 8000 for platinum, is scattered back on the side of incidence. The most probable deflection in a thin gold foil is of the order of one degree.",
+   "refs": [
+    "geiger1909",
+    "geiger1913",
+    "heilbron1968"
+   ],
+   "paragraph": 28,
+   "section": 8
+  },
+  {
+   "id": "o_angle",
+   "layer": "O",
+   "label": "Scattering ∝ 1/sin^4(θ/2)",
+   "year": 1913,
+   "when": "1913, Geiger and Marsden",
+   "quantum": false,
+   "description": "The number of α particles scattered through the angle θ varies as 1/sin^4(θ/2). It is proportional to the thickness of the foil, inversely proportional to the fourth power of the speed, and proportional to the square of a central charge of about half the atomic weight in units of e.",
+   "refs": [
+    "geiger1913"
+   ],
+   "paragraph": 30,
+   "section": 8
+  },
+  {
+   "id": "o_series",
+   "layer": "O",
+   "label": "Lyman to Pfund series",
+   "year": 1906,
+   "when": "1906–1914, Lyman; 1908, Paschen; 1922, Brackett; 1924, Pfund",
+   "quantum": false,
+   "description": "Series of hydrogen lines outside the visible range, in the ultraviolet (Lyman) and the infrared (Paschen, Brackett, Pfund). Each fits 1/λ = R (1/n′^2 − 1/n^2) with n′ = 1, 3, 4, 5.",
+   "formulas": [
+    "1/λ = R (1/n′^2 − 1/n^2),  n′ = 1, 3, 4, 5"
+   ],
+   "refs": [
+    "paschen1908"
+   ],
+   "paragraph": 36,
+   "section": 9
+  },
+  {
+   "id": "o_moseley",
+   "layer": "O",
+   "label": "Moseley's X-ray law",
+   "year": 1913,
+   "when": "1913–1914, Moseley",
+   "quantum": false,
+   "description": "The frequency of the strongest characteristic X-ray line increases from element to element as the square of Z − 1, where Z is the number of the element in the periodic table. Z orders the elements better than atomic weight does.",
+   "formulas": [
+    "ν(Kα) = ¾ R c (Z − 1)^2"
+   ],
+   "refs": [
+    "moseley1913"
+   ],
+   "paragraph": 37,
+   "section": 9
+  },
+  {
+   "id": "o_fh",
+   "layer": "O",
+   "label": "Franck–Hertz 4.9 eV steps",
+   "year": 1914,
+   "when": "April and May 1914, Franck and Hertz",
+   "quantum": false,
+   "description": "Electrons passing through mercury vapour collide elastically until their energy reaches 4.9 eV. They then lose 4.9 eV in a collision, and the vapour emits its ultraviolet line at 254 nm, for which hν = 4.9 eV.",
+   "refs": [
+    "franck1914",
+    "bohr1915"
+   ],
+   "paragraph": 37,
+   "section": 9
+  },
+  {
+   "id": "o_stark",
+   "layer": "O",
+   "label": "Stark effect in an E field",
+   "year": 1913,
+   "when": "1913, Stark; Lo Surdo",
+   "quantum": false,
+   "description": "In a strong electric field the Balmer lines split into several components, polarised parallel or perpendicular to the field, with separations proportional to the field.",
+   "refs": [
+    "stark1913",
+    "duncan2014"
+   ],
+   "paragraph": 38,
+   "section": 9
+  },
+  {
+   "id": "o_sg",
+   "layer": "O",
+   "label": "Stern–Gerlach: two beams",
+   "year": 1922,
+   "when": "February 1922, Gerlach and Stern",
+   "quantum": false,
+   "description": "A beam of silver atoms passing through a strongly non-uniform magnetic field separates into two beams, with a minimum of intensity at the undeflected position.",
+   "refs": [
+    "gerlach1922",
+    "stern1921",
+    "franklin"
+   ],
+   "paragraph": 49,
+   "section": 11
+  },
+  {
+   "id": "o_helium",
+   "layer": "O",
+   "label": "Helium energy and terms",
+   "year": 1923,
+   "when": "terms 1890s; calculations 1913–1923",
+   "quantum": false,
+   "description": "The helium atom has a definite ground-state energy, and its spectrum consists of two systems of terms that do not combine with each other. No orbit model reproduced either.",
+   "refs": [
+    "vanvleck1922",
+    "kramers1923",
+    "born1923",
+    "bucher2007"
+   ],
+   "paragraph": 51,
+   "section": 12
+  },
+  {
+   "id": "m_static",
+   "layer": "M",
+   "label": "Static particle model",
+   "sub": "1687 · Newton",
+   "year": 1687,
+   "when": "1687, Newton",
+   "quantum": false,
+   "description": "Air consists of particles at rest that repel their neighbours with a force inversely proportional to the distance between their centres. Newton proved that such a fluid has a density proportional to its compression, and left open whether real air is of this kind.",
+   "refs": [
+    "newton1687"
+   ],
+   "paragraph": 1,
+   "section": 1
+  },
+  {
+   "id": "m_kin",
+   "layer": "M",
+   "label": "Kinetic particle model",
+   "sub": "1738 · D. Bernoulli",
+   "year": 1738,
+   "when": "1738, Daniel Bernoulli",
+   "quantum": false,
+   "description": "Air consists of a very large number of small particles in rapid motion, and pressure is the effect of their impacts on the walls. Bernoulli derived Boyle's law and found that the pressure grows as the square of the speed of the particles. The model was neglected until the 1850s, when Clausius and Maxwell rebuilt it as the kinetic theory of gases.",
+   "formulas": [
+    "p = (1/3) (N/V) m ⟨v^2⟩  (modern form)"
+   ],
+   "refs": [
+    "bernoulli1738",
+    "clausius1857"
+   ],
+   "paragraph": 2,
+   "section": 1
+  },
+  {
+   "id": "m_dalton",
+   "layer": "M",
+   "label": "Atoms with fixed weights",
+   "sub": "1808 · Dalton",
+   "year": 1808,
+   "when": "1801–1808, Dalton",
+   "quantum": false,
+   "description": "Each element consists of identical atoms with a characteristic weight. Atoms are neither created nor destroyed in a reaction. A compound is a union of small whole numbers of atoms; having no way to count them, Dalton assumed the simplest formula in each case. In his theory of mixed gases (1801) the particles of a gas repel only particles of their own kind.",
+   "refs": [
+    "dalton1808",
+    "dalton1805",
+    "dalton1802",
+    "roscoe1896"
+   ],
+   "paragraph": 6,
+   "section": 2
+  },
+  {
+   "id": "m_avog",
+   "layer": "M",
+   "label": "Molecules made of atoms",
+   "sub": "1811 · Avogadro",
+   "year": 1811,
+   "when": "1811, Avogadro; adopted after 1860",
+   "quantum": false,
+   "description": "Equal volumes of gases at the same temperature and pressure contain equal numbers of molecules. A molecule of an elementary gas may consist of several atoms and can divide in a reaction.",
+   "formulas": [
+    "2 H_2 + O_2 → 2 H_2O"
+   ],
+   "refs": [
+    "avogadro1811",
+    "cannizzaro1858"
+   ],
+   "paragraph": 9,
+   "section": 3
+  },
+  {
+   "id": "m_lorentz",
+   "layer": "M",
+   "label": "Elastically bound charge",
+   "sub": "1896 · Lorentz",
+   "year": 1896,
+   "when": "1892–1896, Lorentz",
+   "quantum": false,
+   "description": "Light is emitted by a charged particle bound to an equilibrium position inside the atom by an elastic force, so that it vibrates at one frequency ν_0. This is part of Lorentz's electron theory of 1892–95, applied to Zeeman's observation in November 1896. A magnetic field adds the force e v × B.",
+   "formulas": [
+    "ν = ν_0,  ν_0 ± eB/4πm_e"
+   ],
+   "refs": [
+    "kox1997",
+    "zeeman1897",
+    "nobelzeeman"
+   ],
+   "paragraph": 17,
+   "section": 5
+  },
+  {
+   "id": "m_electron",
+   "layer": "M",
+   "label": "Electrons in every atom",
+   "sub": "1897 · J. J. Thomson",
+   "year": 1897,
+   "when": "1897–1899, J. J. Thomson",
+   "quantum": false,
+   "description": "The carriers of cathode rays are particles of one kind, with negative charge e and a mass about a thousandth of the mass of a hydrogen atom, and they are constituents of the atoms of every element. Thomson called them corpuscles; the name electron is Stoney's. An atom is therefore divisible, and an ion is an atom with electrons missing or added.",
+   "refs": [
+    "thomson1897",
+    "thomson1899",
+    "helmholtz1881"
+   ],
+   "paragraph": 21,
+   "section": 5
+  },
+  {
+   "id": "m_planck",
+   "layer": "M",
+   "label": "Energy in quanta hν",
+   "sub": "1900 · Planck",
+   "year": 1900,
+   "when": "December 1900, Planck",
+   "quantum": true,
+   "description": "A resonator of frequency ν in equilibrium with radiation holds energy only in whole multiples of hν. With this assumption Planck derived, in December 1900, the radiation formula he had found in October.",
+   "formulas": [
+    "E = n hν",
+    "u(ν, T) = (8πhν^3/c^3) / (exp(hν/kT) − 1)"
+   ],
+   "refs": [
+    "planck1900",
+    "kuhn1978"
+   ],
+   "paragraph": 22,
+   "section": 6
+  },
+  {
+   "id": "m_thomson",
+   "layer": "M",
+   "label": "Positive-sphere atom",
+   "sub": "1904 · J. J. Thomson",
+   "year": 1904,
+   "when": "1902, Kelvin; 1904, J. J. Thomson",
+   "quantum": false,
+   "description": "The atom is a sphere of uniform positive charge of atomic radius, containing n electrons that arrange themselves in concentric rings. Thomson computed the stable arrangements and their small oscillations. He first took n to be in the thousands and concluded in 1906 that it is of the order of the atomic weight. The name plum pudding is not Thomson's; it first appears in a magazine report of 1906.",
+   "formulas": [
+    "F(r) = −(n e^2/4πε_0a^3) r  (force on an electron inside the sphere)"
+   ],
+   "refs": [
+    "thomson1904",
+    "kelvin1902",
+    "thomson1906",
+    "hon2013"
+   ],
+   "paragraph": 24,
+   "section": 7
+  },
+  {
+   "id": "m_ruth",
+   "layer": "M",
+   "label": "Nuclear atom",
+   "sub": "1911 · Rutherford",
+   "year": 1911,
+   "when": "1911, Rutherford",
+   "quantum": false,
+   "description": "The atom contains a central charge, about 100 e for gold in Rutherford's estimate, concentrated within less than 3 × 10^−14 m and carrying nearly all the mass. Charge of the opposite sign fills the rest of the atom. A single Coulomb encounter with the centre produces a large deflection. The scattering data did not fix the sign of the central charge, and the paper leaves the motion of the electrons and the question of stability aside.",
+   "formulas": [
+    "dσ/dΩ = (Z e^2 / 4πε_0 m_α v^2)^2 / sin^4(θ/2)"
+   ],
+   "refs": [
+    "rutherford1911",
+    "heilbron1968"
+   ],
+   "paragraph": 29,
+   "section": 8
+  },
+  {
+   "id": "m_bohr",
+   "layer": "M",
+   "label": "Stationary states",
+   "sub": "1913 · Bohr",
+   "year": 1913,
+   "when": "July 1913, Bohr",
+   "quantum": true,
+   "description": "First, an atom exists only in certain stationary states, in which the electron moves by ordinary mechanics and does not radiate. Second, radiation is emitted or absorbed only in a passage between two stationary states, with the frequency given by hν = E_1 − E_2. The states are selected by a condition that, for circular orbits, is equivalent to an angular momentum L = n h/2π. Bohr reached the condition by requiring agreement with the classical frequency of revolution for large n.",
+   "formulas": [
+    "L = n h/2π",
+    "hν = E_1 − E_2",
+    "E_n = −hcR/n^2,  R = m_ee^4/8ε_0^2h^3c"
+   ],
+   "refs": [
+    "bohr1913",
+    "kragh2012"
+   ],
+   "paragraph": 32,
+   "section": 9
+  },
+  {
+   "id": "m_sw",
+   "layer": "M",
+   "label": "Quantum conditions ∮p dq",
+   "sub": "1915 · Wilson, Sommerfeld",
+   "year": 1915,
+   "when": "1915, Wilson; Ishiwara; Sommerfeld",
+   "quantum": true,
+   "description": "For every coordinate q in which the motion is periodic, the integral of the momentum over one period is a whole multiple of h. Wilson and Ishiwara proposed the rule in 1915 and Sommerfeld, independently, in December 1915. Sommerfeld applied it to the Kepler ellipse, with one condition for the angle and one for the radius.",
+   "formulas": [
+    "∮ p_φ dφ = k h",
+    "∮ p_r dr = n_r h",
+    "n = n_r + k"
+   ],
+   "refs": [
+    "wilson1915",
+    "ishiwara1915",
+    "sommerfeld1915",
+    "sommerfeld1916"
+   ],
+   "paragraph": 39,
+   "section": 10
+  },
+  {
+   "id": "m_rel",
+   "layer": "M",
+   "label": "Relativistic orbits",
+   "sub": "1916 · Sommerfeld",
+   "year": 1916,
+   "when": "January 1916, Sommerfeld",
+   "quantum": true,
+   "description": "The mass of the electron varies with its speed, as special relativity requires. The Kepler ellipse then precesses about the nucleus, and the energy depends on k as well as on n by a relative amount of order α^2. The constant α = e^2/2ε_0hc, about 1/137, is introduced here.",
+   "formulas": [
+    "E(n, k) ≈ −(hcRZ^2/n^2) [ 1 + (α^2Z^2/n^2)(n/k − ¾) ]"
+   ],
+   "refs": [
+    "sommerfeld1915",
+    "sommerfeld1916",
+    "biedenharn1983"
+   ],
+   "paragraph": 42,
+   "section": 10
+  },
+  {
+   "id": "m_mag",
+   "layer": "M",
+   "label": "Atom in a magnetic field",
+   "sub": "1916 · Sommerfeld, Debye",
+   "year": 1916,
+   "when": "1916, Sommerfeld; Debye",
+   "quantum": true,
+   "description": "A uniform magnetic field B adds the energy (e/2m_e) B·L. By Larmor's theorem the orbit precesses about the field at the frequency ν_L = eB/4πm_e. The quantum condition applied to the angle about the field direction quantises the component of angular momentum along B. This is called space quantisation.",
+   "formulas": [
+    "L_z = m h/2π,  |m| ≤ k",
+    "ΔE = m hν_L,  ν_L = eB/4πm_e"
+   ],
+   "refs": [
+    "sommerfeld1916z",
+    "debye1916",
+    "larmor1897"
+   ],
+   "paragraph": 44,
+   "section": 11
+  },
+  {
+   "id": "m_elec",
+   "layer": "M",
+   "label": "Atom in an electric field",
+   "sub": "1916 · Epstein, Schwarzschild",
+   "year": 1916,
+   "when": "March 1916, Epstein; Schwarzschild",
+   "quantum": true,
+   "description": "A uniform electric field F adds the energy eFz. The Kepler motion with this term separates in parabolic coordinates, and the quantum conditions applied to the separated coordinates give whole numbers that label the states.",
+   "formulas": [
+    "ΔE = (3/2) e a_0 F n (n_1 − n_2)"
+   ],
+   "refs": [
+    "epstein1916",
+    "schwarzschild1916",
+    "duncan2014"
+   ],
+   "paragraph": 50,
+   "section": 11
+  },
+  {
+   "id": "m_sel",
+   "layer": "M",
+   "label": "Selection rules",
+   "sub": "1918 · Bohr, Rubinowicz",
+   "year": 1918,
+   "when": "1918, Bohr; Rubinowicz",
+   "quantum": true,
+   "description": "Not every pair of stationary states gives a line. Bohr's correspondence argument, in which each transition corresponds to a harmonic component of the classical motion, and Rubinowicz's argument from the angular momentum carried by the emitted radiation restrict the changes of the quantum numbers and fix the polarisations. Rubinowicz's argument alone also allowed Δk = 0.",
+   "formulas": [
+    "Δk = ±1",
+    "Δm = 0 (linear, along B) or ±1 (circular)"
+   ],
+   "refs": [
+    "bohr1918",
+    "rubinowicz1918"
+   ],
+   "paragraph": 47,
+   "section": 11
+  },
+  {
+   "id": "s_static",
+   "layer": "S",
+   "label": "Particles at rest",
+   "sub": "positions x_1 … x_N",
+   "year": 1687,
+   "type": "continuous",
+   "quantum": false,
+   "description": "A state of the air is an arrangement of N particles at rest, held apart by their mutual repulsion. Compression changes the spacing.",
+   "paragraph": 1,
+   "section": 1
+  },
+  {
+   "id": "s_gas",
+   "layer": "S",
+   "label": "Positions and velocities",
+   "sub": "(x_i, v_i), i = 1 … N",
+   "year": 1738,
+   "type": "continuous",
+   "quantum": false,
+   "description": "A state of the gas is the list of positions and velocities of its N particles: 6N numbers.",
+   "paragraph": 2,
+   "section": 1
+  },
+  {
+   "id": "s_atoms",
+   "layer": "S",
+   "label": "Whole numbers of atoms",
+   "sub": "counts n_1, n_2, … per element",
+   "year": 1808,
+   "type": "discrete",
+   "quantum": false,
+   "description": "A sample is described by the kinds of atom present, their whole numbers, and the way they are united into compound particles. A reaction regroups the atoms and conserves each number.",
+   "paragraph": 7,
+   "section": 2
+  },
+  {
+   "id": "s_mol",
+   "layer": "S",
+   "label": "Molecules of atoms",
+   "sub": "N molecules: H_2, O_2, H_2O",
+   "year": 1811,
+   "type": "discrete",
+   "quantum": false,
+   "description": "Two levels: atoms, and molecules that are fixed groups of atoms. A gas is a number N of molecules, and equal volumes hold equal N.",
+   "paragraph": 10,
+   "section": 3
+  },
+  {
+   "id": "s_osc",
+   "layer": "S",
+   "label": "Bound charge (x, v)",
+   "sub": "3 modes, one frequency ν_0",
+   "year": 1896,
+   "type": "continuous",
+   "quantum": false,
+   "description": "The emitter is a charge bound to a centre. Its state is a displacement and a velocity. Without a field the three directions of vibration share the frequency ν_0. A magnetic field separates them into ν_0 and ν_0 ± ν_L.",
+   "paragraph": 17,
+   "section": 5
+  },
+  {
+   "id": "s_ion",
+   "layer": "S",
+   "label": "Electron number",
+   "sub": "neutral atom or ion ±ke",
+   "year": 1897,
+   "type": "discrete",
+   "quantum": false,
+   "description": "The atom has parts. Its state includes the whole number of electrons it holds. It is neutral, or it is an ion with k electrons missing or added and charge ±ke.",
+   "paragraph": 21,
+   "section": 5
+  },
+  {
+   "id": "s_planck",
+   "layer": "S",
+   "label": "Resonator energies",
+   "sub": "E = 0, hν, 2hν, …",
+   "year": 1900,
+   "type": "discrete",
+   "quantum": true,
+   "description": "Of the continuous range of energies of a classical oscillator only the whole multiples of hν occur.",
+   "paragraph": 23,
+   "section": 6
+  },
+  {
+   "id": "s_thomson",
+   "layer": "S",
+   "label": "n electrons in a sphere",
+   "sub": "(x_i, v_i), radius a, rings",
+   "year": 1904,
+   "type": "continuous",
+   "quantum": false,
+   "description": "Positions and velocities of n electrons inside the positive sphere of radius a. The space is continuous. It contains a length, a, and a set of distinguished stable configurations, in which the electrons form concentric rings and perform small oscillations. A single electron in the sphere is Lorentz's bound charge.",
+   "paragraph": 26,
+   "section": 7
+  },
+  {
+   "id": "s_kepler",
+   "layer": "S",
+   "label": "Kepler orbits, any size",
+   "sub": "continuous, no length",
+   "year": 1911,
+   "type": "continuous",
+   "quantum": false,
+   "description": "Motion in the inverse-square field of a point nucleus. An α particle passing the nucleus follows a hyperbola, which gives the scattering law. An electron bound to the nucleus follows a Kepler ellipse; every negative energy and every angular momentum is allowed, and e and m_e alone define no length. Under classical electrodynamics an orbiting electron radiates and its orbit shrinks. Rutherford's paper of 1911 does not specify the motion of the electrons. For them, this is the state space that the nuclear model implies with ordinary mechanics, and it is the one Bohr started from.",
+   "paragraph": 31,
+   "section": 8
+  },
+  {
+   "id": "s_bohr",
+   "layer": "S",
+   "label": "Circular orbits n",
+   "sub": "L = nħ, E = −hcR/n^2",
+   "year": 1913,
+   "type": "discrete",
+   "quantum": true,
+   "description": "The stationary states. Of all Kepler orbits only the circular ones with L = n h/2π remain, n = 1, 2, 3 and so on. The radius is n^2a_0 with a_0 = ε_0h^2/πm_ee^2 = 0.53 × 10^−10 m, and the energy is −hcR/n^2, which is −13.6 eV for n = 1. A spectral line belongs to an ordered pair of states.",
+   "paragraph": 34,
+   "section": 9
+  },
+  {
+   "id": "s_ell",
+   "layer": "S",
+   "label": "Ellipses (n, k)",
+   "sub": "k = 1 … n, equal energy",
+   "year": 1915,
+   "type": "discrete",
+   "quantum": true,
+   "description": "Quantised Kepler ellipses labelled by the principal number n = n_r + k and the azimuthal number k = 1, …, n. The angular momentum is k h/2π and the ratio of the axes is k/n, so k = n is Bohr's circle. The n orbits of each level have the same energy.",
+   "paragraph": 40,
+   "section": 10
+  },
+  {
+   "id": "s_fs",
+   "layer": "S",
+   "label": "Split levels E(n, k)",
+   "sub": "relative shift ∼ α^2",
+   "year": 1916,
+   "type": "discrete",
+   "quantum": true,
+   "description": "Precessing relativistic orbits with the same labels (n, k). The n orbits of a level now have n different energies. The spacing is of relative order α^2, about 5 × 10^−5, and grows as Z^4.",
+   "paragraph": 43,
+   "section": 10
+  },
+  {
+   "id": "s_m",
+   "layer": "S",
+   "label": "Orientations (n, k, m)",
+   "sub": "ΔE = m·hν_L, |m| ≤ k",
+   "year": 1916,
+   "type": "discrete",
+   "quantum": true,
+   "description": "The plane of the orbit takes only discrete orientations relative to the field: L_z = m h/2π with whole m and |m| ≤ k. In a field B the states of one pair (n, k) are separated in energy by equal steps hν_L. Without a field the label m has no effect on the energy.",
+   "paragraph": 45,
+   "section": 11
+  },
+  {
+   "id": "s_par",
+   "layer": "S",
+   "label": "Parabolic states",
+   "sub": "(n_1, n_2, m), ΔE ∝ F",
+   "year": 1916,
+   "type": "discrete",
+   "quantum": true,
+   "description": "States of the atom in an electric field, labelled by two parabolic numbers and by the component of angular momentum along the field. The number k is no longer a label, because the field mixes orbits of different k. The shift of the energy is linear in the field.",
+   "paragraph": 50,
+   "section": 11
+  },
+  {
+   "id": "s_trans",
+   "layer": "S",
+   "label": "Allowed transitions",
+   "sub": "Δk = ±1, Δm = 0, ±1",
+   "year": 1918,
+   "type": "discrete",
+   "quantum": true,
+   "description": "The set on which spectral lines are defined: ordered pairs of stationary states. The selection rules keep the pairs with Δk = ±1 and Δm = 0, ±1, and assign a polarisation to each.",
+   "paragraph": 47,
+   "section": 11
+  }
+ ],
+ "edges": [
+  {
+   "id": "o_boyle>m_static",
+   "from": "o_boyle",
+   "to": "m_static",
+   "kind": "motivate",
+   "predicted": false,
+   "description": "Newton constructed the law of repulsion so that density is proportional to compression.",
+   "paragraph": 1,
+   "section": 1
+  },
+  {
+   "id": "o_boyle>m_kin",
+   "from": "o_boyle",
+   "to": "m_kin",
+   "kind": "motivate",
+   "predicted": false,
+   "description": "Bernoulli computed the pressure of a gas of moving particles in order to obtain Boyle's law.",
+   "paragraph": 2,
+   "section": 1
+  },
+  {
+   "id": "o_partial>m_dalton",
+   "from": "o_partial",
+   "to": "m_dalton",
+   "kind": "motivate",
+   "predicted": false,
+   "description": "The independence of the gases in a mixture led Dalton to particles that differ from gas to gas, and to the question of their relative weights (1801–03).",
+   "paragraph": 6,
+   "section": 2
+  },
+  {
+   "id": "o_mass>m_dalton",
+   "from": "o_mass",
+   "to": "m_dalton",
+   "kind": "motivate",
+   "predicted": false,
+   "description": "Atoms that are neither created nor destroyed carry the conserved weight.",
+   "paragraph": 6,
+   "section": 2
+  },
+  {
+   "id": "o_defprop>m_dalton",
+   "from": "o_defprop",
+   "to": "m_dalton",
+   "kind": "motivate",
+   "predicted": false,
+   "description": "Fixed proportions by weight call for fixed numbers of atoms of fixed weight.",
+   "paragraph": 6,
+   "section": 2
+  },
+  {
+   "id": "o_volumes>m_avog",
+   "from": "o_volumes",
+   "to": "m_avog",
+   "kind": "motivate",
+   "predicted": false,
+   "description": "The simple volume ratios, including the volume of the product, are what the hypothesis was designed for.",
+   "paragraph": 9,
+   "section": 3
+  },
+  {
+   "id": "o_lines>m_lorentz",
+   "from": "o_lines",
+   "to": "m_lorentz",
+   "kind": "motivate",
+   "predicted": false,
+   "description": "A sharp line suggests a charge vibrating at one frequency.",
+   "paragraph": 17,
+   "section": 5
+  },
+  {
+   "id": "o_em>m_electron",
+   "from": "o_em",
+   "to": "m_electron",
+   "kind": "motivate",
+   "predicted": false,
+   "description": "One ratio e/m for all gases and cathodes points to one kind of particle present in all matter.",
+   "paragraph": 21,
+   "section": 5
+  },
+  {
+   "id": "o_e>m_electron",
+   "from": "o_e",
+   "to": "m_electron",
+   "kind": "motivate",
+   "predicted": false,
+   "description": "A charge equal to the ionic charge, with e/m a thousand times larger, means a mass a thousand times smaller than that of an atom.",
+   "paragraph": 21,
+   "section": 5
+  },
+  {
+   "id": "o_electrolysis>m_electron",
+   "from": "o_electrolysis",
+   "to": "m_electron",
+   "kind": "motivate",
+   "predicted": false,
+   "description": "A fixed charge for each ion is what a detachable unit of charge inside the atom provides.",
+   "paragraph": 21,
+   "section": 5
+  },
+  {
+   "id": "o_bb>m_planck",
+   "from": "o_bb",
+   "to": "m_planck",
+   "kind": "motivate",
+   "predicted": false,
+   "description": "The measured curve, which Wien's formula did not fit at long wavelengths, required a new radiation formula and then a derivation of it.",
+   "paragraph": 22,
+   "section": 6
+  },
+  {
+   "id": "o_em>m_thomson",
+   "from": "o_em",
+   "to": "m_thomson",
+   "kind": "motivate",
+   "predicted": false,
+   "description": "If atoms contain electrons, a neutral atom needs compensating positive charge and an arrangement for the electrons.",
+   "paragraph": 25,
+   "section": 7
+  },
+  {
+   "id": "o_periodic>m_thomson",
+   "from": "o_periodic",
+   "to": "m_thomson",
+   "kind": "motivate",
+   "predicted": false,
+   "description": "Thomson looked for a structure whose stable arrangements recur as electrons are added.",
+   "paragraph": 25,
+   "section": 7
+  },
+  {
+   "id": "o_lines>m_thomson",
+   "from": "o_lines",
+   "to": "m_thomson",
+   "kind": "motivate",
+   "predicted": false,
+   "description": "The lines were to be the frequencies of small oscillations of the arrangement of electrons.",
+   "paragraph": 25,
+   "section": 7
+  },
+  {
+   "id": "o_alpha>m_ruth",
+   "from": "o_alpha",
+   "to": "m_ruth",
+   "kind": "motivate",
+   "predicted": false,
+   "description": "A reversal in one encounter needs a field far stronger than a charge spread over the whole atom can produce.",
+   "paragraph": 29,
+   "section": 8
+  },
+  {
+   "id": "o_size>m_bohr",
+   "from": "o_size",
+   "to": "m_bohr",
+   "kind": "motivate",
+   "predicted": false,
+   "description": "The nuclear atom has no length and no stable size. Bohr required a model that fixes both.",
+   "paragraph": 33,
+   "section": 9
+  },
+  {
+   "id": "o_lines>m_bohr",
+   "from": "o_lines",
+   "to": "m_bohr",
+   "kind": "motivate",
+   "predicted": false,
+   "description": "Sharp lines contradict the continuously changing frequency of a radiating orbit.",
+   "paragraph": 33,
+   "section": 9
+  },
+  {
+   "id": "o_balmer>m_bohr",
+   "from": "o_balmer",
+   "to": "m_bohr",
+   "kind": "motivate",
+   "predicted": false,
+   "description": "Bohr later recalled that Balmer's formula, which he met in February 1913, made the frequency condition clear to him.",
+   "paragraph": 33,
+   "section": 9
+  },
+  {
+   "id": "o_rydberg>m_bohr",
+   "from": "o_rydberg",
+   "to": "m_bohr",
+   "kind": "motivate",
+   "predicted": false,
+   "description": "Lines as differences of two terms become differences of two energies divided by h.",
+   "paragraph": 33,
+   "section": 9
+  },
+  {
+   "id": "o_fine>m_sw",
+   "from": "o_fine",
+   "to": "m_sw",
+   "kind": "motivate",
+   "predicted": false,
+   "description": "A doublet needs more states than the single number n provides.",
+   "paragraph": 39,
+   "section": 10
+  },
+  {
+   "id": "o_alkali>m_sw",
+   "from": "o_alkali",
+   "to": "m_sw",
+   "kind": "motivate",
+   "predicted": false,
+   "description": "Four types of term need a second label.",
+   "paragraph": 39,
+   "section": 10
+  },
+  {
+   "id": "o_fine>m_rel",
+   "from": "o_fine",
+   "to": "m_rel",
+   "kind": "motivate",
+   "predicted": false,
+   "description": "Sommerfeld looked for a small effect that distinguishes ellipses of equal n. The variation of mass with speed is one.",
+   "paragraph": 42,
+   "section": 10
+  },
+  {
+   "id": "o_zeeman>m_mag",
+   "from": "o_zeeman",
+   "to": "m_mag",
+   "kind": "motivate",
+   "predicted": false,
+   "description": "The triplet had to be recovered from the quantum model.",
+   "paragraph": 44,
+   "section": 11
+  },
+  {
+   "id": "o_anom>m_mag",
+   "from": "o_anom",
+   "to": "m_mag",
+   "kind": "motivate",
+   "predicted": false,
+   "description": "The anomalous patterns were the open problem that the quantum treatment was hoped to solve.",
+   "paragraph": 44,
+   "section": 11
+  },
+  {
+   "id": "o_stark>m_elec",
+   "from": "o_stark",
+   "to": "m_elec",
+   "kind": "motivate",
+   "predicted": false,
+   "description": "The components measured by Stark were the target of the calculation.",
+   "paragraph": 50,
+   "section": 11
+  },
+  {
+   "id": "o_zeeman>m_sel",
+   "from": "o_zeeman",
+   "to": "m_sel",
+   "kind": "motivate",
+   "predicted": false,
+   "description": "Without a restriction on the change of m the quantum model gives too many Zeeman components.",
+   "paragraph": 47,
+   "section": 11
+  },
+  {
+   "id": "o_alkali>m_sel",
+   "from": "o_alkali",
+   "to": "m_sel",
+   "kind": "motivate",
+   "predicted": false,
+   "description": "Only certain pairs of series terms combine.",
+   "paragraph": 47,
+   "section": 11
+  },
+  {
+   "id": "s_static>m_dalton",
+   "from": "s_static",
+   "to": "m_dalton",
+   "kind": "build",
+   "predicted": false,
+   "description": "Dalton's gas particles are the static, mutually repelling particles of the Newtonian picture, now different for each gas.",
+   "paragraph": 6,
+   "section": 2
+  },
+  {
+   "id": "s_atoms>m_avog",
+   "from": "s_atoms",
+   "to": "m_avog",
+   "kind": "build",
+   "predicted": false,
+   "description": "Avogadro's molecules are groups of Dalton's atoms.",
+   "paragraph": 9,
+   "section": 3
+  },
+  {
+   "id": "s_atoms>m_electron",
+   "from": "s_atoms",
+   "to": "m_electron",
+   "kind": "build",
+   "predicted": false,
+   "description": "The atom of fixed weight is kept and is given parts.",
+   "paragraph": 21,
+   "section": 5
+  },
+  {
+   "id": "s_ion>m_thomson",
+   "from": "s_ion",
+   "to": "m_thomson",
+   "kind": "build",
+   "predicted": false,
+   "description": "The atom holds a whole number n of electrons.",
+   "paragraph": 25,
+   "section": 7
+  },
+  {
+   "id": "s_osc>m_thomson",
+   "from": "s_osc",
+   "to": "m_thomson",
+   "kind": "build",
+   "predicted": false,
+   "description": "Lorentz's elastic binding is realised by the uniform positive sphere: the force on an electron inside it is proportional to the distance from the centre.",
+   "paragraph": 25,
+   "section": 7
+  },
+  {
+   "id": "s_thomson>m_ruth",
+   "from": "s_thomson",
+   "to": "m_ruth",
+   "kind": "build",
+   "predicted": false,
+   "description": "The electrons and the atomic radius are kept. The positive sphere is contracted to a point.",
+   "paragraph": 29,
+   "section": 8
+  },
+  {
+   "id": "s_kepler>m_bohr",
+   "from": "s_kepler",
+   "to": "m_bohr",
+   "kind": "build",
+   "predicted": false,
+   "description": "The stationary states are selected among the Kepler orbits of the nuclear atom.",
+   "paragraph": 33,
+   "section": 9
+  },
+  {
+   "id": "s_planck>m_bohr",
+   "from": "s_planck",
+   "to": "m_bohr",
+   "kind": "build",
+   "predicted": false,
+   "description": "Energy is exchanged with radiation in quanta hν, and the bound states form a discrete set, as for Planck's resonators.",
+   "paragraph": 33,
+   "section": 9
+  },
+  {
+   "id": "s_bohr>m_sw",
+   "from": "s_bohr",
+   "to": "m_sw",
+   "kind": "build",
+   "predicted": false,
+   "description": "Bohr's circles are the special case k = n of the quantised ellipses.",
+   "paragraph": 39,
+   "section": 10
+  },
+  {
+   "id": "s_ell>m_rel",
+   "from": "s_ell",
+   "to": "m_rel",
+   "kind": "build",
+   "predicted": false,
+   "description": "The relativistic correction is applied to the quantised ellipses.",
+   "paragraph": 42,
+   "section": 10
+  },
+  {
+   "id": "s_ell>m_mag",
+   "from": "s_ell",
+   "to": "m_mag",
+   "kind": "build",
+   "predicted": false,
+   "description": "The field acts on the quantised ellipses and on their orientation.",
+   "paragraph": 44,
+   "section": 11
+  },
+  {
+   "id": "s_ell>m_elec",
+   "from": "s_ell",
+   "to": "m_elec",
+   "kind": "build",
+   "predicted": false,
+   "description": "The field term is added to the Kepler problem and the same quantum conditions are imposed.",
+   "paragraph": 50,
+   "section": 11
+  },
+  {
+   "id": "s_m>m_sel",
+   "from": "s_m",
+   "to": "m_sel",
+   "kind": "build",
+   "predicted": false,
+   "description": "The rules restrict the changes of m.",
+   "paragraph": 47,
+   "section": 11
+  },
+  {
+   "id": "s_ell>m_sel",
+   "from": "s_ell",
+   "to": "m_sel",
+   "kind": "build",
+   "predicted": false,
+   "description": "The rules restrict the changes of k.",
+   "paragraph": 47,
+   "section": 11
+  },
+  {
+   "id": "m_static>s_static",
+   "from": "m_static",
+   "to": "s_static",
+   "kind": "define",
+   "operation": "NEW",
+   "predicted": false,
+   "description": "A state is an arrangement of particles at rest.",
+   "paragraph": 1,
+   "section": 1
+  },
+  {
+   "id": "m_kin>s_gas",
+   "from": "m_kin",
+   "to": "s_gas",
+   "kind": "define",
+   "operation": "NEW",
+   "predicted": false,
+   "description": "A state is a list of positions and velocities. Velocity is a degree of freedom that the static model does not have.",
+   "paragraph": 2,
+   "section": 1
+  },
+  {
+   "id": "m_dalton>s_atoms",
+   "from": "m_dalton",
+   "to": "s_atoms",
+   "kind": "define",
+   "operation": "EXTEND",
+   "predicted": false,
+   "description": "The particles acquire a kind and a weight, and a sample becomes a whole-number composition.",
+   "paragraph": 7,
+   "section": 2
+  },
+  {
+   "id": "m_avog>s_mol",
+   "from": "m_avog",
+   "to": "s_mol",
+   "kind": "define",
+   "operation": "EXTEND",
+   "predicted": false,
+   "description": "A second level is added: molecules made of atoms.",
+   "paragraph": 10,
+   "section": 3
+  },
+  {
+   "id": "m_lorentz>s_osc",
+   "from": "m_lorentz",
+   "to": "s_osc",
+   "kind": "define",
+   "operation": "NEW",
+   "predicted": false,
+   "description": "A charged emitter inside the atom, with a displacement and a velocity.",
+   "paragraph": 17,
+   "section": 5
+  },
+  {
+   "id": "m_electron>s_ion",
+   "from": "m_electron",
+   "to": "s_ion",
+   "kind": "define",
+   "operation": "EXTEND",
+   "predicted": false,
+   "description": "The atom gains an internal whole number, its count of electrons.",
+   "paragraph": 21,
+   "section": 5
+  },
+  {
+   "id": "m_planck>s_planck",
+   "from": "m_planck",
+   "to": "s_planck",
+   "kind": "define",
+   "operation": "RESTRICT",
+   "predicted": false,
+   "description": "Of the continuous energies of a resonator only the whole multiples of hν are kept.",
+   "paragraph": 23,
+   "section": 6
+  },
+  {
+   "id": "m_thomson>s_thomson",
+   "from": "m_thomson",
+   "to": "s_thomson",
+   "kind": "define",
+   "operation": "MERGE",
+   "predicted": false,
+   "description": "The electron number and the bound charge are combined: n electrons bound in one positive sphere.",
+   "paragraph": 26,
+   "section": 7
+  },
+  {
+   "id": "m_ruth>s_kepler",
+   "from": "m_ruth",
+   "to": "s_kepler",
+   "kind": "define",
+   "operation": "REPLACE",
+   "predicted": false,
+   "description": "The sphere is replaced by a point centre, and elastic binding by an inverse-square force.",
+   "paragraph": 31,
+   "section": 8
+  },
+  {
+   "id": "m_bohr>s_bohr",
+   "from": "m_bohr",
+   "to": "s_bohr",
+   "kind": "define",
+   "operation": "RESTRICT",
+   "predicted": false,
+   "description": "Of the Kepler orbits only those with L = n h/2π are kept.",
+   "paragraph": 34,
+   "section": 9
+  },
+  {
+   "id": "m_sw>s_ell",
+   "from": "m_sw",
+   "to": "s_ell",
+   "kind": "define",
+   "operation": "REFINE",
+   "predicted": false,
+   "description": "Each level n is resolved into n orbits labelled by k, with equal energy.",
+   "paragraph": 40,
+   "section": 10
+  },
+  {
+   "id": "m_rel>s_fs",
+   "from": "m_rel",
+   "to": "s_fs",
+   "kind": "define",
+   "operation": "SPLIT",
+   "predicted": false,
+   "description": "The energies of the n orbits of a level separate.",
+   "paragraph": 43,
+   "section": 10
+  },
+  {
+   "id": "m_mag>s_m",
+   "from": "m_mag",
+   "to": "s_m",
+   "kind": "define",
+   "operation": "SPLIT",
+   "predicted": false,
+   "description": "The orientation is quantised, with the label m, and the field separates the energies of different m.",
+   "paragraph": 45,
+   "section": 11
+  },
+  {
+   "id": "m_elec>s_par",
+   "from": "m_elec",
+   "to": "s_par",
+   "kind": "define",
+   "operation": "RELABEL",
+   "predicted": false,
+   "description": "The states are relabelled by parabolic numbers, and the field separates their energies.",
+   "paragraph": 50,
+   "section": 11
+  },
+  {
+   "id": "m_sel>s_trans",
+   "from": "m_sel",
+   "to": "s_trans",
+   "kind": "define",
+   "operation": "RESTRICT",
+   "predicted": false,
+   "description": "Of all ordered pairs of states only those that obey the rules are kept.",
+   "paragraph": 47,
+   "section": 11
+  },
+  {
+   "id": "m_static>o_boyle",
+   "from": "m_static",
+   "to": "o_boyle",
+   "kind": "account",
+   "status": "ok",
+   "predicted": false,
+   "year": 1687,
+   "on": [
+    "s_static"
+   ],
+   "description": "With a repulsion inversely proportional to the distance, the density is proportional to the compression.",
+   "paragraph": 1,
+   "section": 1
+  },
+  {
+   "id": "m_kin>o_boyle",
+   "from": "m_kin",
+   "to": "o_boyle",
+   "kind": "account",
+   "status": "ok",
+   "predicted": false,
+   "year": 1738,
+   "on": [
+    "s_gas"
+   ],
+   "description": "The rate of impacts on the wall is inversely proportional to the volume.",
+   "paragraph": 2,
+   "section": 1
+  },
+  {
+   "id": "m_dalton>o_mass",
+   "from": "m_dalton",
+   "to": "o_mass",
+   "kind": "account",
+   "status": "ok",
+   "predicted": false,
+   "year": 1808,
+   "on": [
+    "s_atoms"
+   ],
+   "description": "Atoms are conserved, and each has a fixed weight.",
+   "paragraph": 7,
+   "section": 2
+  },
+  {
+   "id": "m_dalton>o_defprop",
+   "from": "m_dalton",
+   "to": "o_defprop",
+   "kind": "account",
+   "status": "ok",
+   "predicted": false,
+   "year": 1808,
+   "on": [
+    "s_atoms"
+   ],
+   "description": "A compound always contains the same numbers of the same atoms.",
+   "paragraph": 7,
+   "section": 2
+  },
+  {
+   "id": "m_dalton>o_partial",
+   "from": "m_dalton",
+   "to": "o_partial",
+   "kind": "account",
+   "status": "ok",
+   "predicted": false,
+   "year": 1801,
+   "on": [
+    "s_static"
+   ],
+   "description": "In Dalton's theory of 1801 particles repel only their own kind, so each gas presses as if it were alone.",
+   "paragraph": 7,
+   "section": 2
+  },
+  {
+   "id": "m_dalton>o_multprop",
+   "from": "m_dalton",
+   "to": "o_multprop",
+   "kind": "account",
+   "status": "ok",
+   "predicted": true,
+   "year": 1808,
+   "on": [
+    "s_atoms"
+   ],
+   "description": "Different whole numbers of atoms give weights in ratios of small whole numbers. Thomson and Wollaston confirmed the rule in 1808.",
+   "paragraph": 7,
+   "section": 2
+  },
+  {
+   "id": "m_dalton>o_volumes",
+   "from": "m_dalton",
+   "to": "o_volumes",
+   "kind": "account",
+   "status": "fail",
+   "predicted": false,
+   "year": 1809,
+   "on": [
+    "s_atoms"
+   ],
+   "description": "With single atoms as gas particles and equal numbers in equal volumes, two volumes of steam from one of oxygen would need half-atoms. Dalton rejected the data.",
+   "paragraph": 8,
+   "section": 3
+  },
+  {
+   "id": "m_avog>o_volumes",
+   "from": "m_avog",
+   "to": "o_volumes",
+   "kind": "account",
+   "status": "ok",
+   "predicted": false,
+   "year": 1811,
+   "on": [
+    "s_mol"
+   ],
+   "description": "2 H_2 + O_2 → 2 H_2O. Volumes are proportional to numbers of molecules.",
+   "paragraph": 9,
+   "section": 3
+  },
+  {
+   "id": "m_avog>o_weights",
+   "from": "m_avog",
+   "to": "o_weights",
+   "kind": "account",
+   "status": "ok",
+   "predicted": false,
+   "year": 1858,
+   "on": [
+    "s_mol"
+   ],
+   "description": "Cannizzaro's method: the smallest weight of an element found in one molecular weight of any of its compounds is its atomic weight.",
+   "paragraph": 10,
+   "section": 3
+  },
+  {
+   "id": "m_lorentz>o_lines",
+   "from": "m_lorentz",
+   "to": "o_lines",
+   "kind": "account",
+   "status": "partial",
+   "predicted": false,
+   "year": 1896,
+   "on": [
+    "s_osc"
+   ],
+   "description": "A bound charge emits one sharp frequency. Which frequencies occur is not explained.",
+   "paragraph": 17,
+   "section": 5
+  },
+  {
+   "id": "m_lorentz>o_zeeman",
+   "from": "m_lorentz",
+   "to": "o_zeeman",
+   "kind": "account",
+   "status": "ok",
+   "predicted": true,
+   "year": 1896,
+   "on": [
+    "s_osc"
+   ],
+   "description": "Three frequencies ν_0 and ν_0 ± eB/4πm_e with definite polarisations. The polarisation was predicted in November 1896 and then observed.",
+   "paragraph": 18,
+   "section": 5
+  },
+  {
+   "id": "m_lorentz>o_anom",
+   "from": "m_lorentz",
+   "to": "o_anom",
+   "kind": "account",
+   "status": "fail",
+   "predicted": false,
+   "year": 1897,
+   "on": [
+    "s_osc"
+   ],
+   "description": "The model allows three components for every line.",
+   "paragraph": 19,
+   "section": 5
+  },
+  {
+   "id": "m_lorentz>o_em",
+   "from": "m_lorentz",
+   "to": "o_em",
+   "kind": "account",
+   "status": "ok",
+   "predicted": true,
+   "year": 1896,
+   "on": [
+    "s_osc"
+   ],
+   "description": "The ratio e/m needed to fit the Zeeman pattern in 1896 agrees in size with the value measured on cathode rays in 1897.",
+   "paragraph": 20,
+   "section": 5
+  },
+  {
+   "id": "m_electron>o_em",
+   "from": "m_electron",
+   "to": "o_em",
+   "kind": "account",
+   "status": "ok",
+   "predicted": false,
+   "year": 1897,
+   "on": [
+    "s_ion"
+   ],
+   "description": "One kind of particle in all matter gives one ratio.",
+   "paragraph": 21,
+   "section": 5
+  },
+  {
+   "id": "m_electron>o_e",
+   "from": "m_electron",
+   "to": "o_e",
+   "kind": "account",
+   "status": "ok",
+   "predicted": false,
+   "year": 1899,
+   "on": [
+    "s_ion"
+   ],
+   "description": "The charge of an ion is the charge of one electron missing or added.",
+   "paragraph": 21,
+   "section": 5
+  },
+  {
+   "id": "m_electron>o_electrolysis",
+   "from": "m_electron",
+   "to": "o_electrolysis",
+   "kind": "account",
+   "status": "ok",
+   "predicted": false,
+   "year": 1897,
+   "on": [
+    "s_ion"
+   ],
+   "description": "An ion carries a whole number of electron charges, so equal charges release equivalent masses.",
+   "paragraph": 21,
+   "section": 5
+  },
+  {
+   "id": "m_planck>o_bb",
+   "from": "m_planck",
+   "to": "o_bb",
+   "kind": "account",
+   "status": "ok",
+   "predicted": false,
+   "year": 1900,
+   "on": [
+    "s_planck"
+   ],
+   "description": "Planck's formula fits the measurements over the whole range of wavelengths.",
+   "paragraph": 22,
+   "section": 6
+  },
+  {
+   "id": "m_thomson>o_size",
+   "from": "m_thomson",
+   "to": "o_size",
+   "kind": "account",
+   "status": "partial",
+   "predicted": false,
+   "year": 1904,
+   "on": [
+    "s_thomson"
+   ],
+   "description": "The radius of the positive sphere is set equal to the radius of the atom. The size is put in and is not derived.",
+   "paragraph": 26,
+   "section": 7
+  },
+  {
+   "id": "m_thomson>o_periodic",
+   "from": "m_thomson",
+   "to": "o_periodic",
+   "kind": "account",
+   "status": "partial",
+   "predicted": false,
+   "year": 1904,
+   "on": [
+    "s_thomson"
+   ],
+   "description": "Ring arrangements recur as electrons are added. This is a qualitative analogy and does not give the actual periods.",
+   "paragraph": 26,
+   "section": 7
+  },
+  {
+   "id": "m_thomson>o_zeeman",
+   "from": "m_thomson",
+   "to": "o_zeeman",
+   "kind": "account",
+   "status": "ok",
+   "predicted": false,
+   "year": 1904,
+   "on": [
+    "s_thomson"
+   ],
+   "description": "One electron in the positive sphere is Lorentz's bound charge and gives the same triplet.",
+   "paragraph": 26,
+   "section": 7
+  },
+  {
+   "id": "m_thomson>o_balmer",
+   "from": "m_thomson",
+   "to": "o_balmer",
+   "kind": "account",
+   "status": "fail",
+   "predicted": false,
+   "year": 1906,
+   "on": [
+    "s_thomson"
+   ],
+   "description": "The oscillation frequencies of the arrangement are few and do not form the Balmer series. An atom with one electron has one frequency.",
+   "paragraph": 27,
+   "section": 7
+  },
+  {
+   "id": "m_thomson>o_alpha",
+   "from": "m_thomson",
+   "to": "o_alpha",
+   "kind": "account",
+   "status": "fail",
+   "predicted": false,
+   "year": 1910,
+   "on": [
+    "s_thomson"
+   ],
+   "description": "Accumulated small deflections give a mean angle of about a degree and a vanishing chance of a reversal.",
+   "paragraph": 28,
+   "section": 8
+  },
+  {
+   "id": "m_ruth>o_alpha",
+   "from": "m_ruth",
+   "to": "o_alpha",
+   "kind": "account",
+   "status": "ok",
+   "predicted": false,
+   "year": 1911,
+   "on": [
+    "s_kepler"
+   ],
+   "description": "A single Coulomb encounter with a concentrated charge of about 100 e can reverse an α particle.",
+   "paragraph": 29,
+   "section": 8
+  },
+  {
+   "id": "m_ruth>o_angle",
+   "from": "m_ruth",
+   "to": "o_angle",
+   "kind": "account",
+   "status": "ok",
+   "predicted": true,
+   "year": 1911,
+   "on": [
+    "s_kepler"
+   ],
+   "description": "The dependence on angle, thickness, speed and central charge was stated in 1911 and confirmed in 1913.",
+   "paragraph": 30,
+   "section": 8
+  },
+  {
+   "id": "m_ruth>o_size",
+   "from": "m_ruth",
+   "to": "o_size",
+   "kind": "account",
+   "status": "fail",
+   "predicted": false,
+   "year": 1911,
+   "on": [
+    "s_kepler"
+   ],
+   "description": "No length can be formed from e and m_e, and a radiating orbit shrinks.",
+   "paragraph": 31,
+   "section": 8
+  },
+  {
+   "id": "m_ruth>o_lines",
+   "from": "m_ruth",
+   "to": "o_lines",
+   "kind": "account",
+   "status": "fail",
+   "predicted": false,
+   "year": 1911,
+   "on": [
+    "s_kepler"
+   ],
+   "description": "A radiating electron changes its frequency of revolution continuously, which gives a continuous spectrum.",
+   "paragraph": 31,
+   "section": 8
+  },
+  {
+   "id": "m_bohr>o_size",
+   "from": "m_bohr",
+   "to": "o_size",
+   "kind": "account",
+   "status": "ok",
+   "predicted": false,
+   "year": 1913,
+   "on": [
+    "s_bohr"
+   ],
+   "description": "The lowest state has the diameter 2a_0 = 1.1 × 10^−10 m and, by the first assumption, does not radiate.",
+   "paragraph": 35,
+   "section": 9
+  },
+  {
+   "id": "m_bohr>o_lines",
+   "from": "m_bohr",
+   "to": "o_lines",
+   "kind": "account",
+   "status": "ok",
+   "predicted": false,
+   "year": 1913,
+   "on": [
+    "s_bohr"
+   ],
+   "description": "Discrete energies give discrete frequencies hν = E_1 − E_2.",
+   "paragraph": 35,
+   "section": 9
+  },
+  {
+   "id": "m_bohr>o_balmer",
+   "from": "m_bohr",
+   "to": "o_balmer",
+   "kind": "account",
+   "status": "ok",
+   "predicted": false,
+   "year": 1913,
+   "on": [
+    "s_bohr"
+   ],
+   "description": "Passages to the state n = 2 give 1/λ = R (1/2^2 − 1/n^2).",
+   "paragraph": 35,
+   "section": 9
+  },
+  {
+   "id": "m_bohr>o_rydberg",
+   "from": "m_bohr",
+   "to": "o_rydberg",
+   "kind": "account",
+   "status": "ok",
+   "predicted": false,
+   "year": 1913,
+   "on": [
+    "s_bohr"
+   ],
+   "description": "R is computed from e, m_e and h, and the terms are −E_n/hc. Bohr's number was 3.1 × 10^15 s^−1 against the measured 3.290 × 10^15 s^−1.",
+   "paragraph": 35,
+   "section": 9
+  },
+  {
+   "id": "m_bohr>o_series",
+   "from": "m_bohr",
+   "to": "o_series",
+   "kind": "account",
+   "status": "ok",
+   "predicted": true,
+   "year": 1913,
+   "on": [
+    "s_bohr"
+   ],
+   "description": "Series for the lower states n = 1, 3, 4, 5. Bohr noted in 1913 that the ultraviolet series had not been observed; Lyman completed it in 1914, and the series for n = 4 and 5 were found in 1922 and 1924.",
+   "paragraph": 36,
+   "section": 9
+  },
+  {
+   "id": "m_bohr>o_pickering",
+   "from": "m_bohr",
+   "to": "o_pickering",
+   "kind": "account",
+   "status": "ok",
+   "predicted": true,
+   "year": 1913,
+   "on": [
+    "s_bohr"
+   ],
+   "description": "The lines belong to He^+, with nuclear charge 2e. With the reduced mass, R(He^+)/R(H) = 4.00163 against the measured 4.0016. Evans then found the 468.6 nm line in pure helium.",
+   "paragraph": 36,
+   "section": 9
+  },
+  {
+   "id": "m_bohr>o_moseley",
+   "from": "m_bohr",
+   "to": "o_moseley",
+   "kind": "account",
+   "status": "ok",
+   "predicted": false,
+   "year": 1913,
+   "on": [
+    "s_bohr"
+   ],
+   "description": "Bohr's formula for the passage from n = 2 to n = 1, with the nuclear charge reduced by one unit, gives ¾ R c (Z − 1)^2.",
+   "paragraph": 37,
+   "section": 9
+  },
+  {
+   "id": "m_bohr>o_fh",
+   "from": "m_bohr",
+   "to": "o_fh",
+   "kind": "account",
+   "status": "ok",
+   "predicted": false,
+   "year": 1915,
+   "on": [
+    "s_bohr"
+   ],
+   "description": "The step of 4.9 eV is the energy difference between two stationary states of mercury, and hν of the emitted line equals it. This is Bohr's reading of 1915; Franck and Hertz had read the step as ionisation.",
+   "paragraph": 37,
+   "section": 9
+  },
+  {
+   "id": "m_bohr>o_fine",
+   "from": "m_bohr",
+   "to": "o_fine",
+   "kind": "account",
+   "status": "fail",
+   "predicted": false,
+   "year": 1913,
+   "on": [
+    "s_bohr"
+   ],
+   "description": "One state for each n gives single lines.",
+   "paragraph": 38,
+   "section": 9
+  },
+  {
+   "id": "m_bohr>o_helium",
+   "from": "m_bohr",
+   "to": "o_helium",
+   "kind": "account",
+   "status": "fail",
+   "predicted": false,
+   "year": 1913,
+   "on": [
+    "s_bohr"
+   ],
+   "description": "The model with two electrons on one ring misses the ground-state energy by about five per cent.",
+   "paragraph": 51,
+   "section": 12
+  },
+  {
+   "id": "m_sw>o_alkali",
+   "from": "m_sw",
+   "to": "o_alkali",
+   "kind": "account",
+   "status": "partial",
+   "predicted": false,
+   "year": 1916,
+   "on": [
+    "s_ell"
+   ],
+   "description": "The terms of the s, p, d, f series are assigned k = 1, 2, 3, 4. The term values and the doubling of the lines are not obtained.",
+   "paragraph": 41,
+   "section": 10
+  },
+  {
+   "id": "m_sw>o_helium",
+   "from": "m_sw",
+   "to": "o_helium",
+   "kind": "account",
+   "status": "fail",
+   "predicted": false,
+   "year": 1923,
+   "on": [
+    "s_ell"
+   ],
+   "description": "Calculations with quantised orbits for two electrons (Van Vleck, Kramers, Born and Heisenberg) fail for the ground state and for the excited states.",
+   "paragraph": 51,
+   "section": 12
+  },
+  {
+   "id": "m_sw>o_periodic",
+   "from": "m_sw",
+   "to": "o_periodic",
+   "kind": "account",
+   "status": "partial",
+   "predicted": false,
+   "year": 1922,
+   "on": [
+    "s_ell"
+   ],
+   "description": "Bohr's assignment of the electrons to groups (n, k) reproduces the structure of the table and predicted the character of element 72. The lengths of the periods are not derived.",
+   "paragraph": 52,
+   "section": 12
+  },
+  {
+   "id": "m_rel>o_fine",
+   "from": "m_rel",
+   "to": "o_fine",
+   "kind": "account",
+   "status": "ok",
+   "predicted": true,
+   "year": 1916,
+   "on": [
+    "s_fs"
+   ],
+   "description": "The doublet separation is Rα^2/16 = 0.365 cm^−1 for hydrogen. The structure of the He^+ line, sixteen times wider, was measured by Paschen in 1916 in agreement with the formula.",
+   "paragraph": 43,
+   "section": 10
+  },
+  {
+   "id": "m_mag>o_zeeman",
+   "from": "m_mag",
+   "to": "o_zeeman",
+   "kind": "account",
+   "status": "ok",
+   "predicted": false,
+   "year": 1916,
+   "on": [
+    "s_m"
+   ],
+   "description": "Energy steps m hν_L give line shifts in multiples of ν_L = eB/4πm_e. Planck's constant cancels.",
+   "paragraph": 48,
+   "section": 11
+  },
+  {
+   "id": "m_sel>o_zeeman",
+   "from": "m_sel",
+   "to": "o_zeeman",
+   "kind": "account",
+   "status": "ok",
+   "predicted": false,
+   "year": 1918,
+   "on": [
+    "s_trans"
+   ],
+   "description": "With Δm = 0, ±1 exactly three components remain, with the observed polarisations.",
+   "paragraph": 48,
+   "section": 11
+  },
+  {
+   "id": "m_mag>o_anom",
+   "from": "m_mag",
+   "to": "o_anom",
+   "kind": "account",
+   "status": "fail",
+   "predicted": false,
+   "year": 1916,
+   "on": [
+    "s_m"
+   ],
+   "description": "The model gives the normal triplet for every line.",
+   "paragraph": 48,
+   "section": 11
+  },
+  {
+   "id": "m_mag>o_sg",
+   "from": "m_mag",
+   "to": "o_sg",
+   "kind": "account",
+   "status": "partial",
+   "predicted": true,
+   "year": 1921,
+   "on": [
+    "s_m"
+   ],
+   "description": "Stern predicted two beams from space quantisation, and two were seen in 1922. The agreement was later reassigned to electron spin, because silver has no orbital angular momentum in its lowest state.",
+   "paragraph": 49,
+   "section": 11
+  },
+  {
+   "id": "m_elec>o_stark",
+   "from": "m_elec",
+   "to": "o_stark",
+   "kind": "account",
+   "status": "ok",
+   "predicted": false,
+   "year": 1916,
+   "on": [
+    "s_par"
+   ],
+   "description": "The energy shifts (3/2) e a_0 F n (n_1 − n_2) give the measured positions of the components.",
+   "paragraph": 50,
+   "section": 11
+  },
+  {
+   "id": "m_sel>o_alkali",
+   "from": "m_sel",
+   "to": "o_alkali",
+   "kind": "account",
+   "status": "ok",
+   "predicted": false,
+   "year": 1918,
+   "on": [
+    "s_trans"
+   ],
+   "description": "With Δk = ±1, s and d terms combine only with p terms, and f terms with d terms, as observed.",
+   "paragraph": 47,
+   "section": 11
+  }
+ ],
+ "sections": [
+  {
+   "index": 1,
+   "years": "1662–1738",
+   "short": "Air as particles",
+   "title": "Air as a collection of particles",
+   "first_paragraph": 0,
+   "paragraphs": [
+    "In 1662 Robert Boyle reported that the pressure of a trapped quantity of air is inversely proportional to its volume when the temperature is held fixed: [[o_boyle|the product pV is constant]] {boyle1662}. The regularity relates two measured quantities. It says nothing about what air is.",
+    "Newton gave the first particle account in 1687. In the *Principia* (Book II, Proposition 23) he showed that a fluid made of particles at rest, each repelling its neighbours with a force inversely proportional to their distance, has a density proportional to its compression {newton1687}. This [[m_static|static particle model]] was constructed to give Boyle's law, and it does. In it, a state of the air is [[s_static|an arrangement of particles at rest]]. Newton left open whether real air consists of such particles.",
+    "Daniel Bernoulli proposed a different picture in 1738. In the tenth section of *Hydrodynamica* air is a very large number of small particles in rapid motion, and pressure is the effect of their impacts on the walls of the vessel {bernoulli1738}. This [[m_kin|kinetic particle model]] answers to the same measurement and reproduces it equally well: halving the volume doubles the rate of impacts on each wall. A state of the air is now [[s_gas|the positions and velocities of N particles]].",
+    "The first lesson of the graph is already visible. One observable is accounted for by two models with two different state spaces. The measurement of p and V cannot be what fixes the state space, because the measurement is the same in both cases. A state space enters through a model, and for that reason no edge in this graph runs from an observable to a state space. The static picture remained the usual one for more than a century. Bernoulli's moving particles, which a later generation called molecules, were taken up again in the 1850s."
+   ],
+   "equations": [
+    "p V = constant  (T fixed)",
+    "p = (1/3) (N/V) m ⟨v^2⟩  (kinetic model, modern form)"
+   ]
+  },
+  {
+   "index": 2,
+   "years": "1789–1808",
+   "short": "Atoms by weight",
+   "title": "Atoms from the chemical balance",
+   "first_paragraph": 4,
+   "paragraphs": [
+    "Chemistry supplied regularities of a different kind, measured by weight. Lavoisier's *Traité* of 1789 made it a working principle that [[o_mass|mass is conserved in a chemical change]] {lavoisier1789}. From 1794 Proust maintained, against Berthollet, that a compound contains its elements in [[o_defprop|definite proportions by weight]], whatever its origin {proust1794}.",
+    "John Dalton came to atoms from the physics of gases. In 1801 he found that each gas in a mixture exerts [[o_partial|the pressure it would exert alone]] {dalton1802}. He explained this within the static picture by supposing that particles repel only particles of their own kind. That theory, and the question why water absorbs different gases in different amounts, led him to inquire into the relative weights of the particles of different substances. His notebook contains a first table of such weights in September 1803, and a table was printed in 1805 {dalton1805} {roscoe1896}. Thomas Thomson gave the first printed account of the theory in 1807 {thomson1807}.",
+    "The [[m_dalton|chemical atomic model]] appeared in full in *A New System of Chemical Philosophy* in 1808 {dalton1808}. Each element consists of identical atoms of a characteristic weight. Atoms are neither created nor destroyed in a reaction. A compound is a union of a small whole number of atoms of each element. The model took over the static particles of the gas theory, and it answered to the mixed-gas result and to the two laws of weight.",
+    "Its state space is new. A sample of matter is described by [[s_atoms|whole numbers of atoms of each element]] and by the way they are grouped, and a reaction regroups them. Conservation of mass and definite proportions follow at once, and so does the additivity of partial pressures in the form Dalton gave it. A further consequence had not been stated as a law before: when two elements form more than one compound, the weights of one that combine with a fixed weight of the other stand in ratios of small whole numbers. Dalton found such [[o_multprop|multiple proportions]] in his own analyses, and Thomson and William Wollaston confirmed the rule on salts in 1808 {wollaston1808}."
+   ],
+   "equations": [
+    "weights of B per fixed weight of A in two compounds:  1 : 2,  2 : 3, …"
+   ]
+  },
+  {
+   "index": 3,
+   "years": "1808–1860",
+   "short": "Molecules",
+   "title": "Molecules distinguished from atoms",
+   "first_paragraph": 8,
+   "paragraphs": [
+    "On the last day of 1808 Gay-Lussac announced that [[o_volumes|gases combine in simple ratios by volume]], and that the volume of a gaseous product is also in a simple ratio to the volumes of its components. Two volumes of hydrogen and one of oxygen give two volumes of steam {gaylussac1809}. Dalton's model cannot produce this. It takes the particle of an elementary gas to be a single atom, and if equal volumes held equal numbers of particles, one volume of oxygen would have to supply two volumes of water particles, which requires half an atom of oxygen in each. Dalton chose to doubt the measurements.",
+    "Amedeo Avogadro kept both the atoms and the measurements. In 1811 he proposed that equal volumes of gases at the same temperature and pressure contain equal numbers of molecules, and that a molecule of an elementary gas may consist of several atoms, so that it can divide when it reacts {avogadro1811}. This [[m_avog|molecular hypothesis]] was designed for Gay-Lussac's ratios and built on Dalton's counted atoms. It accounts for the ratios directly: two molecules of hydrogen and one of oxygen give two molecules of water.",
+    "The state space gains a level. A gas is now [[s_mol|a number of molecules, each a fixed group of atoms]]. The hypothesis was little used for half a century. In 1858 Stanislao Cannizzaro showed that it turns the measured vapour densities and analyses into [[o_weights|one consistent table of atomic weights]], and after the Karlsruhe congress of 1860 chemists adopted it {cannizzaro1858}."
+   ],
+   "equations": [
+    "2 vol hydrogen + 1 vol oxygen → 2 vol steam",
+    "2 H_2 + O_2 → 2 H_2O"
+   ]
+  },
+  {
+   "index": 4,
+   "years": "1814–1896",
+   "short": "No model",
+   "title": "Regularities without a model",
+   "first_paragraph": 11,
+   "paragraphs": [
+    "For most of the nineteenth century the atom of the chemists was a unit of weight with no parts. Several exact regularities found in that time have no place in such an atom. The first concerns electricity. In 1833–34 Faraday found that the mass of a substance released in [[o_electrolysis|electrolysis]] is proportional to the charge passed, and that the same charge releases chemically equivalent masses of different substances {faraday1834}. Read with atoms, this means that each ion carries a fixed quantity of electricity, a conclusion drawn by Helmholtz in 1881 and by Stoney, who named the unit the electron in 1891 {helmholtz1881}.",
+    "The second concerns light. Fraunhofer mapped several hundred dark lines in the solar spectrum in 1814 {fraunhofer1817}. In 1859–60 Kirchhoff and Bunsen established that [[o_lines|each element emits and absorbs its own set of sharp lines]], the same in the laboratory flame and in the Sun {kirchhoff1860}. An atom that can be recognised by its lines must have an internal structure that selects those frequencies. No model of that structure existed.",
+    "Two further facts concern the atom as a whole. In the 1850s Clausius and Maxwell rebuilt Bernoulli's moving particles into the kinetic theory of gases {clausius1857}, and in 1865 Loschmidt used it, together with the density of liquids, to estimate the diameter of a molecule of air at about one nanometre {loschmidt1865}. Later estimates for single atoms settled near 10^−10 m. [[o_size|Atoms have a definite size and keep it]]. In 1869 Mendeleev ordered the elements by atomic weight and found that [[o_periodic|their chemical properties recur periodically]] {mendeleev1869}. A list of weights gives no reason for a recurrence.",
+    "The spectral lines turned out to obey arithmetic. In 1885 Balmer found that the four visible lines of hydrogen fit [[o_balmer|the formula λ = B n^2/(n^2 − 4)]] with B = 364.56 nm and n = 3, 4, 5, 6 {balmer1885}. In 1887 Michelson and Morley, with their interferometer, found that the red line among them is in fact [[o_fine|a close pair of lines]] {michelson1887}.",
+    "Rydberg generalised Balmer's result between 1888 and 1890. The wavenumber of every line in a series is the difference of two terms, and [[o_rydberg|one constant R is common to all elements]] {rydberg1890}. Ritz restated this in 1908 as the combination principle {ritz1908}. Rydberg also ordered the lines of the alkali metals into [[o_alkali|sharp, principal and diffuse series]], to which the fundamental series was added in 1907 {bergmann1907}. In 1896 Pickering found in the star ζ Puppis [[o_pickering|a series that fits Balmer's formula only with half-integers]], and ascribed it to hydrogen {pickering1896}.",
+    "By 1896 the list of exact regularities with no model behind them was long: equivalent charges, sharp lines, a fixed atomic size, periodicity, a series formula, a doublet, a universal constant, a classification of series. Each of these nodes is drawn with a broken outline. The model and state columns beside them are empty."
+   ],
+   "equations": [
+    "λ = B n^2/(n^2 − 4),  B = 364.56 nm,  n = 3, 4, 5, 6",
+    "1/λ = R [ 1/(m_1 + μ_1)^2 − 1/(m_2 + μ_2)^2 ]"
+   ]
+  },
+  {
+   "index": 5,
+   "years": "1896–1899",
+   "short": "Zeeman, electron",
+   "title": "A splitting and a particle",
+   "first_paragraph": 17,
+   "paragraphs": [
+    "In the autumn of 1896 Pieter Zeeman in Leiden saw the yellow lines of sodium [[o_zeeman|broaden when the flame stood between the poles of a strong magnet]] {zeeman1897}. Within days Hendrik Lorentz gave an account, using a model he already applied to the optics of matter: light is emitted by [[m_lorentz|a charged particle bound elastically inside the atom]]. The state of the emitter is [[s_osc|the position and velocity of that particle]]. Without a field its three directions of vibration have one frequency ν_0.",
+    "A magnetic field B adds a force on the moving charge and separates the three vibrations into the frequencies ν_0 and ν_0 ± eB/4πm_e. Lorentz predicted that the displaced components would be circularly polarised when seen along the field. Zeeman confirmed the polarisation, and in 1897 he resolved the blue line of cadmium into the predicted triplet {zeeman1897b} {kox1997}. The width of the pattern gave the ratio of charge to mass of the vibrating particle: about 10^11 C/kg, a thousand times the value for the hydrogen ion in electrolysis. The sense of the polarisation showed that the charge is negative {nobelzeeman}.",
+    "The agreement did not extend to all lines. At the end of 1897 Thomas Preston photographed lines that split into [[o_anom|four, six or more components]] {preston1898}. The sodium D lines are of this kind. The bound-charge model allows three components. These anomalous patterns remain open to the end of this note.",
+    "The same particle was then found outside the atom. In 1897 Emil Wiechert, Walter Kaufmann and J. J. Thomson measured the deflection of cathode rays. Thomson found [[o_em|one ratio of charge to mass, whatever the gas in the tube and the metal of the cathode]], again about a thousand times that of the hydrogen ion {thomson1897}. The ratio that Lorentz's model had extracted from the Zeeman pattern a few months earlier is of the same size. In 1899 Thomson measured [[o_e|the charge separately]] and found it of the same size as the charge of the hydrogen ion, so the mass had to be about a thousandth of the mass of a hydrogen atom {thomson1899}. Millikan's oil drops later gave e to about one per cent {millikan1913}.",
+    "Thomson drew the conclusion that defines the next step: these corpuscles, soon called [[m_electron|electrons, are constituents of the atoms of every element]]. The model builds on Dalton's counted atoms and changes what a state of an atom is. An atom has parts, and its state includes [[s_ion|the whole number of electrons it holds]]: it is neutral, or it is an ion that has lost or gained some. Faraday's fixed charge for each ion follows at once."
+   ],
+   "equations": [
+    "ν = ν_0,  ν_0 ± eB/4πm_e"
+   ]
+  },
+  {
+   "index": 6,
+   "years": "1900",
+   "short": "Quantum h",
+   "title": "A constant with the dimension of action",
+   "first_paragraph": 22,
+   "paragraphs": [
+    "A measurement in another part of physics produced the tool that atomic models would later need. By 1900 [[o_bb|the spectrum of black-body radiation]] had been measured in Berlin from the near to the far infrared, and Wien's formula, which had served until then, failed at long wavelengths {rubens1900}. In October 1900 Max Planck found a formula that fitted the whole range. In December he derived it from the assumption that a resonator of frequency ν in equilibrium with the radiation holds [[m_planck|energy only in whole multiples of hν]], where h is a new constant {planck1900}.",
+    "This is the first place in the story where a continuous quantity is replaced by a discrete set: [[s_planck|the energy of a resonator is one of 0, hν, 2hν and so on]]. The measured curve did not impose the steps. For two months Planck had the correct curve and no steps. They entered with the derivation, as an assumption about the resonators, and their physical meaning was disputed for a decade after the formula itself had been accepted {kuhn1978}."
+   ],
+   "equations": [
+    "E = n hν,  n = 0, 1, 2, …",
+    "u(ν, T) = (8πhν^3/c^3) / (exp(hν/kT) − 1)"
+   ]
+  },
+  {
+   "index": 7,
+   "years": "1902–1906",
+   "short": "Thomson atom",
+   "title": "Electrons in a sphere of positive charge",
+   "first_paragraph": 24,
+   "paragraphs": [
+    "An atom that contains electrons and is neutral must also contain positive charge. In 1902 Kelvin suggested a sphere of uniform positive charge with the electrons inside it {kelvin1902}, and in 1904 J. J. Thomson made the idea quantitative {thomson1904}. In [[m_thomson|his model]] the electrons sit in a sphere of uniform positive charge of atomic size and arrange themselves in concentric rings. Thomson computed which arrangements are mechanically stable and how they oscillate. The name plum pudding is not his. It first appears in a magazine report of 1906 {hon2013}.",
+    "The model builds on two earlier state spaces. From the electron hypothesis it takes the whole number of electrons. From Lorentz it takes the bound vibrating charge and gives it a physical cause: inside a uniformly charged sphere the force on an electron is proportional to its distance from the centre, which is an elastic binding. The observations it answers to are the electron itself, the periodic law, and the sharp lines that it was hoped to derive.",
+    "A state of the Thomson atom is [[s_thomson|the set of positions and velocities of its n electrons inside the sphere]]. The space is continuous, and two features distinguish it from a bare mechanical system. It contains a length, the radius of the sphere, which is chosen to match the known size of atoms. And it contains distinguished stable configurations, rings whose pattern repeats as electrons are added, which gave a qualitative image of the periodic law. A single bound electron reproduces Lorentz's triplet.",
+    "It does not give the spectra. A ring system has a limited set of oscillation frequencies, and they do not form Balmer's series. In 1906 Thomson concluded from the scattering of X-rays and other evidence that the number of electrons in an atom is of the order of its atomic weight {thomson1906}. A hydrogen atom then has about one electron and one frequency of oscillation, against a spectrum of many lines."
+   ],
+   "equations": [
+    "F(r) = −(n e^2/4πε_0a^3) r  (force on an electron inside the sphere)"
+   ]
+  },
+  {
+   "index": 8,
+   "years": "1909–1913",
+   "short": "Nucleus",
+   "title": "A point-like centre",
+   "first_paragraph": 28,
+   "paragraphs": [
+    "The decisive test came from Ernest Rutherford's laboratory in Manchester. In 1909 Hans Geiger and Ernest Marsden directed α particles at metal foils and found that a small fraction, [[o_alpha|about one in 8000 for platinum, is turned back]] {geiger1909}. In Thomson's atom an α particle meets only weak forces. The positive charge is spread over the whole atom, and the electrons are too light to deflect it. Many small deflections add up to about a degree, and the chance of a reversal by accumulation is far too small to be observed {heilbron1968}.",
+    "Rutherford's answer of 1911 was that a large deflection happens in a single encounter with [[m_ruth|a charge concentrated at the centre of the atom]]: about a hundred elementary charges for gold, within a radius of less than 3 × 10^−14 m, and carrying nearly all the mass {rutherford1911}. The model keeps the electrons and the size of Thomson's atom and replaces the positive sphere by a point. One Coulomb encounter with the centre turns the α particle through a large angle with a probability that can be calculated, proportional to 1/sin^4(θ/2).",
+    "The formula made further statements before they were tested: how the number of scattered particles depends on the angle, on the thickness of the foil, on the speed of the α particles and on the central charge. Geiger and Marsden [[o_angle|confirmed each of them in 1913]] and found a central charge of about half the atomic weight in units of e {geiger1913}.",
+    "The state space changes with the model. Rutherford's paper does not say how the electrons move, but they cannot rest, and around a point centre with an inverse-square force they move as planets do. A state of the atom is then [[s_kepler|a set of Kepler orbits around the nucleus]], and every size of orbit and every binding energy is allowed. Two things are lost. Thomson's space contained a length, and this one contains none: from the charge e and the mass m_e alone no length can be formed. And an electron on a closed orbit is accelerated, so by classical electrodynamics it radiates, loses energy and falls toward the nucleus while its frequency of revolution rises continuously. The model contradicts the fixed size of atoms and the sharpness of their lines. Rutherford set the question of stability aside {rutherford1911}."
+   ],
+   "equations": [
+    "dσ/dΩ = (Z e^2 / 4πε_0 m_α v^2)^2 / sin^4(θ/2)"
+   ]
+  },
+  {
+   "index": 9,
+   "years": "1913–1915",
+   "short": "Bohr",
+   "title": "Stationary states",
+   "first_paragraph": 32,
+   "paragraphs": [
+    "Niels Bohr kept the nucleus and gave up the classical account of radiation. His paper of July 1913 rests on two assumptions {bohr1913}. An atom can exist only in certain [[m_bohr|stationary states]], in which the electron moves according to ordinary mechanics and does not radiate. Radiation is emitted or absorbed only in a passage between two such states, with a frequency fixed by the energy difference, hν = E_1 − E_2. To select the states Bohr gave a condition that, for circular orbits, is equivalent to an angular momentum equal to a whole multiple of h/2π.",
+    "The inputs can be read from the graph. The model builds on the Kepler orbits of the nuclear atom and on Planck's discrete energies. It answers to the two failures of the classical nuclear atom, the fixed size and the sharp lines, and to the series formulas. The finding of Rydberg and Ritz that every line is a difference of two terms becomes the second assumption: a term is an energy divided by hc.",
+    "The new state space is a selection from the old one. Of the continuous family of Kepler orbits [[s_bohr|a countable set remains, labelled by n = 1, 2, 3 and so on]], with radius n^2a_0 and energy −hcR/n^2. This restriction was not read off the spectrum. A spectrum is a list of frequencies, and in Bohr's theory a frequency belongs to a pair of states. Only the two assumptions turn the list of frequencies into a set of states. A year earlier J. W. Nicholson had assigned spectral lines to the vibrations of rings of electrons, a different state space for data of the same kind {nicholson1912}.",
+    "The consequences are quantitative. The length that was missing appears: a_0 = ε_0h^2/πm_ee^2, which gives a diameter of 1.1 × 10^−10 m for hydrogen in its lowest state. Sharp lines are what a discrete set of energies gives. Balmer's formula follows with n = 2 as the lower state. The constant in front of it is no longer empirical: from the values of e, e/m_e and h then available Bohr computed 3.1 × 10^15 per second for the frequency factor, against 3.290 × 10^15 from the spectrum, an agreement within the uncertainty of the constants {bohr1913}.",
+    "The model also said where to look. Lower states with n = 1 and n = 3 give [[o_series|series in the ultraviolet and the infrared]]. Paschen had found the infrared one in 1908. Lyman completed the ultraviolet one by 1914, and Brackett in 1922 and Pfund in 1924 found the series for n = 4 and n = 5 {paschen1908}. Bohr also reassigned Pickering's lines to ionised helium, a nucleus of charge 2e with one electron. Alfred Fowler objected that the measured ratio of the helium and hydrogen constants is 4.0016 and not 4. Bohr replaced the mass of the electron by the reduced mass of electron and nucleus and obtained 4.00163 {bohr1913n}. E. J. Evans observed the line at 468.6 nm in helium free of hydrogen {evans1913}.",
+    "Two experiments of 1913–14 reached the states by other means. Henry Moseley measured the X-ray lines of the elements from aluminium to gold and found that the frequency of the strongest line is [[o_moseley|proportional to (Z − 1)^2]], where Z is the place of the element in the periodic table. With Bohr's formula this identifies Z with the charge of Rutherford's nucleus {moseley1913}. James Franck and Gustav Hertz sent electrons through mercury vapour and found that [[o_fh|they lose energy only in steps of 4.9 eV]], after which the vapour emits its ultraviolet line at 254 nm, for which hν is 4.9 eV {franck1914}. They read the step as ionisation. Bohr pointed out in 1915 that it is a passage between two stationary states {bohr1915}.",
+    "Two observations were out of reach. One number n gives single lines, and the hydrogen lines are close doublets. And in 1913 Johannes Stark, and independently Antonino Lo Surdo, found that [[o_stark|an electric field splits the Balmer lines into several polarised components]] {stark1913}. A model with one orbit for each n could give no more than a rough estimate of such a splitting."
+   ],
+   "equations": [
+    "L = n h/2π,   hν = E_1 − E_2,   E_n = −hcR/n^2",
+    "R = m_ee^4/8ε_0^2h^3c,   a_0 = ε_0h^2/πm_ee^2 = 0.53 × 10^−10 m"
+   ]
+  },
+  {
+   "index": 10,
+   "years": "1915–1916",
+   "short": "Sommerfeld",
+   "title": "One quantum number for each degree of freedom",
+   "first_paragraph": 39,
+   "paragraphs": [
+    "Bohr's condition selects circular orbits and uses one number. In 1915 William Wilson and Jun Ishiwara, and at the end of the year Arnold Sommerfeld, proposed a general rule: for every coordinate q in which the motion is periodic, with momentum p, [[m_sw|the integral ∮ p dq is a whole multiple of h]] {wilson1915} {ishiwara1915} {sommerfeld1915}. Sommerfeld applied it to the Kepler ellipse. He built on Bohr's states and aimed at the structure that one number could not give.",
+    "Two conditions, one for the angle and one for the radius, give two whole numbers, k and n_r. The allowed orbits are [[s_ell|ellipses labelled by n = n_r + k and by k = 1, …, n]]. The number k measures the angular momentum in units of h/2π and fixes the shape of the orbit: the ratio of its axes is k/n. This is the azimuthal, or angular, quantum number. The energy depends on n alone, so each of Bohr's levels now contains n orbits of different shape and equal energy. The state space is finer, and for hydrogen nothing observable has changed yet.",
+    "The label becomes visible when the orbits stop being equivalent. In an alkali atom the outer electron moves in the field of the nucleus and of the inner electrons, which is not a pure inverse-square field, so orbits of the same n and different k have different energies. Sommerfeld matched k = 1, 2, 3, 4 to the terms of the sharp, principal, diffuse and fundamental series {sommerfeld1916e}. In 1921 Schrödinger and Bohr made the picture explicit: an elongated orbit of small k dips into the core of inner electrons, where it is bound more strongly {schrodinger1921}. The assignment accounts for the existence of the four types of term. It does not give their values from first principles, and it leaves the doubling of the alkali lines untouched.",
+    "For hydrogen itself Sommerfeld found the cause of the doublets in relativity. In the memoir he presented in January 1916 [[m_rel|the mass of the electron varies with its speed]] {sommerfeld1915} {sommerfeld1916}. The ellipse then no longer closes. It precesses slowly, faster for the more eccentric orbits, and the energy acquires a small dependence on k, of relative order α^2, where α = e^2/2ε_0hc is about 1/137.",
+    "The state space [[s_fs|splits]]: the n orbits that shared one energy now have n different energies. The predicted separation of the hydrogen doublet is Rα^2/16 = 0.365 cm^−1, the same for every Balmer line. For ionised helium it is sixteen times larger, and Friedrich Paschen's measurements of the helium line at 468.6 nm in 1916 showed the predicted pattern {paschen1916}. The same level formula was obtained in 1928 from Dirac's equation, with k replaced by j + ½. The agreement of 1916 therefore rests in part on a coincidence that the old theory could not have known {biedenharn1983}."
+   ],
+   "equations": [
+    "∮ p_φ dφ = k h,   ∮ p_r dr = n_r h,   n = n_r + k",
+    "E(n, k) ≈ −(hcRZ^2/n^2) [ 1 + (α^2Z^2/n^2)(n/k − ¾) ],   α = e^2/2ε_0hc"
+   ]
+  },
+  {
+   "index": 11,
+   "years": "1913–1922",
+   "short": "External fields",
+   "title": "External fields and explicit symmetry breaking",
+   "first_paragraph": 44,
+   "paragraphs": [
+    "An isolated atom has no preferred direction. Turning a Kepler orbit about the nucleus gives another orbit of the same energy, so the orientation of the orbit is a third degree of freedom with no effect on the spectrum. In 1916 Sommerfeld and, independently, Peter Debye applied the quantum condition to this third coordinate for [[m_mag|an atom in a uniform magnetic field B]] {sommerfeld1916z} {debye1916}. The model builds on the quantised ellipses and answers to Zeeman's triplet and to Preston's anomalous patterns.",
+    "The field adds the term (e/2m_e) B·L to the energy. By Larmor's theorem its effect is a uniform precession of the orbit about the direction of the field at the frequency ν_L = eB/4πm_e {larmor1897}. The component of the angular momentum along the field is quantised, L_z = m h/2π, with m a whole number between −k and k. The orbit can take only [[s_m|a discrete set of orientations]]. Each state (n, k) becomes a ladder of states (n, k, m) with energies shifted by m hν_L.",
+    "This is symmetry breaking of the explicit kind. Without the field the energy function is unchanged by every rotation, and the states of different m have the same energy. The term B·L is unchanged only by rotations about B. The symmetry group is reduced from all rotations, SO(3), to the rotations about one axis, SO(2), and the degeneracy in m is lifted. It is not spontaneous symmetry breaking, in which the energy function keeps the full symmetry and the lowest state does not. The relativistic term of the previous section acts in the same explicit way on the special symmetry of the 1/r potential, which keeps the orbits closed and makes the energy independent of k; its group, SO(4), was identified by Fock in 1935 {fock1935}. The authors of 1916 used the language of celestial mechanics: the Kepler motion is degenerate, and a perturbation that removes the degeneracy makes one more quantum number count.",
+    "For the spectrum one more rule is needed, because a line belongs to a pair of states. If m could change by any amount, each line would split into many components spaced by ν_L. In 1918 Bohr, from the correspondence with classical radiation, and Adalbert Rubinowicz, from the conservation of angular momentum, obtained [[m_sel|selection rules]]: m changes by 0 or ±1, and k by ±1 {bohr1918} {rubinowicz1918}. The rules define [[s_trans|the set of allowed transitions]], a subset of the pairs of states. They account for the way the alkali series combine, sharp and diffuse terms with principal terms only.",
+    "With the rules, every line splits into three: an undisplaced component polarised along the field and two components displaced by ±ν_L, circularly polarised when seen along the field. This is Lorentz's triplet, and Planck's constant has dropped out of the result. The quantum model matches the observation exactly where the classical model did, and fails exactly where it failed: Preston's patterns of four, six and more components remain outside it.",
+    "Discrete orientations can be tested without a spectrum. Otto Stern calculated in 1921 that a beam of silver atoms passing through a non-uniform magnetic field should separate into two beams if the orientation is quantised, and should only broaden if it is not {stern1921}. In February 1922 Walther Gerlach and Stern [[o_sg|saw two separate beams]] {gerlach1922}. The result was received as direct proof of the discrete orientations. The reading was revised later: the silver atom in its lowest state has no orbital angular momentum, and the two beams are the two orientations of the electron's spin, proposed in 1925 {uhlenbeck1925} {franklin}. The observation stood. The state space assigned to it was replaced, and what replaced it was again a model.",
+    "An electric field breaks the same symmetry in a different way. In March 1916 Paul Epstein and Karl Schwarzschild, independently, applied Sommerfeld's conditions to [[m_elec|the Kepler motion in a uniform electric field]], which separates in parabolic coordinates {epstein1916} {schwarzschild1916}. The states are now [[s_par|labelled by parabolic quantum numbers]]. The number k no longer labels a state, because the field mixes orbits of different k; the component of angular momentum along the field still does. The computed positions of the components agreed with Stark's measurements {duncan2014}. The intensities were estimated only later, through the correspondence principle {kramers1919}."
+   ],
+   "equations": [
+    "ΔE = m hν_L,   ν_L = eB/4πm_e,   Δm = 0, ±1",
+    "SO(3) → SO(2)  (rotations about the field direction remain)",
+    "ΔE = (3/2) e a_0 F n (n_1 − n_2)  (electric field F)"
+   ]
+  },
+  {
+   "index": 12,
+   "years": "1922–1925",
+   "short": "Open ends",
+   "title": "What stayed open",
+   "first_paragraph": 51,
+   "paragraphs": [
+    "By 1923 the model had reached its limits. The anomalous Zeeman patterns could be described by Alfred Landé's empirical factors and half-integer numbers, and derived from nothing {lande1923} {schmidt2023}. The simplest atom with two electrons defeated every orbit calculation. Bohr's ring model of 1913 and the elaborate calculations of John Van Vleck (1922) and Hendrik Kramers (1923) each missed [[o_helium|the ground-state energy of helium]] by about five per cent, and Max Born and Werner Heisenberg (1923) failed for its excited states {vanvleck1922} {kramers1923} {born1923} {bucher2007}.",
+    "The periodic law had a partial account. In 1921–22 Bohr assigned the electrons of each element to groups of orbits labelled by n and k, and predicted from the scheme that element 72 would resemble zirconium and not the rare earths. Dirk Coster and George de Hevesy found it in zirconium ores in 1923 and named it hafnium {bohr1922} {coster1923}. The lengths of the periods themselves were explained only in 1925, by Pauli's exclusion principle.",
+    "Four observables keep a broken outline at the end of this note: the anomalous Zeeman patterns, helium, the periodic law and, on its later reading, the two beams of Stern and Gerlach. They were closed by a change of model in 1925–26, electron spin and quantum mechanics, which replaced the orbits themselves. That step lies outside the present graph."
+   ],
+   "equations": []
+  }
+ ],
+ "paragraphs": [
+  {
+   "index": 0,
+   "section": 1,
+   "text": "In 1662 Robert Boyle reported that the pressure of a trapped quantity of air is inversely proportional to its volume when the temperature is held fixed: the product pV is constant. The regularity relates two measured quantities. It says nothing about what air is.",
+   "nodes_mentioned": [
+    "o_boyle"
+   ],
+   "edges_stated": [],
+   "references": [
+    "boyle1662"
+   ]
+  },
+  {
+   "index": 1,
+   "section": 1,
+   "text": "Newton gave the first particle account in 1687. In the Principia (Book II, Proposition 23) he showed that a fluid made of particles at rest, each repelling its neighbours with a force inversely proportional to their distance, has a density proportional to its compression. This static particle model was constructed to give Boyle's law, and it does. In it, a state of the air is an arrangement of particles at rest. Newton left open whether real air consists of such particles.",
+   "nodes_mentioned": [
+    "m_static",
+    "s_static"
+   ],
+   "edges_stated": [
+    "o_boyle>m_static",
+    "m_static>o_boyle",
+    "m_static>s_static"
+   ],
+   "references": [
+    "newton1687"
+   ]
+  },
+  {
+   "index": 2,
+   "section": 1,
+   "text": "Daniel Bernoulli proposed a different picture in 1738. In the tenth section of Hydrodynamica air is a very large number of small particles in rapid motion, and pressure is the effect of their impacts on the walls of the vessel. This kinetic particle model answers to the same measurement and reproduces it equally well: halving the volume doubles the rate of impacts on each wall. A state of the air is now the positions and velocities of N particles.",
+   "nodes_mentioned": [
+    "m_kin",
+    "s_gas"
+   ],
+   "edges_stated": [
+    "o_boyle>m_kin",
+    "m_kin>o_boyle",
+    "m_kin>s_gas"
+   ],
+   "references": [
+    "bernoulli1738"
+   ]
+  },
+  {
+   "index": 3,
+   "section": 1,
+   "text": "The first lesson of the graph is already visible. One observable is accounted for by two models with two different state spaces. The measurement of p and V cannot be what fixes the state space, because the measurement is the same in both cases. A state space enters through a model, and for that reason no edge in this graph runs from an observable to a state space. The static picture remained the usual one for more than a century. Bernoulli's moving particles, which a later generation called molecules, were taken up again in the 1850s.",
+   "nodes_mentioned": [],
+   "edges_stated": [],
+   "references": []
+  },
+  {
+   "index": 4,
+   "section": 2,
+   "text": "Chemistry supplied regularities of a different kind, measured by weight. Lavoisier's Traité of 1789 made it a working principle that mass is conserved in a chemical change. From 1794 Proust maintained, against Berthollet, that a compound contains its elements in definite proportions by weight, whatever its origin.",
+   "nodes_mentioned": [
+    "o_mass",
+    "o_defprop"
+   ],
+   "edges_stated": [],
+   "references": [
+    "lavoisier1789",
+    "proust1794"
+   ]
+  },
+  {
+   "index": 5,
+   "section": 2,
+   "text": "John Dalton came to atoms from the physics of gases. In 1801 he found that each gas in a mixture exerts the pressure it would exert alone. He explained this within the static picture by supposing that particles repel only particles of their own kind. That theory, and the question why water absorbs different gases in different amounts, led him to inquire into the relative weights of the particles of different substances. His notebook contains a first table of such weights in September 1803, and a table was printed in 1805. Thomas Thomson gave the first printed account of the theory in 1807.",
+   "nodes_mentioned": [
+    "o_partial"
+   ],
+   "edges_stated": [],
+   "references": [
+    "dalton1802",
+    "dalton1805",
+    "roscoe1896",
+    "thomson1807"
+   ]
+  },
+  {
+   "index": 6,
+   "section": 2,
+   "text": "The chemical atomic model appeared in full in A New System of Chemical Philosophy in 1808. Each element consists of identical atoms of a characteristic weight. Atoms are neither created nor destroyed in a reaction. A compound is a union of a small whole number of atoms of each element. The model took over the static particles of the gas theory, and it answered to the mixed-gas result and to the two laws of weight.",
+   "nodes_mentioned": [
+    "m_dalton"
+   ],
+   "edges_stated": [
+    "s_static>m_dalton",
+    "o_partial>m_dalton",
+    "o_mass>m_dalton",
+    "o_defprop>m_dalton"
+   ],
+   "references": [
+    "dalton1808"
+   ]
+  },
+  {
+   "index": 7,
+   "section": 2,
+   "text": "Its state space is new. A sample of matter is described by whole numbers of atoms of each element and by the way they are grouped, and a reaction regroups them. Conservation of mass and definite proportions follow at once, and so does the additivity of partial pressures in the form Dalton gave it. A further consequence had not been stated as a law before: when two elements form more than one compound, the weights of one that combine with a fixed weight of the other stand in ratios of small whole numbers. Dalton found such multiple proportions in his own analyses, and Thomson and William Wollaston confirmed the rule on salts in 1808.",
+   "nodes_mentioned": [
+    "s_atoms",
+    "o_multprop"
+   ],
+   "edges_stated": [
+    "m_dalton>s_atoms",
+    "m_dalton>o_mass",
+    "m_dalton>o_defprop",
+    "m_dalton>o_partial",
+    "m_dalton>o_multprop"
+   ],
+   "references": [
+    "wollaston1808"
+   ]
+  },
+  {
+   "index": 8,
+   "section": 3,
+   "text": "On the last day of 1808 Gay-Lussac announced that gases combine in simple ratios by volume, and that the volume of a gaseous product is also in a simple ratio to the volumes of its components. Two volumes of hydrogen and one of oxygen give two volumes of steam. Dalton's model cannot produce this. It takes the particle of an elementary gas to be a single atom, and if equal volumes held equal numbers of particles, one volume of oxygen would have to supply two volumes of water particles, which requires half an atom of oxygen in each. Dalton chose to doubt the measurements.",
+   "nodes_mentioned": [
+    "o_volumes"
+   ],
+   "edges_stated": [
+    "m_dalton>o_volumes"
+   ],
+   "references": [
+    "gaylussac1809"
+   ]
+  },
+  {
+   "index": 9,
+   "section": 3,
+   "text": "Amedeo Avogadro kept both the atoms and the measurements. In 1811 he proposed that equal volumes of gases at the same temperature and pressure contain equal numbers of molecules, and that a molecule of an elementary gas may consist of several atoms, so that it can divide when it reacts. This molecular hypothesis was designed for Gay-Lussac's ratios and built on Dalton's counted atoms. It accounts for the ratios directly: two molecules of hydrogen and one of oxygen give two molecules of water.",
+   "nodes_mentioned": [
+    "m_avog"
+   ],
+   "edges_stated": [
+    "o_volumes>m_avog",
+    "s_atoms>m_avog",
+    "m_avog>o_volumes"
+   ],
+   "references": [
+    "avogadro1811"
+   ]
+  },
+  {
+   "index": 10,
+   "section": 3,
+   "text": "The state space gains a level. A gas is now a number of molecules, each a fixed group of atoms. The hypothesis was little used for half a century. In 1858 Stanislao Cannizzaro showed that it turns the measured vapour densities and analyses into one consistent table of atomic weights, and after the Karlsruhe congress of 1860 chemists adopted it.",
+   "nodes_mentioned": [
+    "s_mol",
+    "o_weights"
+   ],
+   "edges_stated": [
+    "m_avog>s_mol",
+    "m_avog>o_weights"
+   ],
+   "references": [
+    "cannizzaro1858"
+   ]
+  },
+  {
+   "index": 11,
+   "section": 4,
+   "text": "For most of the nineteenth century the atom of the chemists was a unit of weight with no parts. Several exact regularities found in that time have no place in such an atom. The first concerns electricity. In 1833–34 Faraday found that the mass of a substance released in electrolysis is proportional to the charge passed, and that the same charge releases chemically equivalent masses of different substances. Read with atoms, this means that each ion carries a fixed quantity of electricity, a conclusion drawn by Helmholtz in 1881 and by Stoney, who named the unit the electron in 1891.",
+   "nodes_mentioned": [
+    "o_electrolysis"
+   ],
+   "edges_stated": [],
+   "references": [
+    "faraday1834",
+    "helmholtz1881"
+   ]
+  },
+  {
+   "index": 12,
+   "section": 4,
+   "text": "The second concerns light. Fraunhofer mapped several hundred dark lines in the solar spectrum in 1814. In 1859–60 Kirchhoff and Bunsen established that each element emits and absorbs its own set of sharp lines, the same in the laboratory flame and in the Sun. An atom that can be recognised by its lines must have an internal structure that selects those frequencies. No model of that structure existed.",
+   "nodes_mentioned": [
+    "o_lines"
+   ],
+   "edges_stated": [],
+   "references": [
+    "fraunhofer1817",
+    "kirchhoff1860"
+   ]
+  },
+  {
+   "index": 13,
+   "section": 4,
+   "text": "Two further facts concern the atom as a whole. In the 1850s Clausius and Maxwell rebuilt Bernoulli's moving particles into the kinetic theory of gases, and in 1865 Loschmidt used it, together with the density of liquids, to estimate the diameter of a molecule of air at about one nanometre. Later estimates for single atoms settled near 10^−10 m. Atoms have a definite size and keep it. In 1869 Mendeleev ordered the elements by atomic weight and found that their chemical properties recur periodically. A list of weights gives no reason for a recurrence.",
+   "nodes_mentioned": [
+    "o_size",
+    "o_periodic"
+   ],
+   "edges_stated": [],
+   "references": [
+    "clausius1857",
+    "loschmidt1865",
+    "mendeleev1869"
+   ]
+  },
+  {
+   "index": 14,
+   "section": 4,
+   "text": "The spectral lines turned out to obey arithmetic. In 1885 Balmer found that the four visible lines of hydrogen fit the formula λ = B n^2/(n^2 − 4) with B = 364.56 nm and n = 3, 4, 5, 6. In 1887 Michelson and Morley, with their interferometer, found that the red line among them is in fact a close pair of lines.",
+   "nodes_mentioned": [
+    "o_balmer",
+    "o_fine"
+   ],
+   "edges_stated": [],
+   "references": [
+    "balmer1885",
+    "michelson1887"
+   ]
+  },
+  {
+   "index": 15,
+   "section": 4,
+   "text": "Rydberg generalised Balmer's result between 1888 and 1890. The wavenumber of every line in a series is the difference of two terms, and one constant R is common to all elements. Ritz restated this in 1908 as the combination principle. Rydberg also ordered the lines of the alkali metals into sharp, principal and diffuse series, to which the fundamental series was added in 1907. In 1896 Pickering found in the star ζ Puppis a series that fits Balmer's formula only with half-integers, and ascribed it to hydrogen.",
+   "nodes_mentioned": [
+    "o_rydberg",
+    "o_alkali",
+    "o_pickering"
+   ],
+   "edges_stated": [],
+   "references": [
+    "rydberg1890",
+    "ritz1908",
+    "bergmann1907",
+    "pickering1896"
+   ]
+  },
+  {
+   "index": 16,
+   "section": 4,
+   "text": "By 1896 the list of exact regularities with no model behind them was long: equivalent charges, sharp lines, a fixed atomic size, periodicity, a series formula, a doublet, a universal constant, a classification of series. Each of these nodes is drawn with a broken outline. The model and state columns beside them are empty.",
+   "nodes_mentioned": [],
+   "edges_stated": [],
+   "references": []
+  },
+  {
+   "index": 17,
+   "section": 5,
+   "text": "In the autumn of 1896 Pieter Zeeman in Leiden saw the yellow lines of sodium broaden when the flame stood between the poles of a strong magnet. Within days Hendrik Lorentz gave an account, using a model he already applied to the optics of matter: light is emitted by a charged particle bound elastically inside the atom. The state of the emitter is the position and velocity of that particle. Without a field its three directions of vibration have one frequency ν_0.",
+   "nodes_mentioned": [
+    "o_zeeman",
+    "m_lorentz",
+    "s_osc"
+   ],
+   "edges_stated": [
+    "o_lines>m_lorentz",
+    "m_lorentz>s_osc",
+    "m_lorentz>o_lines"
+   ],
+   "references": [
+    "zeeman1897"
+   ]
+  },
+  {
+   "index": 18,
+   "section": 5,
+   "text": "A magnetic field B adds a force on the moving charge and separates the three vibrations into the frequencies ν_0 and ν_0 ± eB/4πm_e. Lorentz predicted that the displaced components would be circularly polarised when seen along the field. Zeeman confirmed the polarisation, and in 1897 he resolved the blue line of cadmium into the predicted triplet. The width of the pattern gave the ratio of charge to mass of the vibrating particle: about 10^11 C/kg, a thousand times the value for the hydrogen ion in electrolysis. The sense of the polarisation showed that the charge is negative.",
+   "nodes_mentioned": [],
+   "edges_stated": [
+    "m_lorentz>o_zeeman"
+   ],
+   "references": [
+    "zeeman1897b",
+    "kox1997",
+    "nobelzeeman"
+   ]
+  },
+  {
+   "index": 19,
+   "section": 5,
+   "text": "The agreement did not extend to all lines. At the end of 1897 Thomas Preston photographed lines that split into four, six or more components. The sodium D lines are of this kind. The bound-charge model allows three components. These anomalous patterns remain open to the end of this note.",
+   "nodes_mentioned": [
+    "o_anom"
+   ],
+   "edges_stated": [
+    "m_lorentz>o_anom"
+   ],
+   "references": [
+    "preston1898"
+   ]
+  },
+  {
+   "index": 20,
+   "section": 5,
+   "text": "The same particle was then found outside the atom. In 1897 Emil Wiechert, Walter Kaufmann and J. J. Thomson measured the deflection of cathode rays. Thomson found one ratio of charge to mass, whatever the gas in the tube and the metal of the cathode, again about a thousand times that of the hydrogen ion. The ratio that Lorentz's model had extracted from the Zeeman pattern a few months earlier is of the same size. In 1899 Thomson measured the charge separately and found it of the same size as the charge of the hydrogen ion, so the mass had to be about a thousandth of the mass of a hydrogen atom. Millikan's oil drops later gave e to about one per cent.",
+   "nodes_mentioned": [
+    "o_em",
+    "o_e"
+   ],
+   "edges_stated": [
+    "m_lorentz>o_em"
+   ],
+   "references": [
+    "thomson1897",
+    "thomson1899",
+    "millikan1913"
+   ]
+  },
+  {
+   "index": 21,
+   "section": 5,
+   "text": "Thomson drew the conclusion that defines the next step: these corpuscles, soon called electrons, are constituents of the atoms of every element. The model builds on Dalton's counted atoms and changes what a state of an atom is. An atom has parts, and its state includes the whole number of electrons it holds: it is neutral, or it is an ion that has lost or gained some. Faraday's fixed charge for each ion follows at once.",
+   "nodes_mentioned": [
+    "m_electron",
+    "s_ion"
+   ],
+   "edges_stated": [
+    "o_em>m_electron",
+    "o_e>m_electron",
+    "o_electrolysis>m_electron",
+    "s_atoms>m_electron",
+    "m_electron>s_ion",
+    "m_electron>o_em",
+    "m_electron>o_e",
+    "m_electron>o_electrolysis"
+   ],
+   "references": []
+  },
+  {
+   "index": 22,
+   "section": 6,
+   "text": "A measurement in another part of physics produced the tool that atomic models would later need. By 1900 the spectrum of black-body radiation had been measured in Berlin from the near to the far infrared, and Wien's formula, which had served until then, failed at long wavelengths. In October 1900 Max Planck found a formula that fitted the whole range. In December he derived it from the assumption that a resonator of frequency ν in equilibrium with the radiation holds energy only in whole multiples of hν, where h is a new constant.",
+   "nodes_mentioned": [
+    "o_bb",
+    "m_planck"
+   ],
+   "edges_stated": [
+    "o_bb>m_planck",
+    "m_planck>o_bb"
+   ],
+   "references": [
+    "rubens1900",
+    "planck1900"
+   ]
+  },
+  {
+   "index": 23,
+   "section": 6,
+   "text": "This is the first place in the story where a continuous quantity is replaced by a discrete set: the energy of a resonator is one of 0, hν, 2hν and so on. The measured curve did not impose the steps. For two months Planck had the correct curve and no steps. They entered with the derivation, as an assumption about the resonators, and their physical meaning was disputed for a decade after the formula itself had been accepted.",
+   "nodes_mentioned": [
+    "s_planck"
+   ],
+   "edges_stated": [
+    "m_planck>s_planck"
+   ],
+   "references": [
+    "kuhn1978"
+   ]
+  },
+  {
+   "index": 24,
+   "section": 7,
+   "text": "An atom that contains electrons and is neutral must also contain positive charge. In 1902 Kelvin suggested a sphere of uniform positive charge with the electrons inside it, and in 1904 J. J. Thomson made the idea quantitative. In his model the electrons sit in a sphere of uniform positive charge of atomic size and arrange themselves in concentric rings. Thomson computed which arrangements are mechanically stable and how they oscillate. The name plum pudding is not his. It first appears in a magazine report of 1906.",
+   "nodes_mentioned": [
+    "m_thomson"
+   ],
+   "edges_stated": [],
+   "references": [
+    "kelvin1902",
+    "thomson1904",
+    "hon2013"
+   ]
+  },
+  {
+   "index": 25,
+   "section": 7,
+   "text": "The model builds on two earlier state spaces. From the electron hypothesis it takes the whole number of electrons. From Lorentz it takes the bound vibrating charge and gives it a physical cause: inside a uniformly charged sphere the force on an electron is proportional to its distance from the centre, which is an elastic binding. The observations it answers to are the electron itself, the periodic law, and the sharp lines that it was hoped to derive.",
+   "nodes_mentioned": [],
+   "edges_stated": [
+    "s_ion>m_thomson",
+    "s_osc>m_thomson",
+    "o_em>m_thomson",
+    "o_periodic>m_thomson",
+    "o_lines>m_thomson"
+   ],
+   "references": []
+  },
+  {
+   "index": 26,
+   "section": 7,
+   "text": "A state of the Thomson atom is the set of positions and velocities of its n electrons inside the sphere. The space is continuous, and two features distinguish it from a bare mechanical system. It contains a length, the radius of the sphere, which is chosen to match the known size of atoms. And it contains distinguished stable configurations, rings whose pattern repeats as electrons are added, which gave a qualitative image of the periodic law. A single bound electron reproduces Lorentz's triplet.",
+   "nodes_mentioned": [
+    "s_thomson"
+   ],
+   "edges_stated": [
+    "m_thomson>s_thomson",
+    "m_thomson>o_size",
+    "m_thomson>o_periodic",
+    "m_thomson>o_zeeman"
+   ],
+   "references": []
+  },
+  {
+   "index": 27,
+   "section": 7,
+   "text": "It does not give the spectra. A ring system has a limited set of oscillation frequencies, and they do not form Balmer's series. In 1906 Thomson concluded from the scattering of X-rays and other evidence that the number of electrons in an atom is of the order of its atomic weight. A hydrogen atom then has about one electron and one frequency of oscillation, against a spectrum of many lines.",
+   "nodes_mentioned": [],
+   "edges_stated": [
+    "m_thomson>o_balmer"
+   ],
+   "references": [
+    "thomson1906"
+   ]
+  },
+  {
+   "index": 28,
+   "section": 8,
+   "text": "The decisive test came from Ernest Rutherford's laboratory in Manchester. In 1909 Hans Geiger and Ernest Marsden directed α particles at metal foils and found that a small fraction, about one in 8000 for platinum, is turned back. In Thomson's atom an α particle meets only weak forces. The positive charge is spread over the whole atom, and the electrons are too light to deflect it. Many small deflections add up to about a degree, and the chance of a reversal by accumulation is far too small to be observed.",
+   "nodes_mentioned": [
+    "o_alpha"
+   ],
+   "edges_stated": [
+    "m_thomson>o_alpha"
+   ],
+   "references": [
+    "geiger1909",
+    "heilbron1968"
+   ]
+  },
+  {
+   "index": 29,
+   "section": 8,
+   "text": "Rutherford's answer of 1911 was that a large deflection happens in a single encounter with a charge concentrated at the centre of the atom: about a hundred elementary charges for gold, within a radius of less than 3 × 10^−14 m, and carrying nearly all the mass. The model keeps the electrons and the size of Thomson's atom and replaces the positive sphere by a point. One Coulomb encounter with the centre turns the α particle through a large angle with a probability that can be calculated, proportional to 1/sin^4(θ/2).",
+   "nodes_mentioned": [
+    "m_ruth"
+   ],
+   "edges_stated": [
+    "o_alpha>m_ruth",
+    "s_thomson>m_ruth",
+    "m_ruth>o_alpha"
+   ],
+   "references": [
+    "rutherford1911"
+   ]
+  },
+  {
+   "index": 30,
+   "section": 8,
+   "text": "The formula made further statements before they were tested: how the number of scattered particles depends on the angle, on the thickness of the foil, on the speed of the α particles and on the central charge. Geiger and Marsden confirmed each of them in 1913 and found a central charge of about half the atomic weight in units of e.",
+   "nodes_mentioned": [
+    "o_angle"
+   ],
+   "edges_stated": [
+    "m_ruth>o_angle"
+   ],
+   "references": [
+    "geiger1913"
+   ]
+  },
+  {
+   "index": 31,
+   "section": 8,
+   "text": "The state space changes with the model. Rutherford's paper does not say how the electrons move, but they cannot rest, and around a point centre with an inverse-square force they move as planets do. A state of the atom is then a set of Kepler orbits around the nucleus, and every size of orbit and every binding energy is allowed. Two things are lost. Thomson's space contained a length, and this one contains none: from the charge e and the mass m_e alone no length can be formed. And an electron on a closed orbit is accelerated, so by classical electrodynamics it radiates, loses energy and falls toward the nucleus while its frequency of revolution rises continuously. The model contradicts the fixed size of atoms and the sharpness of their lines. Rutherford set the question of stability aside.",
+   "nodes_mentioned": [
+    "s_kepler"
+   ],
+   "edges_stated": [
+    "m_ruth>s_kepler",
+    "m_ruth>o_size",
+    "m_ruth>o_lines"
+   ],
+   "references": [
+    "rutherford1911"
+   ]
+  },
+  {
+   "index": 32,
+   "section": 9,
+   "text": "Niels Bohr kept the nucleus and gave up the classical account of radiation. His paper of July 1913 rests on two assumptions. An atom can exist only in certain stationary states, in which the electron moves according to ordinary mechanics and does not radiate. Radiation is emitted or absorbed only in a passage between two such states, with a frequency fixed by the energy difference, hν = E_1 − E_2. To select the states Bohr gave a condition that, for circular orbits, is equivalent to an angular momentum equal to a whole multiple of h/2π.",
+   "nodes_mentioned": [
+    "m_bohr"
+   ],
+   "edges_stated": [],
+   "references": [
+    "bohr1913"
+   ]
+  },
+  {
+   "index": 33,
+   "section": 9,
+   "text": "The inputs can be read from the graph. The model builds on the Kepler orbits of the nuclear atom and on Planck's discrete energies. It answers to the two failures of the classical nuclear atom, the fixed size and the sharp lines, and to the series formulas. The finding of Rydberg and Ritz that every line is a difference of two terms becomes the second assumption: a term is an energy divided by hc.",
+   "nodes_mentioned": [],
+   "edges_stated": [
+    "s_kepler>m_bohr",
+    "s_planck>m_bohr",
+    "o_size>m_bohr",
+    "o_lines>m_bohr",
+    "o_balmer>m_bohr",
+    "o_rydberg>m_bohr"
+   ],
+   "references": []
+  },
+  {
+   "index": 34,
+   "section": 9,
+   "text": "The new state space is a selection from the old one. Of the continuous family of Kepler orbits a countable set remains, labelled by n = 1, 2, 3 and so on, with radius n^2a_0 and energy −hcR/n^2. This restriction was not read off the spectrum. A spectrum is a list of frequencies, and in Bohr's theory a frequency belongs to a pair of states. Only the two assumptions turn the list of frequencies into a set of states. A year earlier J. W. Nicholson had assigned spectral lines to the vibrations of rings of electrons, a different state space for data of the same kind.",
+   "nodes_mentioned": [
+    "s_bohr"
+   ],
+   "edges_stated": [
+    "m_bohr>s_bohr"
+   ],
+   "references": [
+    "nicholson1912"
+   ]
+  },
+  {
+   "index": 35,
+   "section": 9,
+   "text": "The consequences are quantitative. The length that was missing appears: a_0 = ε_0h^2/πm_ee^2, which gives a diameter of 1.1 × 10^−10 m for hydrogen in its lowest state. Sharp lines are what a discrete set of energies gives. Balmer's formula follows with n = 2 as the lower state. The constant in front of it is no longer empirical: from the values of e, e/m_e and h then available Bohr computed 3.1 × 10^15 per second for the frequency factor, against 3.290 × 10^15 from the spectrum, an agreement within the uncertainty of the constants.",
+   "nodes_mentioned": [],
+   "edges_stated": [
+    "m_bohr>o_size",
+    "m_bohr>o_lines",
+    "m_bohr>o_balmer",
+    "m_bohr>o_rydberg"
+   ],
+   "references": [
+    "bohr1913"
+   ]
+  },
+  {
+   "index": 36,
+   "section": 9,
+   "text": "The model also said where to look. Lower states with n = 1 and n = 3 give series in the ultraviolet and the infrared. Paschen had found the infrared one in 1908. Lyman completed the ultraviolet one by 1914, and Brackett in 1922 and Pfund in 1924 found the series for n = 4 and n = 5. Bohr also reassigned Pickering's lines to ionised helium, a nucleus of charge 2e with one electron. Alfred Fowler objected that the measured ratio of the helium and hydrogen constants is 4.0016 and not 4. Bohr replaced the mass of the electron by the reduced mass of electron and nucleus and obtained 4.00163. E. J. Evans observed the line at 468.6 nm in helium free of hydrogen.",
+   "nodes_mentioned": [
+    "o_series"
+   ],
+   "edges_stated": [
+    "m_bohr>o_series",
+    "m_bohr>o_pickering"
+   ],
+   "references": [
+    "paschen1908",
+    "bohr1913n",
+    "evans1913"
+   ]
+  },
+  {
+   "index": 37,
+   "section": 9,
+   "text": "Two experiments of 1913–14 reached the states by other means. Henry Moseley measured the X-ray lines of the elements from aluminium to gold and found that the frequency of the strongest line is proportional to (Z − 1)^2, where Z is the place of the element in the periodic table. With Bohr's formula this identifies Z with the charge of Rutherford's nucleus. James Franck and Gustav Hertz sent electrons through mercury vapour and found that they lose energy only in steps of 4.9 eV, after which the vapour emits its ultraviolet line at 254 nm, for which hν is 4.9 eV. They read the step as ionisation. Bohr pointed out in 1915 that it is a passage between two stationary states.",
+   "nodes_mentioned": [
+    "o_moseley",
+    "o_fh"
+   ],
+   "edges_stated": [
+    "m_bohr>o_moseley",
+    "m_bohr>o_fh"
+   ],
+   "references": [
+    "moseley1913",
+    "franck1914",
+    "bohr1915"
+   ]
+  },
+  {
+   "index": 38,
+   "section": 9,
+   "text": "Two observations were out of reach. One number n gives single lines, and the hydrogen lines are close doublets. And in 1913 Johannes Stark, and independently Antonino Lo Surdo, found that an electric field splits the Balmer lines into several polarised components. A model with one orbit for each n could give no more than a rough estimate of such a splitting.",
+   "nodes_mentioned": [
+    "o_stark"
+   ],
+   "edges_stated": [
+    "m_bohr>o_fine"
+   ],
+   "references": [
+    "stark1913"
+   ]
+  },
+  {
+   "index": 39,
+   "section": 10,
+   "text": "Bohr's condition selects circular orbits and uses one number. In 1915 William Wilson and Jun Ishiwara, and at the end of the year Arnold Sommerfeld, proposed a general rule: for every coordinate q in which the motion is periodic, with momentum p, the integral ∮ p dq is a whole multiple of h. Sommerfeld applied it to the Kepler ellipse. He built on Bohr's states and aimed at the structure that one number could not give.",
+   "nodes_mentioned": [
+    "m_sw"
+   ],
+   "edges_stated": [
+    "s_bohr>m_sw",
+    "o_fine>m_sw",
+    "o_alkali>m_sw"
+   ],
+   "references": [
+    "wilson1915",
+    "ishiwara1915",
+    "sommerfeld1915"
+   ]
+  },
+  {
+   "index": 40,
+   "section": 10,
+   "text": "Two conditions, one for the angle and one for the radius, give two whole numbers, k and n_r. The allowed orbits are ellipses labelled by n = n_r + k and by k = 1, …, n. The number k measures the angular momentum in units of h/2π and fixes the shape of the orbit: the ratio of its axes is k/n. This is the azimuthal, or angular, quantum number. The energy depends on n alone, so each of Bohr's levels now contains n orbits of different shape and equal energy. The state space is finer, and for hydrogen nothing observable has changed yet.",
+   "nodes_mentioned": [
+    "s_ell"
+   ],
+   "edges_stated": [
+    "m_sw>s_ell"
+   ],
+   "references": []
+  },
+  {
+   "index": 41,
+   "section": 10,
+   "text": "The label becomes visible when the orbits stop being equivalent. In an alkali atom the outer electron moves in the field of the nucleus and of the inner electrons, which is not a pure inverse-square field, so orbits of the same n and different k have different energies. Sommerfeld matched k = 1, 2, 3, 4 to the terms of the sharp, principal, diffuse and fundamental series. In 1921 Schrödinger and Bohr made the picture explicit: an elongated orbit of small k dips into the core of inner electrons, where it is bound more strongly. The assignment accounts for the existence of the four types of term. It does not give their values from first principles, and it leaves the doubling of the alkali lines untouched.",
+   "nodes_mentioned": [],
+   "edges_stated": [
+    "m_sw>o_alkali"
+   ],
+   "references": [
+    "sommerfeld1916e",
+    "schrodinger1921"
+   ]
+  },
+  {
+   "index": 42,
+   "section": 10,
+   "text": "For hydrogen itself Sommerfeld found the cause of the doublets in relativity. In the memoir he presented in January 1916 the mass of the electron varies with its speed. The ellipse then no longer closes. It precesses slowly, faster for the more eccentric orbits, and the energy acquires a small dependence on k, of relative order α^2, where α = e^2/2ε_0hc is about 1/137.",
+   "nodes_mentioned": [
+    "m_rel"
+   ],
+   "edges_stated": [
+    "s_ell>m_rel",
+    "o_fine>m_rel"
+   ],
+   "references": [
+    "sommerfeld1915",
+    "sommerfeld1916"
+   ]
+  },
+  {
+   "index": 43,
+   "section": 10,
+   "text": "The state space splits: the n orbits that shared one energy now have n different energies. The predicted separation of the hydrogen doublet is Rα^2/16 = 0.365 cm^−1, the same for every Balmer line. For ionised helium it is sixteen times larger, and Friedrich Paschen's measurements of the helium line at 468.6 nm in 1916 showed the predicted pattern. The same level formula was obtained in 1928 from Dirac's equation, with k replaced by j + ½. The agreement of 1916 therefore rests in part on a coincidence that the old theory could not have known.",
+   "nodes_mentioned": [
+    "s_fs"
+   ],
+   "edges_stated": [
+    "m_rel>s_fs",
+    "m_rel>o_fine"
+   ],
+   "references": [
+    "paschen1916",
+    "biedenharn1983"
+   ]
+  },
+  {
+   "index": 44,
+   "section": 11,
+   "text": "An isolated atom has no preferred direction. Turning a Kepler orbit about the nucleus gives another orbit of the same energy, so the orientation of the orbit is a third degree of freedom with no effect on the spectrum. In 1916 Sommerfeld and, independently, Peter Debye applied the quantum condition to this third coordinate for an atom in a uniform magnetic field B. The model builds on the quantised ellipses and answers to Zeeman's triplet and to Preston's anomalous patterns.",
+   "nodes_mentioned": [
+    "m_mag"
+   ],
+   "edges_stated": [
+    "s_ell>m_mag",
+    "o_zeeman>m_mag",
+    "o_anom>m_mag"
+   ],
+   "references": [
+    "sommerfeld1916z",
+    "debye1916"
+   ]
+  },
+  {
+   "index": 45,
+   "section": 11,
+   "text": "The field adds the term (e/2m_e) B·L to the energy. By Larmor's theorem its effect is a uniform precession of the orbit about the direction of the field at the frequency ν_L = eB/4πm_e. The component of the angular momentum along the field is quantised, L_z = m h/2π, with m a whole number between −k and k. The orbit can take only a discrete set of orientations. Each state (n, k) becomes a ladder of states (n, k, m) with energies shifted by m hν_L.",
+   "nodes_mentioned": [
+    "s_m"
+   ],
+   "edges_stated": [
+    "m_mag>s_m"
+   ],
+   "references": [
+    "larmor1897"
+   ]
+  },
+  {
+   "index": 46,
+   "section": 11,
+   "text": "This is symmetry breaking of the explicit kind. Without the field the energy function is unchanged by every rotation, and the states of different m have the same energy. The term B·L is unchanged only by rotations about B. The symmetry group is reduced from all rotations, SO(3), to the rotations about one axis, SO(2), and the degeneracy in m is lifted. It is not spontaneous symmetry breaking, in which the energy function keeps the full symmetry and the lowest state does not. The relativistic term of the previous section acts in the same explicit way on the special symmetry of the 1/r potential, which keeps the orbits closed and makes the energy independent of k; its group, SO(4), was identified by Fock in 1935. The authors of 1916 used the language of celestial mechanics: the Kepler motion is degenerate, and a perturbation that removes the degeneracy makes one more quantum number count.",
+   "nodes_mentioned": [],
+   "edges_stated": [],
+   "references": [
+    "fock1935"
+   ]
+  },
+  {
+   "index": 47,
+   "section": 11,
+   "text": "For the spectrum one more rule is needed, because a line belongs to a pair of states. If m could change by any amount, each line would split into many components spaced by ν_L. In 1918 Bohr, from the correspondence with classical radiation, and Adalbert Rubinowicz, from the conservation of angular momentum, obtained selection rules: m changes by 0 or ±1, and k by ±1. The rules define the set of allowed transitions, a subset of the pairs of states. They account for the way the alkali series combine, sharp and diffuse terms with principal terms only.",
+   "nodes_mentioned": [
+    "m_sel",
+    "s_trans"
+   ],
+   "edges_stated": [
+    "s_m>m_sel",
+    "s_ell>m_sel",
+    "o_zeeman>m_sel",
+    "o_alkali>m_sel",
+    "m_sel>s_trans",
+    "m_sel>o_alkali"
+   ],
+   "references": [
+    "bohr1918",
+    "rubinowicz1918"
+   ]
+  },
+  {
+   "index": 48,
+   "section": 11,
+   "text": "With the rules, every line splits into three: an undisplaced component polarised along the field and two components displaced by ±ν_L, circularly polarised when seen along the field. This is Lorentz's triplet, and Planck's constant has dropped out of the result. The quantum model matches the observation exactly where the classical model did, and fails exactly where it failed: Preston's patterns of four, six and more components remain outside it.",
+   "nodes_mentioned": [],
+   "edges_stated": [
+    "m_mag>o_zeeman",
+    "m_sel>o_zeeman",
+    "m_mag>o_anom"
+   ],
+   "references": []
+  },
+  {
+   "index": 49,
+   "section": 11,
+   "text": "Discrete orientations can be tested without a spectrum. Otto Stern calculated in 1921 that a beam of silver atoms passing through a non-uniform magnetic field should separate into two beams if the orientation is quantised, and should only broaden if it is not. In February 1922 Walther Gerlach and Stern saw two separate beams. The result was received as direct proof of the discrete orientations. The reading was revised later: the silver atom in its lowest state has no orbital angular momentum, and the two beams are the two orientations of the electron's spin, proposed in 1925. The observation stood. The state space assigned to it was replaced, and what replaced it was again a model.",
+   "nodes_mentioned": [
+    "o_sg"
+   ],
+   "edges_stated": [
+    "m_mag>o_sg"
+   ],
+   "references": [
+    "stern1921",
+    "gerlach1922",
+    "uhlenbeck1925",
+    "franklin"
+   ]
+  },
+  {
+   "index": 50,
+   "section": 11,
+   "text": "An electric field breaks the same symmetry in a different way. In March 1916 Paul Epstein and Karl Schwarzschild, independently, applied Sommerfeld's conditions to the Kepler motion in a uniform electric field, which separates in parabolic coordinates. The states are now labelled by parabolic quantum numbers. The number k no longer labels a state, because the field mixes orbits of different k; the component of angular momentum along the field still does. The computed positions of the components agreed with Stark's measurements. The intensities were estimated only later, through the correspondence principle.",
+   "nodes_mentioned": [
+    "m_elec",
+    "s_par"
+   ],
+   "edges_stated": [
+    "s_ell>m_elec",
+    "o_stark>m_elec",
+    "m_elec>s_par",
+    "m_elec>o_stark"
+   ],
+   "references": [
+    "epstein1916",
+    "schwarzschild1916",
+    "duncan2014",
+    "kramers1919"
+   ]
+  },
+  {
+   "index": 51,
+   "section": 12,
+   "text": "By 1923 the model had reached its limits. The anomalous Zeeman patterns could be described by Alfred Landé's empirical factors and half-integer numbers, and derived from nothing. The simplest atom with two electrons defeated every orbit calculation. Bohr's ring model of 1913 and the elaborate calculations of John Van Vleck (1922) and Hendrik Kramers (1923) each missed the ground-state energy of helium by about five per cent, and Max Born and Werner Heisenberg (1923) failed for its excited states.",
+   "nodes_mentioned": [
+    "o_helium"
+   ],
+   "edges_stated": [
+    "m_bohr>o_helium",
+    "m_sw>o_helium"
+   ],
+   "references": [
+    "lande1923",
+    "schmidt2023",
+    "vanvleck1922",
+    "kramers1923",
+    "born1923",
+    "bucher2007"
+   ]
+  },
+  {
+   "index": 52,
+   "section": 12,
+   "text": "The periodic law had a partial account. In 1921–22 Bohr assigned the electrons of each element to groups of orbits labelled by n and k, and predicted from the scheme that element 72 would resemble zirconium and not the rare earths. Dirk Coster and George de Hevesy found it in zirconium ores in 1923 and named it hafnium. The lengths of the periods themselves were explained only in 1925, by Pauli's exclusion principle.",
+   "nodes_mentioned": [],
+   "edges_stated": [
+    "m_sw>o_periodic"
+   ],
+   "references": [
+    "bohr1922",
+    "coster1923"
+   ]
+  },
+  {
+   "index": 53,
+   "section": 12,
+   "text": "Four observables keep a broken outline at the end of this note: the anomalous Zeeman patterns, helium, the periodic law and, on its later reading, the two beams of Stern and Gerlach. They were closed by a change of model in 1925–26, electron spin and quantum mechanics, which replaced the orbits themselves. That step lies outside the present graph.",
+   "nodes_mentioned": [],
+   "edges_stated": [],
+   "references": []
+  }
+ ],
+ "references": {
+  "boyle1662": {
+   "c": "R. Boyle, A Defence of the Doctrine Touching the Spring and Weight of the Air (London, 1662), printed with the second edition of New Experiments Physico-Mechanicall.",
+   "v": 0
+  },
+  "newton1687": {
+   "c": "I. Newton, Philosophiae Naturalis Principia Mathematica (London, 1687), Book II, Proposition 23.",
+   "v": 0
+  },
+  "bernoulli1738": {
+   "c": "D. Bernoulli, Hydrodynamica (Strasbourg, 1738), Sectio decima.",
+   "v": 0
+  },
+  "lavoisier1789": {
+   "c": "A.-L. Lavoisier, Traité élémentaire de chimie (Paris, 1789).",
+   "v": 0
+  },
+  "proust1794": {
+   "c": "J.-L. Proust, “Recherches sur le bleu de Prusse”, Journal de Physique, de Chimie et d'Histoire Naturelle 45 (1794).",
+   "v": 1,
+   "n": "title, journal and year checked; volume from memory"
+  },
+  "dalton1802": {
+   "c": "J. Dalton, “Experimental essays on the constitution of mixed gases …”, Memoirs of the Literary and Philosophical Society of Manchester 5, 535 (1802).",
+   "v": 0
+  },
+  "dalton1805": {
+   "c": "J. Dalton, “On the absorption of gases by water and other liquids”, Memoirs of the Literary and Philosophical Society of Manchester, 2nd series, 1, 271 (1805); read 21 October 1803.",
+   "v": 1,
+   "n": "reading and printing dates checked; volume and page from memory"
+  },
+  "roscoe1896": {
+   "c": "H. E. Roscoe and A. Harden, A New View of the Origin of Dalton's Atomic Theory (London, 1896).",
+   "v": 1
+  },
+  "dalton1808": {
+   "c": "J. Dalton, A New System of Chemical Philosophy, Part I (Manchester, 1808).",
+   "v": 1
+  },
+  "thomson1807": {
+   "c": "T. Thomson, A System of Chemistry, 3rd edition, vol. 3 (Edinburgh, 1807); first printed account of Dalton's theory.",
+   "v": 1
+  },
+  "wollaston1808": {
+   "c": "T. Thomson, “On oxalic acid”, Phil. Trans. R. Soc. 98, 63 (1808); W. H. Wollaston, “On super-acid and sub-acid salts”, Phil. Trans. R. Soc. 98, 96 (1808).",
+   "v": 0
+  },
+  "gaylussac1809": {
+   "c": "J. L. Gay-Lussac, “Mémoire sur la combinaison des substances gazeuses, les unes avec les autres”, Mémoires de la Société d'Arcueil 2, 207 (1809).",
+   "v": 1
+  },
+  "avogadro1811": {
+   "c": "A. Avogadro, “Essai d'une manière de déterminer les masses relatives des molécules élémentaires des corps …”, Journal de Physique 73, 58 (1811).",
+   "v": 0
+  },
+  "cannizzaro1858": {
+   "c": "S. Cannizzaro, “Sunto di un corso di filosofia chimica”, Il Nuovo Cimento 7, 321 (1858).",
+   "v": 0
+  },
+  "faraday1834": {
+   "c": "M. Faraday, “Experimental researches in electricity. Seventh series”, Phil. Trans. R. Soc. 124, 77 (1834).",
+   "v": 0
+  },
+  "helmholtz1881": {
+   "c": "H. Helmholtz, “On the modern development of Faraday's conception of electricity”, J. Chem. Soc. Trans. 39, 277 (1881); G. J. Stoney, Sci. Trans. R. Dublin Soc. 4, 563 (1891).",
+   "v": 0
+  },
+  "fraunhofer1817": {
+   "c": "J. Fraunhofer, “Bestimmung des Brechungs- und des Farbenzerstreuungs-Vermögens verschiedener Glasarten …”, Denkschriften der Königlichen Akademie der Wissenschaften zu München 5, 193 (1817).",
+   "v": 0
+  },
+  "kirchhoff1860": {
+   "c": "G. Kirchhoff and R. Bunsen, “Chemische Analyse durch Spectralbeobachtungen”, Ann. Phys. Chem. 110, 161 (1860).",
+   "v": 0
+  },
+  "clausius1857": {
+   "c": "R. Clausius, “Ueber die Art der Bewegung, welche wir Wärme nennen”, Ann. Phys. Chem. 100, 353 (1857); J. C. Maxwell, “Illustrations of the dynamical theory of gases”, Phil. Mag. 19, 19 (1860).",
+   "v": 0
+  },
+  "loschmidt1865": {
+   "c": "J. Loschmidt, “Zur Grösse der Luftmoleküle”, Sitzungsber. Kais. Akad. Wiss. Wien, Math.-Naturwiss. Kl. II 52, 395 (1865).",
+   "v": 0
+  },
+  "mendeleev1869": {
+   "c": "D. Mendelejeff, “Ueber die Beziehungen der Eigenschaften zu den Atomgewichten der Elemente”, Zeitschrift für Chemie 12, 405 (1869).",
+   "v": 0
+  },
+  "balmer1885": {
+   "c": "J. J. Balmer, “Notiz über die Spectrallinien des Wasserstoffs”, Ann. Phys. Chem. 25, 80 (1885).",
+   "v": 0
+  },
+  "michelson1887": {
+   "c": "A. A. Michelson and E. W. Morley, “On a method of making the wave-length of sodium light the actual and practical standard of length”, Am. J. Sci. 34, 427 (1887).",
+   "v": 1,
+   "n": "citation checked; the doublet statement is from memory of the paper"
+  },
+  "rydberg1890": {
+   "c": "J. R. Rydberg, “Recherches sur la constitution des spectres d'émission des éléments chimiques”, Kongl. Svenska Vetenskaps-Akademiens Handlingar 23, no. 11 (1890).",
+   "v": 0
+  },
+  "ritz1908": {
+   "c": "W. Ritz, “Über ein neues Gesetz der Serienspektren”, Phys. Z. 9, 521 (1908).",
+   "v": 0
+  },
+  "bergmann1907": {
+   "c": "A. Bergmann, “Beiträge zur Kenntnis der ultraroten Emissionsspektren der Alkalien”, dissertation, Jena (1907).",
+   "v": 0
+  },
+  "pickering1896": {
+   "c": "E. C. Pickering, “Stars having peculiar spectra …”, Astrophys. J. 4, 369 (1896); “The spectrum of ζ Puppis”, Astrophys. J. 5, 92 (1897).",
+   "v": 0
+  },
+  "zeeman1897": {
+   "c": "P. Zeeman, “On the influence of magnetism on the nature of the light emitted by a substance”, Phil. Mag. 43, 226 (1897).",
+   "v": 0
+  },
+  "zeeman1897b": {
+   "c": "P. Zeeman, “Doublets and triplets in the spectrum produced by external magnetic forces”, Phil. Mag. 44, 55 and 255 (1897).",
+   "v": 0
+  },
+  "kox1997": {
+   "c": "A. J. Kox, “The discovery of the electron: II. The Zeeman effect”, Eur. J. Phys. 18, 139 (1997).",
+   "v": 0,
+   "n": "text consulted; citation from memory"
+  },
+  "nobelzeeman": {
+   "c": "“Pieter Zeeman – Biographical”, NobelPrize.org.",
+   "v": 1
+  },
+  "preston1898": {
+   "c": "T. Preston, “Radiation phenomena in a strong magnetic field”, Sci. Trans. R. Dublin Soc. 6, 385 (1898); read 22 December 1897.",
+   "v": 1,
+   "n": "reading date and journal checked; volume and page from memory"
+  },
+  "thomson1897": {
+   "c": "J. J. Thomson, “Cathode rays”, Phil. Mag. 44, 293 (1897).",
+   "v": 0
+  },
+  "thomson1899": {
+   "c": "J. J. Thomson, “On the masses of the ions in gases at low pressures”, Phil. Mag. 48, 547 (1899).",
+   "v": 1,
+   "n": "title checked; volume and page from memory"
+  },
+  "millikan1913": {
+   "c": "R. A. Millikan, “On the elementary electrical charge and the Avogadro constant”, Phys. Rev. 2, 109 (1913).",
+   "v": 0
+  },
+  "rubens1900": {
+   "c": "O. Lummer and E. Pringsheim, Verh. Dtsch. Phys. Ges. 2, 163 (1900); H. Rubens and F. Kurlbaum, Sitzungsber. Preuss. Akad. Wiss. 929 (1900).",
+   "v": 0
+  },
+  "planck1900": {
+   "c": "M. Planck, “Ueber eine Verbesserung der Wien'schen Spectralgleichung”, Verh. Dtsch. Phys. Ges. 2, 202 (1900); “Zur Theorie des Gesetzes der Energieverteilung im Normalspectrum”, Verh. Dtsch. Phys. Ges. 2, 237 (1900).",
+   "v": 0
+  },
+  "kuhn1978": {
+   "c": "T. S. Kuhn, Black-Body Theory and the Quantum Discontinuity, 1894–1912 (Oxford, 1978).",
+   "v": 0
+  },
+  "kelvin1902": {
+   "c": "Lord Kelvin, “Aepinus atomized”, Phil. Mag. 3, 257 (1902).",
+   "v": 0
+  },
+  "thomson1904": {
+   "c": "J. J. Thomson, “On the structure of the atom: an investigation of the stability and periods of oscillation of a number of corpuscles arranged at equal intervals around the circumference of a circle …”, Phil. Mag. 7, 237 (1904).",
+   "v": 1
+  },
+  "hon2013": {
+   "c": "G. Hon and B. R. Goldstein, “J. J. Thomson's plum-pudding atomic model: the making of a scientific myth”, Ann. Phys. (Berlin) 525, A129 (2013).",
+   "v": 1
+  },
+  "thomson1906": {
+   "c": "J. J. Thomson, “On the number of corpuscles in an atom”, Phil. Mag. 11, 769 (1906).",
+   "v": 1
+  },
+  "geiger1909": {
+   "c": "H. Geiger and E. Marsden, “On a diffuse reflection of the α-particles”, Proc. R. Soc. A 82, 495 (1909).",
+   "v": 1
+  },
+  "heilbron1968": {
+   "c": "J. L. Heilbron, “The scattering of α and β particles and Rutherford's atom”, Arch. Hist. Exact Sci. 4, 247 (1968).",
+   "v": 1
+  },
+  "rutherford1911": {
+   "c": "E. Rutherford, “The scattering of α and β particles by matter and the structure of the atom”, Phil. Mag. 21, 669 (1911).",
+   "v": 1
+  },
+  "geiger1913": {
+   "c": "H. Geiger and E. Marsden, “The laws of deflexion of α particles through large angles”, Phil. Mag. 25, 604 (1913).",
+   "v": 1
+  },
+  "bohr1913": {
+   "c": "N. Bohr, “On the constitution of atoms and molecules”, Phil. Mag. 26, 1, 476 and 857 (1913).",
+   "v": 1,
+   "n": "Part I checked against the text; pages of Parts II and III from memory"
+  },
+  "nicholson1912": {
+   "c": "J. W. Nicholson, “The constitution of the solar corona. II”, Mon. Not. R. Astron. Soc. 72, 677 (1912).",
+   "v": 0
+  },
+  "kragh2012": {
+   "c": "H. Kragh, Niels Bohr and the Quantum Atom (Oxford, 2012).",
+   "v": 0
+  },
+  "paschen1908": {
+   "c": "T. Lyman, Astrophys. J. 23, 181 (1906) and Nature 93, 241 (1914); F. Paschen, “Zur Kenntnis ultraroter Linienspektra. I”, Ann. Phys. 27, 537 (1908); F. S. Brackett, Astrophys. J. 56, 154 (1922); A. H. Pfund, J. Opt. Soc. Am. 9, 193 (1924).",
+   "v": 0,
+   "n": "years of discovery checked; volumes and pages from memory"
+  },
+  "bohr1913n": {
+   "c": "N. Bohr, “The spectra of helium and hydrogen”, Nature 92, 231 (1913).",
+   "v": 1
+  },
+  "evans1913": {
+   "c": "E. J. Evans, Nature 92, 5 (1913).",
+   "v": 1
+  },
+  "moseley1913": {
+   "c": "H. G. J. Moseley, “The high-frequency spectra of the elements”, Phil. Mag. 26, 1024 (1913); Part II, Phil. Mag. 27, 703 (1914).",
+   "v": 0
+  },
+  "franck1914": {
+   "c": "J. Franck and G. Hertz, “Über Zusammenstöße zwischen Elektronen und den Molekülen des Quecksilberdampfes und die Ionisierungsspannung desselben”, Verh. Dtsch. Phys. Ges. 16, 457 (1914).",
+   "v": 1
+  },
+  "bohr1915": {
+   "c": "N. Bohr, “On the quantum theory of radiation and the structure of the atom”, Phil. Mag. 30, 394 (1915).",
+   "v": 0
+  },
+  "stark1913": {
+   "c": "J. Stark, “Beobachtungen über den Effekt des elektrischen Feldes auf Spektrallinien”, Sitzungsber. Preuss. Akad. Wiss. 932 (1913).",
+   "v": 0
+  },
+  "wilson1915": {
+   "c": "W. Wilson, “The quantum-theory of radiation and line spectra”, Phil. Mag. 29, 795 (1915).",
+   "v": 1
+  },
+  "ishiwara1915": {
+   "c": "J. Ishiwara, “Die universelle Bedeutung des Wirkungsquantums”, Proc. Tokyo Math.-Phys. Soc. 8, 106 (1915).",
+   "v": 1
+  },
+  "sommerfeld1915": {
+   "c": "A. Sommerfeld, “Zur Theorie der Balmerschen Serie” and “Die Feinstruktur der Wasserstoff- und der Wasserstoff-ähnlichen Linien”, Sitzungsber. Bayer. Akad. Wiss. München 425 and 459 (1915); the second presented on 8 January 1916.",
+   "v": 1
+  },
+  "sommerfeld1916": {
+   "c": "A. Sommerfeld, “Zur Quantentheorie der Spektrallinien”, Ann. Phys. 51, 1 and 125 (1916).",
+   "v": 1
+  },
+  "sommerfeld1916e": {
+   "c": "A. Sommerfeld, “Zur Quantentheorie der Spektrallinien. Ergänzungen und Erweiterungen”, Sitzungsber. Bayer. Akad. Wiss. München 131 (1916); presented on 4 November 1916.",
+   "v": 1
+  },
+  "schrodinger1921": {
+   "c": "E. Schrödinger, “Versuch zur modellmäßigen Deutung des Terms der scharfen Nebenserien”, Z. Phys. 4, 347 (1921).",
+   "v": 0
+  },
+  "paschen1916": {
+   "c": "F. Paschen, “Bohrs Heliumlinien”, Ann. Phys. 50, 901 (1916).",
+   "v": 0
+  },
+  "biedenharn1983": {
+   "c": "L. C. Biedenharn, “The ‘Sommerfeld puzzle’ revisited and resolved”, Found. Phys. 13, 13 (1983).",
+   "v": 0
+  },
+  "sommerfeld1916z": {
+   "c": "A. Sommerfeld, “Zur Theorie des Zeeman-Effekts der Wasserstofflinien, mit einem Anhang über den Stark-Effekt”, Phys. Z. 17, 491 (1916).",
+   "v": 0
+  },
+  "debye1916": {
+   "c": "P. Debye, “Quantenhypothese und Zeeman-Effekt”, Phys. Z. 17, 507 (1916).",
+   "v": 0
+  },
+  "larmor1897": {
+   "c": "J. Larmor, “On the theory of the magnetic influence on spectra; and on the radiation from moving ions”, Phil. Mag. 44, 503 (1897).",
+   "v": 0
+  },
+  "fock1935": {
+   "c": "V. Fock, “Zur Theorie des Wasserstoffatoms”, Z. Phys. 98, 145 (1935).",
+   "v": 0
+  },
+  "bohr1918": {
+   "c": "N. Bohr, “On the quantum theory of line-spectra”, Kgl. Danske Vidensk. Selsk. Skrifter, Naturvidensk. og Mathem. Afd., 8. Række, IV.1 (1918).",
+   "v": 0
+  },
+  "rubinowicz1918": {
+   "c": "A. Rubinowicz, “Bohrsche Frequenzbedingung und Erhaltung des Impulsmomentes”, Phys. Z. 19, 441 and 465 (1918).",
+   "v": 0
+  },
+  "stern1921": {
+   "c": "O. Stern, “Ein Weg zur experimentellen Prüfung der Richtungsquantelung im Magnetfeld”, Z. Phys. 7, 249 (1921).",
+   "v": 0
+  },
+  "gerlach1922": {
+   "c": "W. Gerlach and O. Stern, “Der experimentelle Nachweis der Richtungsquantelung im Magnetfeld”, Z. Phys. 9, 349 (1922).",
+   "v": 0
+  },
+  "uhlenbeck1925": {
+   "c": "G. E. Uhlenbeck and S. Goudsmit, “Ersetzung der Hypothese vom unmechanischen Zwang durch eine Forderung bezüglich des inneren Verhaltens jedes einzelnen Elektrons”, Naturwissenschaften 13, 953 (1925).",
+   "v": 0
+  },
+  "franklin": {
+   "c": "A. Franklin and S. Perovic, “Experiment in Physics”, Appendix 5: “Right experiment, wrong theory: the Stern–Gerlach experiment”, Stanford Encyclopedia of Philosophy.",
+   "v": 1
+  },
+  "epstein1916": {
+   "c": "P. S. Epstein, “Zur Theorie des Starkeffektes”, Ann. Phys. 50, 489 (1916).",
+   "v": 0
+  },
+  "schwarzschild1916": {
+   "c": "K. Schwarzschild, “Zur Quantenhypothese”, Sitzungsber. Preuss. Akad. Wiss. 548 (1916).",
+   "v": 0
+  },
+  "duncan2014": {
+   "c": "A. Duncan and M. Janssen, “The Stark effect in the Bohr–Sommerfeld theory and in Schrödinger's wave mechanics”, arXiv:1404.5341 (2014).",
+   "v": 1
+  },
+  "kramers1919": {
+   "c": "H. A. Kramers, “Intensities of spectral lines”, Kgl. Danske Vidensk. Selsk. Skrifter, 8. Række, III.3 (1919).",
+   "v": 0
+  },
+  "lande1923": {
+   "c": "A. Landé, “Termstruktur und Zeemaneffekt der Multipletts”, Z. Phys. 15, 189 (1923).",
+   "v": 0
+  },
+  "schmidt2023": {
+   "c": "H. Schmidt-Böcking, G. Gruber and B. Friedrich, “One hundred years ago Alfred Landé unriddled the anomalous Zeeman effect and presaged electron spin”, Phys. Scr. 98, 014005 (2023).",
+   "v": 1
+  },
+  "vanvleck1922": {
+   "c": "J. H. Van Vleck, “The normal helium atom and its relation to the quantum theory”, Phil. Mag. 44, 842 (1922).",
+   "v": 0
+  },
+  "kramers1923": {
+   "c": "H. A. Kramers, “Über das Modell des Heliumatoms”, Z. Phys. 13, 312 (1923).",
+   "v": 0
+  },
+  "born1923": {
+   "c": "M. Born and W. Heisenberg, “Die Elektronenbahnen im angeregten Heliumatom”, Z. Phys. 16, 229 (1923).",
+   "v": 0
+  },
+  "bucher2007": {
+   "c": "M. Bucher, “Coulomb oscillations as a remedy for the helium atom”, arXiv:0705.4321.",
+   "v": 1,
+   "n": "title and identifier checked; author from memory"
+  },
+  "bohr1922": {
+   "c": "N. Bohr, The Theory of Spectra and Atomic Constitution (Cambridge, 1922).",
+   "v": 1
+  },
+  "coster1923": {
+   "c": "D. Coster and G. Hevesy, “On the missing element of atomic number 72”, Nature 111, 79 (1923).",
+   "v": 0
+  }
+ },
+ "statistics": {
+  "sections": 12,
+  "paragraphs": 54,
+  "words": 4772,
+  "nodes": {
+   "total": 59,
+   "observables": 29,
+   "models": 15,
+   "state_spaces": 15,
+   "containing_h": 14
+  },
+  "edges": {
+   "total": 102,
+   "motivates": 27,
+   "accounts_for": 46,
+   "defines": 15,
+   "builds_on": 14,
+   "observable_state": 0
+  },
+  "accounts": {
+   "full": 30,
+   "partial": 6,
+   "failed": 10,
+   "stated_before_observed": 8
+  },
+  "operations": {
+   "NEW": 3,
+   "EXTEND": 3,
+   "RESTRICT": 3,
+   "MERGE": 1,
+   "REPLACE": 1,
+   "REFINE": 1,
+   "SPLIT": 2,
+   "RELABEL": 1
+  },
+  "state_spaces": {
+   "discrete": 10,
+   "continuous": 5
+  },
+  "open_at_end": [
+   {
+    "id": "o_periodic",
+    "label": "Periodic law of the elements"
+   },
+   {
+    "id": "o_anom",
+    "label": "Anomalous Zeeman patterns"
+   },
+   {
+    "id": "o_sg",
+    "label": "Stern–Gerlach: two beams"
+   },
+   {
+    "id": "o_helium",
+    "label": "Helium energy and terms"
+   }
+  ],
+  "references": {
+   "total": 86,
+   "checked": 31,
+   "from_memory": 55
+  },
+  "checks": {
+   "every_edge_has_one_end_in_the_model_layer": {
+    "holds": true,
+    "count": 102,
+    "of": 102
+   },
+   "every_state_space_has_one_incoming_edge_and_it_is_a_defining_edge": {
+    "holds": true,
+    "count": 15,
+    "of": 15
+   },
+   "edges_joining_an_observable_and_a_state_space": {
+    "holds": true,
+    "count": 0
+   },
+   "every_model_is_motivated_by_an_observable": {
+    "holds": true,
+    "count": 15,
+    "of": 15
+   }
+  },
+  "years_to_first_full_account": [
+   {
+    "id": "o_boyle",
+    "label": "Boyle's law, pV constant",
+    "observed": 1662,
+    "first_full_account": 1687,
+    "by": "m_static",
+    "by_label": "Static particle model",
+    "years": 25,
+    "stated_before_observed": false
+   },
+   {
+    "id": "o_mass",
+    "label": "Mass conserved in reactions",
+    "observed": 1789,
+    "first_full_account": 1808,
+    "by": "m_dalton",
+    "by_label": "Atoms with fixed weights",
+    "years": 19,
+    "stated_before_observed": false
+   },
+   {
+    "id": "o_defprop",
+    "label": "Definite proportions",
+    "observed": 1794,
+    "first_full_account": 1808,
+    "by": "m_dalton",
+    "by_label": "Atoms with fixed weights",
+    "years": 14,
+    "stated_before_observed": false
+   },
+   {
+    "id": "o_partial",
+    "label": "Partial pressures add",
+    "observed": 1801,
+    "first_full_account": 1801,
+    "by": "m_dalton",
+    "by_label": "Atoms with fixed weights",
+    "years": 0,
+    "stated_before_observed": false
+   },
+   {
+    "id": "o_multprop",
+    "label": "Multiple proportions",
+    "observed": 1808,
+    "first_full_account": 1808,
+    "by": "m_dalton",
+    "by_label": "Atoms with fixed weights",
+    "years": 0,
+    "stated_before_observed": true
+   },
+   {
+    "id": "o_volumes",
+    "label": "Combining volumes of gases",
+    "observed": 1808,
+    "first_full_account": 1811,
+    "by": "m_avog",
+    "by_label": "Molecules made of atoms",
+    "years": 3,
+    "stated_before_observed": false
+   },
+   {
+    "id": "o_weights",
+    "label": "One table of atomic weights",
+    "observed": 1858,
+    "first_full_account": 1858,
+    "by": "m_avog",
+    "by_label": "Molecules made of atoms",
+    "years": 0,
+    "stated_before_observed": false
+   },
+   {
+    "id": "o_electrolysis",
+    "label": "Faraday's electrolysis laws",
+    "observed": 1834,
+    "first_full_account": 1897,
+    "by": "m_electron",
+    "by_label": "Electrons in every atom",
+    "years": 63,
+    "stated_before_observed": false
+   },
+   {
+    "id": "o_lines",
+    "label": "Sharp lines for each element",
+    "observed": 1860,
+    "first_full_account": 1913,
+    "by": "m_bohr",
+    "by_label": "Stationary states",
+    "years": 53,
+    "stated_before_observed": false
+   },
+   {
+    "id": "o_size",
+    "label": "Atoms keep a size near 1 Å",
+    "observed": 1865,
+    "first_full_account": 1913,
+    "by": "m_bohr",
+    "by_label": "Stationary states",
+    "years": 48,
+    "stated_before_observed": false
+   },
+   {
+    "id": "o_periodic",
+    "label": "Periodic law of the elements",
+    "observed": 1869,
+    "first_full_account": null,
+    "by": null,
+    "by_label": null,
+    "years": null,
+    "stated_before_observed": false
+   },
+   {
+    "id": "o_balmer",
+    "label": "Balmer formula for hydrogen",
+    "observed": 1885,
+    "first_full_account": 1913,
+    "by": "m_bohr",
+    "by_label": "Stationary states",
+    "years": 28,
+    "stated_before_observed": false
+   },
+   {
+    "id": "o_fine",
+    "label": "Hydrogen lines are doublets",
+    "observed": 1887,
+    "first_full_account": 1916,
+    "by": "m_rel",
+    "by_label": "Relativistic orbits",
+    "years": 29,
+    "stated_before_observed": true
+   },
+   {
+    "id": "o_rydberg",
+    "label": "Rydberg constant and terms",
+    "observed": 1890,
+    "first_full_account": 1913,
+    "by": "m_bohr",
+    "by_label": "Stationary states",
+    "years": 23,
+    "stated_before_observed": false
+   },
+   {
+    "id": "o_alkali",
+    "label": "Alkali series s, p, d, f",
+    "observed": 1890,
+    "first_full_account": 1918,
+    "by": "m_sel",
+    "by_label": "Selection rules",
+    "years": 28,
+    "stated_before_observed": false
+   },
+   {
+    "id": "o_pickering",
+    "label": "Pickering lines (ζ Puppis)",
+    "observed": 1896,
+    "first_full_account": 1913,
+    "by": "m_bohr",
+    "by_label": "Stationary states",
+    "years": 17,
+    "stated_before_observed": true
+   },
+   {
+    "id": "o_zeeman",
+    "label": "Zeeman triplet in a B field",
+    "observed": 1896,
+    "first_full_account": 1896,
+    "by": "m_lorentz",
+    "by_label": "Elastically bound charge",
+    "years": 0,
+    "stated_before_observed": true
+   },
+   {
+    "id": "o_anom",
+    "label": "Anomalous Zeeman patterns",
+    "observed": 1897,
+    "first_full_account": null,
+    "by": null,
+    "by_label": null,
+    "years": null,
+    "stated_before_observed": false
+   },
+   {
+    "id": "o_em",
+    "label": "Cathode rays: one e/m",
+    "observed": 1897,
+    "first_full_account": 1896,
+    "by": "m_lorentz",
+    "by_label": "Elastically bound charge",
+    "years": -1,
+    "stated_before_observed": true
+   },
+   {
+    "id": "o_e",
+    "label": "Electron charge e measured",
+    "observed": 1899,
+    "first_full_account": 1899,
+    "by": "m_electron",
+    "by_label": "Electrons in every atom",
+    "years": 0,
+    "stated_before_observed": false
+   },
+   {
+    "id": "o_bb",
+    "label": "Black-body spectrum",
+    "observed": 1900,
+    "first_full_account": 1900,
+    "by": "m_planck",
+    "by_label": "Energy in quanta hν",
+    "years": 0,
+    "stated_before_observed": false
+   },
+   {
+    "id": "o_alpha",
+    "label": "α particles turned back",
+    "observed": 1909,
+    "first_full_account": 1911,
+    "by": "m_ruth",
+    "by_label": "Nuclear atom",
+    "years": 2,
+    "stated_before_observed": false
+   },
+   {
+    "id": "o_angle",
+    "label": "Scattering ∝ 1/sin^4(θ/2)",
+    "observed": 1913,
+    "first_full_account": 1911,
+    "by": "m_ruth",
+    "by_label": "Nuclear atom",
+    "years": -2,
+    "stated_before_observed": true
+   },
+   {
+    "id": "o_series",
+    "label": "Lyman to Pfund series",
+    "observed": 1906,
+    "first_full_account": 1913,
+    "by": "m_bohr",
+    "by_label": "Stationary states",
+    "years": 7,
+    "stated_before_observed": true
+   },
+   {
+    "id": "o_moseley",
+    "label": "Moseley's X-ray law",
+    "observed": 1913,
+    "first_full_account": 1913,
+    "by": "m_bohr",
+    "by_label": "Stationary states",
+    "years": 0,
+    "stated_before_observed": false
+   },
+   {
+    "id": "o_fh",
+    "label": "Franck–Hertz 4.9 eV steps",
+    "observed": 1914,
+    "first_full_account": 1915,
+    "by": "m_bohr",
+    "by_label": "Stationary states",
+    "years": 1,
+    "stated_before_observed": false
+   },
+   {
+    "id": "o_stark",
+    "label": "Stark effect in an E field",
+    "observed": 1913,
+    "first_full_account": 1916,
+    "by": "m_elec",
+    "by_label": "Atom in an electric field",
+    "years": 3,
+    "stated_before_observed": false
+   },
+   {
+    "id": "o_sg",
+    "label": "Stern–Gerlach: two beams",
+    "observed": 1922,
+    "first_full_account": null,
+    "by": null,
+    "by_label": null,
+    "years": null,
+    "stated_before_observed": false
+   },
+   {
+    "id": "o_helium",
+    "label": "Helium energy and terms",
+    "observed": 1923,
+    "first_full_account": null,
+    "by": null,
+    "by_label": null,
+    "years": null,
+    "stated_before_observed": false
+   }
+  ]
+ }
+}
